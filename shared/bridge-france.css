@@ -1,0 +1,19 @@
+/* france.local: maps the exam site's own variable names onto the shared tokens. Load after style.css. */
+:root, :root[data-theme] {
+  --bg: var(--page); --card: var(--surface); --text: var(--ink); --muted: var(--ink-2); --line: var(--border);
+  --blue: var(--accent); --blue-soft: color-mix(in srgb, var(--accent) 14%, var(--surface));
+  --red: var(--critical); --red-soft: color-mix(in srgb, var(--critical) 14%, var(--surface));
+  --green: var(--good-text); --green-soft: color-mix(in srgb, var(--good) 14%, var(--surface));
+  --amber: var(--warning-text); --amber-soft: color-mix(in srgb, var(--warning) 16%, var(--surface));
+}
+@media (prefers-color-scheme: dark) {
+  :root, :root[data-theme] {
+    --bg: var(--page); --card: var(--surface); --text: var(--ink); --muted: var(--ink-2); --line: var(--border);
+    --blue: var(--accent); --blue-soft: color-mix(in srgb, var(--accent) 14%, var(--surface));
+    --red: var(--critical); --red-soft: color-mix(in srgb, var(--critical) 14%, var(--surface));
+    --green: var(--good-text); --green-soft: color-mix(in srgb, var(--good) 14%, var(--surface));
+    --amber: var(--warning-text); --amber-soft: color-mix(in srgb, var(--warning) 16%, var(--surface));
+  }
+}
+body { font-family: var(--font-body); }
+h1, h2, h3, .brand { font-family: var(--font-display); letter-spacing: -0.01em; }

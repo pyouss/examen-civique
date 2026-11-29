@@ -1,0 +1,406 @@
+// Entraînement à l'examen civique : examens blancs, entraînement par thème,
+// révision espacée (boîtes de Leitner) et bilans calculés à partir de l'historique.
+const PASS_MARK = 32;
+const EXAM_SECONDS = 45 * 60;
+const INTERVAL_DAYS = [0, 1, 3, 7, 14, 30]; // délai avant de revoir une question selon sa boîte
+const MASTERED_BOX = 3;
+const DAY = 86400000;
+// Connaissances : liste officielle du ministère (official.js). Mises en situation : non publiées, donc rédigées (questions.js).
+// Les anciennes questions de connaissance rédigées restent connues pour afficher l'historique, mais ne sont plus tirées.
+const ALL_QUESTIONS = [...OFFICIAL_QUESTIONS, ...QUESTIONS];
+const QBYID = Object.fromEntries(ALL_QUESTIONS.map((q) => [q.id, q]));
+const POOL = ALL_QUESTIONS.filter((q) => q.o || q.s);
+
+let data = { attempts: [] };
+let session = null;
+let timerHandle = null;
+
+const $app = document.getElementById("app");
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const pct = (n, d) => (d ? Math.round((100 * n) / d) : 0);
+const shuffle = (arr) => {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+};
+const fmtDate = (ts) => new Date(ts).toLocaleDateString("fr-FR", { day: "2-digit", month: "short" });
+const fmtTime = (sec) => `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, "0")}`;
+
+// ---------- Stockage ----------
+// L'historique complet est un seul fichier JSON, relu puis réécrit (PUT) à chaque session.
+const DATA_URL = "/data/results.json";
+
+async function fetchData() {
+  const r = await fetch(DATA_URL, { cache: "no-store" });
+  if (r.status === 404) return { attempts: [] };
+  if (!r.ok) throw new Error(r.status);
+  return r.json();
+}
+
+// Sessions pas encore enregistrées sur le serveur : gardées dans le navigateur et renvoyées au prochain chargement.
+const PENDING_KEY = "examen-civique-pending";
+const readPending = () => { try { return JSON.parse(localStorage.getItem(PENDING_KEY)) || []; } catch { return []; } };
+const writePending = (list) => { try { localStorage.setItem(PENDING_KEY, JSON.stringify(list)); } catch {} };
+
+async function pushToServer(attempts) {
+  // Relire avant d'écrire pour ne pas écraser une session faite dans un autre onglet.
+  const fresh = await fetchData();
+  const known = new Set(fresh.attempts.map((a) => a.id));
+  fresh.attempts.push(...attempts.filter((a) => !known.has(a.id)));
+  const r = await fetch(DATA_URL, { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(fresh) });
+  if (!r.ok) throw new Error(r.status);
+  return fresh;
+}
+
+// Version publique (GitHub Pages) : pas de serveur, l'historique reste dans ce navigateur.
+const STATIC = location.hostname.endsWith("github.io");
+const HISTORY_KEY = "examen-civique-history";
+const readHistory = () => { try { return JSON.parse(localStorage.getItem(HISTORY_KEY)) || { attempts: [] }; } catch { return { attempts: [] }; } };
+const writeHistory = (d) => { try { localStorage.setItem(HISTORY_KEY, JSON.stringify({ attempts: d.attempts })); } catch {} };
+
+async function loadData() {
+  if (STATIC) { data = readHistory(); return; }
+  const pending = readPending();
+  try {
+    data = pending.length ? await pushToServer(pending) : await fetchData();
+    writePending([]);
+  } catch {
+    data = { attempts: pending, offline: true };
+  }
+}
+
+async function saveAttempt(attempt) {
+  if (STATIC) { data.attempts.push(attempt); writeHistory(data); return; }
+  const pending = [...readPending(), attempt];
+  writePending(pending);
+  try {
+    data = await pushToServer(pending);
+    writePending([]);
+  } catch {
+    data.attempts.push(attempt);
+    data.offline = true;
+    alert("Le serveur est injoignable : le résultat est gardé dans ce navigateur et sera enregistré automatiquement à la prochaine ouverture du site.");
+  }
+}
+
+// ---------- Mémoire par question (Leitner) ----------
+function questionStates() {
+  const st = {};
+  for (const q of POOL) st[q.id] = { box: 0, seen: 0, wrong: 0, last: 0 };
+  const answers = data.attempts.flatMap((a) => a.answers.map((x) => ({ ...x, at: x.at || a.finishedAt })));
+  answers.sort((a, b) => a.at - b.at);
+  for (const x of answers) {
+    const s = st[x.qid];
+    if (!s) continue;
+    s.seen++;
+    s.last = x.at;
+    if (x.correct) s.box = Math.min(s.box + 1, INTERVAL_DAYS.length - 1);
+    else { s.box = 0; s.wrong++; }
+  }
+  return st;
+}
+
+const isDue = (s, now = Date.now()) => s.seen > 0 && now - s.last >= INTERVAL_DAYS[s.box] * DAY;
+
+// ---------- Construction des sessions ----------
+function buildExam() {
+  const picked = [];
+  for (const [key, th] of Object.entries(THEMES)) {
+    const pool = POOL.filter((q) => q.t === key);
+    picked.push(...shuffle(pool.filter((q) => q.s)).slice(0, th.situations));
+    picked.push(...shuffle(pool.filter((q) => !q.s)).slice(0, th.exam - th.situations));
+  }
+  return picked;
+}
+
+function buildTheme(theme) {
+  return shuffle(POOL.filter((q) => q.t === theme)).slice(0, 12);
+}
+
+function buildRevision() {
+  const st = questionStates();
+  const due = POOL.filter((q) => isDue(st[q.id])).sort((a, b) => st[a.id].box - st[b.id].box || st[b.id].wrong - st[a.id].wrong);
+  const unseen = shuffle(POOL.filter((q) => st[q.id].seen === 0));
+  const rest = POOL.filter((q) => st[q.id].seen > 0 && !isDue(st[q.id])).sort((a, b) => st[a.id].box - st[b.id].box);
+  return shuffle([...due, ...unseen, ...rest].slice(0, 20));
+}
+
+function startSession(mode, theme) {
+  const qs = mode === "exam" ? buildExam() : mode === "theme" ? buildTheme(theme) : buildRevision();
+  session = {
+    mode, theme, startedAt: Date.now(), index: 0,
+    items: qs.map((q) => ({ q, choices: shuffle(q.a), chosen: null, shownAt: 0, timeMs: 0, at: 0 })),
+    revealed: false,
+  };
+  if (mode === "exam") {
+    session.deadline = Date.now() + EXAM_SECONDS * 1000;
+    timerHandle = setInterval(tick, 1000);
+  }
+  location.hash = "#/quiz";
+  render();
+}
+
+function tick() {
+  const left = Math.max(0, Math.round((session.deadline - Date.now()) / 1000));
+  const el = document.querySelector(".timer");
+  if (el) { el.textContent = "⏱ " + fmtTime(left); el.classList.toggle("low", left < 300); }
+  if (left === 0) finishSession();
+}
+
+async function finishSession() {
+  clearInterval(timerHandle);
+  const s = session;
+  const now = Date.now();
+  const attempt = {
+    id: "a" + now,
+    mode: s.mode,
+    theme: s.theme || null,
+    startedAt: s.startedAt,
+    finishedAt: now,
+    durationSec: Math.round((now - s.startedAt) / 1000),
+    answers: s.items.map((it) => ({
+      qid: it.q.id,
+      theme: it.q.t,
+      situation: !!it.q.s,
+      chosen: it.chosen,
+      correct: it.chosen === it.q.a[0],
+      timeMs: it.timeMs,
+      at: it.at || now,
+    })),
+  };
+  attempt.score = attempt.answers.filter((a) => a.correct).length;
+  attempt.total = attempt.answers.length;
+  await saveAttempt(attempt);
+  session = null;
+  location.hash = "#/resultat/" + attempt.id;
+}
+
+// ---------- Vues ----------
+function viewHome() {
+  const exams = data.attempts.filter((a) => a.mode === "exam");
+  const st = questionStates();
+  const due = POOL.filter((q) => isDue(st[q.id])).length;
+  const mastered = POOL.filter((q) => st[q.id].box >= MASTERED_BOX).length;
+  const last = exams.at(-1);
+  return `
+    ${STATIC ? '<p class="muted">Version en ligne : vos résultats sont gardés sur cet appareil, dans ce navigateur.</p>' : ""}
+    ${data.offline ?'<div class="warn">Serveur injoignable : vos résultats sont gardés dans ce navigateur et seront enregistrés dès que le site sera de nouveau accessible.</div>' : ""}
+    <h1>S'entraîner à l'examen civique</h1>
+    <p class="muted">40 questions · 45 minutes · réussite à ${PASS_MARK}/40 (80 %). ${OFFICIAL_QUESTIONS.length} questions de connaissance de la liste officielle « naturalisation » + ${POOL.length - OFFICIAL_QUESTIONS.length} mises en situation d'entraînement.</p>
+    <div class="kpis" style="margin:18px 0">
+      <div class="card kpi"><div class="v">${last ? `${last.score}/40` : "—"}</div><div class="l">Dernier examen blanc</div></div>
+      <div class="card kpi"><div class="v">${mastered}/${POOL.length}</div><div class="l">Questions maîtrisées</div></div>
+      <div class="card kpi"><div class="v">${due}</div><div class="l">Questions à revoir aujourd'hui</div></div>
+    </div>
+    <div class="grid">
+      <div class="card mode"><h3>Examen blanc</h3><p>40 questions réparties comme l'examen officiel, chronométré, correction à la fin.</p><button class="primary" data-start="exam">Commencer</button></div>
+      <div class="card mode"><h3>Révision intelligente</h3><p>20 questions : d'abord celles que vous ratez ou qu'il faut revoir, puis les nouvelles. Correction immédiate.</p><button class="primary" data-start="revision">Réviser</button></div>
+      <div class="card mode"><h3>Par thème</h3><p>12 questions d'un seul thème, avec explications.</p>
+        <select id="theme">${Object.entries(THEMES).map(([k, t]) => `<option value="${k}">${t.name}</option>`).join("")}</select>
+        <button data-start="theme">S'entraîner</button></div>
+    </div>`;
+}
+
+function viewQuiz() {
+  if (!session) { location.hash = "#/"; return ""; }
+  const s = session, it = s.items[s.index], q = it.q, exam = s.mode === "exam";
+  if (!it.shownAt) it.shownAt = Date.now();
+  const answered = s.items.filter((x) => x.chosen !== null).length;
+  const reveal = !exam && s.revealed;
+  const choiceClass = (c) => {
+    if (reveal) return c === q.a[0] ? "ok" : c === it.chosen ? "ko" : "";
+    return c === it.chosen ? "sel" : "";
+  };
+  const left = exam ? Math.max(0, Math.round((s.deadline - Date.now()) / 1000)) : 0;
+  return `
+    <div class="quiz-head">
+      <div><b>Question ${s.index + 1}/${s.items.length}</b> <span class="muted">· ${exam ? "Examen blanc" : s.mode === "theme" ? "Thème" : "Révision"}</span></div>
+      ${exam ? `<div class="timer">⏱ ${fmtTime(left)}</div>` : ""}
+    </div>
+    <div class="progress"><div style="width:${pct(exam ? answered : s.index, s.items.length)}%"></div></div>
+    <div class="card">
+      <span class="tag">${THEMES[q.t].name}</span>${q.s ? '<span class="tag sit">Mise en situation (rédigée pour l\'entraînement)</span>' : q.o ? '<span class="tag off">Question officielle</span>' : ""}
+      <div class="question">${esc(q.q)}</div>
+      <div class="choices">${it.choices.map((c, i) => `<button class="choice ${choiceClass(c)}" data-choice="${i}" ${reveal ? "disabled" : ""}>${String.fromCharCode(65 + i)}. ${esc(c)}</button>`).join("")}</div>
+      ${reveal ? `<div class="expl">${it.chosen === q.a[0] ? "✅ Bonne réponse." : `❌ La bonne réponse : <b>${esc(q.a[0])}</b>.`}<br>${esc(q.e)}</div>` : ""}
+      <div class="actions">
+        ${exam ? `<button data-go="-1" ${s.index === 0 ? "disabled" : ""}>← Précédente</button>` : "<span></span>"}
+        ${exam
+          ? s.index < s.items.length - 1
+            ? `<button class="primary" data-go="1">Suivante →</button>`
+            : `<button class="primary" data-finish>Terminer (${answered}/40 répondues)</button>`
+          : reveal
+            ? `<button class="primary" data-next>${s.index < s.items.length - 1 ? "Question suivante →" : "Voir le résultat"}</button>`
+            : `<button class="primary" data-check ${it.chosen === null ? "disabled" : ""}>Valider</button>`}
+      </div>
+      ${exam ? `<div class="dots">${s.items.map((x, i) => `<button class="${x.chosen !== null ? "done" : ""} ${i === s.index ? "cur" : ""}" data-jump="${i}">${i + 1}</button>`).join("")}</div>
+               <div class="actions"><span></span><button data-finish>Rendre la copie</button></div>` : ""}
+    </div>`;
+}
+
+function themeBars(answers, withMastery) {
+  const st = withMastery ? questionStates() : null;
+  return Object.entries(THEMES).map(([k, t]) => {
+    const xs = answers.filter((a) => a.theme === k);
+    const ok = xs.filter((a) => a.correct).length;
+    const p = pct(ok, xs.length);
+    const color = !xs.length ? "var(--line)" : p >= 80 ? "var(--green)" : p >= 60 ? "var(--amber)" : "var(--red)";
+    const m = withMastery ? ` · ${POOL.filter((q) => q.t === k && st[q.id].box >= MASTERED_BOX).length}/${POOL.filter((q) => q.t === k).length} maîtrisées` : "";
+    return `<div class="bar"><div>${t.name}<div class="muted" style="font-size:.8rem">${ok}/${xs.length} justes${m}</div></div>
+      <div class="track"><div class="fill" style="width:${p}%;background:${color}"></div></div><div class="num">${xs.length ? p + " %" : "—"}</div></div>`;
+  }).join("");
+}
+
+function viewResult(id) {
+  const a = data.attempts.find((x) => x.id === id);
+  if (!a) return `<p>Résultat introuvable.</p>`;
+  const exam = a.mode === "exam";
+  const passed = a.score >= PASS_MARK;
+  const wrong = a.answers.filter((x) => !x.correct);
+  return `
+    <h1>${exam ? "Résultat de l'examen blanc" : "Résultat de la session"}</h1>
+    <div class="card" style="text-align:center">
+      <div class="result-score ${exam ? (passed ? "pass" : "fail") : ""}">${a.score}/${a.total}</div>
+      <div>${exam ? (passed ? "✅ Réussi : le seuil de 32/40 est atteint." : `❌ Pas encore : il manque ${PASS_MARK - a.score} bonne(s) réponse(s).`) : `${pct(a.score, a.total)} % de bonnes réponses`}</div>
+      <div class="muted">Durée : ${fmtTime(a.durationSec)}</div>
+    </div>
+    <h2>Par thème</h2><div class="card">${themeBars(a.answers)}</div>
+    <h2>Erreurs à retenir (${wrong.length})</h2>
+    <div class="card">${wrong.length ? wrong.map((x) => {
+      const q = QBYID[x.qid];
+      return `<div class="review-item"><b>${esc(q.q)}</b><br>
+        ${x.chosen ? `<span class="fail">Votre réponse : ${esc(x.chosen)}</span><br>` : '<span class="fail">Sans réponse</span><br>'}
+        <span class="pass">Bonne réponse : ${esc(q.a[0])}</span><div class="muted" style="font-size:.9rem">${esc(q.e)}</div></div>`;
+    }).join("") : "Aucune erreur, bravo !"}</div>
+    <div class="actions"><button onclick="location.hash='#/'">Accueil</button><button class="primary" onclick="location.hash='#/bilan'">Voir le bilan</button></div>`;
+}
+
+function scoreChart(points) {
+  const W = 760, H = 220, L = 34, R = 10, T = 10, B = 28;
+  const x = (i) => L + (points.length === 1 ? (W - L - R) / 2 : (i * (W - L - R)) / (points.length - 1));
+  const y = (v) => T + (1 - v / 40) * (H - T - B);
+  const grid = [0, 10, 20, 30, 40].map((v) => `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${v}</text>`).join("");
+  const path = points.map((p, i) => `${i ? "L" : "M"}${x(i)},${y(p.score)}`).join("");
+  const dots = points.map((p, i) => `<circle cx="${x(i)}" cy="${y(p.score)}" r="4.5" fill="${p.score >= PASS_MARK ? "var(--green)" : "var(--red)"}"><title>${fmtDate(p.finishedAt)} : ${p.score}/40</title></circle>`).join("");
+  const step = Math.ceil(points.length / 8);
+  const labels = points.map((p, i) => (i % step === 0 ? `<text x="${x(i)}" y="${H - 8}" text-anchor="middle">${fmtDate(p.finishedAt)}</text>` : "")).join("");
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Scores des examens blancs">${grid}
+    <line x1="${L}" x2="${W - R}" y1="${y(PASS_MARK)}" y2="${y(PASS_MARK)}" stroke="var(--green)" stroke-dasharray="5 4"/>
+    <text x="${W - R}" y="${y(PASS_MARK) - 5}" text-anchor="end" style="fill:var(--green)">seuil 32</text>
+    <path d="${path}" fill="none" stroke="var(--blue)" stroke-width="2"/>${dots}${labels}</svg>`;
+}
+
+function recommendations(all, st) {
+  const recos = [];
+  const recent = all.slice(-200);
+  const byTheme = Object.keys(THEMES).map((k) => {
+    const xs = recent.filter((a) => a.theme === k);
+    return { k, n: xs.length, p: xs.length ? xs.filter((a) => a.correct).length / xs.length : null };
+  });
+  const unseenTheme = byTheme.find((t) => t.n === 0);
+  const weakest = byTheme.filter((t) => t.n >= 5).sort((a, b) => a.p - b.p)[0];
+  const due = POOL.filter((q) => isDue(st[q.id])).length;
+  const exams = data.attempts.filter((a) => a.mode === "exam");
+  const last3 = exams.slice(-3);
+  const avg3 = last3.length ? last3.reduce((s, a) => s + a.score, 0) / last3.length : 0;
+  const mastery = POOL.filter((q) => st[q.id].box >= MASTERED_BOX).length / POOL.length;
+
+  if (!all.length) return ["Commencez par un examen blanc pour mesurer votre niveau de départ."];
+  if (due) recos.push(`${due} question(s) arrivent à échéance : lancez une <b>révision intelligente</b> aujourd'hui.`);
+  if (weakest && weakest.p < 0.8) recos.push(`Thème le plus fragile : <b>${THEMES[weakest.k].name}</b> (${Math.round(weakest.p * 100)} % récemment). Faites une session par thème.`);
+  if (unseenTheme) recos.push(`Vous n'avez pas encore travaillé le thème <b>${THEMES[unseenTheme.k].name}</b>.`);
+  const sit = recent.filter((a) => a.situation), conn = recent.filter((a) => !a.situation);
+  if (sit.length >= 5 && conn.length >= 5) {
+    const ps = pct(sit.filter((a) => a.correct).length, sit.length), pc = pct(conn.filter((a) => a.correct).length, conn.length);
+    if (ps + 10 < pc) recos.push(`Les mises en situation (${ps} %) sont moins bien réussies que les connaissances (${pc} %) : relisez les explications sur la laïcité, l'égalité et les discriminations.`);
+  }
+  if (last3.length === 3 && avg3 >= 35 && mastery >= 0.8) recos.push("🎯 <b>Prêt pour l'examen</b> : moyenne ≥ 35/40 sur les 3 derniers examens blancs et plus de 80 % des questions maîtrisées.");
+  else if (exams.length) recos.push(`Objectif « prêt » : moyenne ≥ 35/40 sur 3 examens blancs (actuellement ${last3.length ? avg3.toFixed(1) : "—"}) et 80 % de questions maîtrisées (actuellement ${Math.round(mastery * 100)} %).`);
+  else recos.push("Faites un premier examen blanc chronométré pour vous situer.");
+  return recos;
+}
+
+function viewBilan() {
+  const st = questionStates();
+  const all = data.attempts.flatMap((a) => a.answers);
+  const exams = data.attempts.filter((a) => a.mode === "exam");
+  const days = new Set(data.attempts.map((a) => new Date(a.finishedAt).toDateString())).size;
+  const boxes = INTERVAL_DAYS.map((_, b) => POOL.filter((q) => st[q.id].seen > 0 && st[q.id].box === b).length);
+  const unseen = POOL.filter((q) => st[q.id].seen === 0).length;
+  const missed = POOL.filter((q) => st[q.id].wrong > 0).sort((a, b) => st[b.id].wrong / st[b.id].seen - st[a.id].wrong / st[a.id].seen || st[b.id].wrong - st[a.id].wrong).slice(0, 10);
+  const passed = exams.filter((a) => a.score >= PASS_MARK).length;
+  const avgTime = all.length ? Math.round(all.reduce((s, a) => s + (a.timeMs || 0), 0) / all.length / 1000) : 0;
+
+  if (!data.attempts.length) return `<h1>Bilan</h1><p class="muted">Aucune session enregistrée pour l'instant.</p><button class="primary" onclick="location.hash='#/'">Commencer</button>`;
+  return `
+    <h1>Bilan d'apprentissage</h1>
+    <p class="muted">${data.attempts.length} session(s) · ${all.length} réponses · ${days} jour(s) d'entraînement</p>
+    <div class="reco"><b>Recommandations</b><ul>${recommendations(all, st).map((r) => `<li>${r}</li>`).join("")}</ul></div>
+    <div class="kpis" style="margin-top:14px">
+      <div class="card kpi"><div class="v">${exams.length}</div><div class="l">Examens blancs</div></div>
+      <div class="card kpi"><div class="v">${exams.length ? `${passed}/${exams.length}` : "—"}</div><div class="l">Examens réussis (≥ 32)</div></div>
+      <div class="card kpi"><div class="v">${pct(all.filter((a) => a.correct).length, all.length)} %</div><div class="l">Bonnes réponses (global)</div></div>
+      <div class="card kpi"><div class="v">${avgTime} s</div><div class="l">Temps moyen par question</div></div>
+    </div>
+    <h2>Évolution des examens blancs</h2>
+    <div class="card">${exams.length ? scoreChart(exams) : '<span class="muted">Pas encore d\'examen blanc.</span>'}</div>
+    <h2>Réussite par thème <span class="muted" style="font-weight:400;font-size:.9rem">(200 dernières réponses)</span></h2>
+    <div class="card">${themeBars(all.slice(-200), true)}</div>
+    <h2>Mémorisation (révision espacée)</h2>
+    <div class="card">
+      <p class="muted" style="margin-top:0">Chaque bonne réponse fait monter la question d'une boîte et espace la prochaine révision (0, 1, 3, 7, 14, 30 jours). Une erreur la renvoie en boîte 0. Une question est « maîtrisée » à partir de la boîte ${MASTERED_BOX}.</p>
+      <div class="boxes"><div><b>${unseen}</b>jamais vues</div>${boxes.map((n, b) => `<div><b>${n}</b>boîte ${b}</div>`).join("")}</div>
+    </div>
+    <h2>Questions les plus ratées</h2>
+    <div class="card">${missed.length ? `<table><tr><th>Question</th><th>Bonne réponse</th><th>Erreurs</th></tr>${missed.map((q) => `<tr><td>${esc(q.q)}</td><td>${esc(q.a[0])}</td><td>${st[q.id].wrong}/${st[q.id].seen}</td></tr>`).join("")}</table>` : "Aucune erreur enregistrée."}</div>
+    <h2>Historique</h2>
+    <div class="card"><table><tr><th>Date</th><th>Mode</th><th>Score</th><th></th></tr>
+      ${data.attempts.slice().reverse().map((a) => `<tr><td>${new Date(a.finishedAt).toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" })}</td>
+        <td>${a.mode === "exam" ? "Examen blanc" : a.mode === "theme" ? "Thème : " + THEMES[a.theme].name : "Révision"}</td>
+        <td>${a.score}/${a.total}</td><td><a href="#/resultat/${a.id}">détail</a></td></tr>`).join("")}</table></div>`;
+}
+
+// ---------- Routage et événements ----------
+function render() {
+  const h = location.hash || "#/";
+  if (h !== "#/quiz" && session) { clearInterval(timerHandle); session = null; }
+  document.querySelectorAll("[data-nav]").forEach((a) => a.classList.toggle("active", h === "#/" + (a.dataset.nav === "home" ? "" : a.dataset.nav)));
+  if (h === "#/quiz") $app.innerHTML = viewQuiz();
+  else if (h === "#/bilan") $app.innerHTML = viewBilan();
+  else if (h.startsWith("#/resultat/")) $app.innerHTML = viewResult(h.slice(11));
+  else $app.innerHTML = viewHome();
+}
+
+function recordTime(it) {
+  if (it.shownAt) { it.timeMs += Date.now() - it.shownAt; it.shownAt = 0; }
+}
+
+$app.addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  if (b.dataset.start) return startSession(b.dataset.start, document.getElementById("theme")?.value);
+  if (!session) return;
+  const it = session.items[session.index];
+  if (b.dataset.choice !== undefined) { it.chosen = it.choices[+b.dataset.choice]; it.at = Date.now(); }
+  else if (b.dataset.check !== undefined) { recordTime(it); session.revealed = true; }
+  else if (b.dataset.next !== undefined) {
+    if (session.index === session.items.length - 1) return finishSession();
+    session.index++; session.revealed = false;
+  }
+  else if (b.dataset.go) { recordTime(it); session.index += +b.dataset.go; }
+  else if (b.dataset.jump) { recordTime(it); session.index = +b.dataset.jump; }
+  else if (b.dataset.finish !== undefined) {
+    const missing = session.items.filter((x) => x.chosen === null).length;
+    if (missing && !confirm(`${missing} question(s) sans réponse. Rendre la copie quand même ?`)) return;
+    recordTime(it);
+    return finishSession();
+  }
+  render();
+});
+
+window.addEventListener("hashchange", render);
+window.addEventListener("beforeunload", (e) => { if (session) e.preventDefault(); });
+loadData().then(render);

@@ -1,0 +1,18 @@
+/* HomeLab shared app bar + footer (injected by chrome.js). Everything is prefixed lab-. */
+.lab-bar { box-sizing: border-box; height: 44px; display: flex; align-items: center; gap: 4px; margin: 0;
+  padding: 0 max(12px, calc((100% - 1200px) / 2)); background: var(--surface); border-bottom: 1px solid var(--border);
+  font: 500 13px/1 var(--font-body); color: var(--ink-2); overflow-x: auto; scrollbar-width: none; position: relative; z-index: 50; }
+.lab-bar::-webkit-scrollbar { display: none; }
+.lab-bar a { color: inherit; text-decoration: none; padding: 7px 10px; border-radius: 6px; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; margin: 0; }
+.lab-bar a:hover { background: var(--surface-2); color: var(--ink); }
+.lab-bar a[aria-current="page"] { color: var(--ink); background: var(--surface-2); box-shadow: inset 0 -2px 0 var(--lab-c, var(--accent)); }
+.lab-bar .lab-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--lab-c, var(--accent)); flex: none; }
+.lab-bar .lab-home { font: 700 14px/1 var(--font-display); color: var(--ink); margin-right: 6px; }
+.lab-bar .lab-sp { flex: 1; }
+.lab-bar button { appearance: none; border: 1px solid var(--border); background: transparent; color: var(--ink-2); font: 500 12px/1 var(--font-body);
+  padding: 6px 10px; border-radius: 6px; cursor: pointer; white-space: nowrap; margin: 0; }
+.lab-bar button:hover { color: var(--ink); border-color: var(--accent); }
+.lab-foot { box-sizing: border-box; max-width: 1200px; margin: 40px auto 0; padding: 18px 16px 28px; border-top: 1px solid var(--border);
+  font: 400 12px/1.5 var(--font-body); color: var(--ink-muted); display: flex; flex-wrap: wrap; gap: 6px 16px; justify-content: space-between; }
+.lab-foot a { color: inherit; }
+@media print { .lab-bar, .lab-foot { display: none; } }
