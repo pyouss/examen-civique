@@ -5,6 +5,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP01",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Complétez les paroles de la Marseillaise \"Allons enfants de la patrie...\"",
 "a": [
@@ -18,6 +19,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP02",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Dans le cadre d'un entretien d'embauche, que peut-on demander au candidat ?",
 "a": [
@@ -31,6 +33,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP03",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Déclarer ses revenus aux services fiscaux est :",
 "a": [
@@ -44,6 +47,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP04",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "En France, les impôts permettent de financer les dépenses publiques. Quelle proposition est correcte ?",
 "a": [
@@ -57,6 +61,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP05",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "La liberté d'association est :",
 "a": [
@@ -70,6 +75,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP06",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "La liberté d'expression sur les réseaux sociaux en France est :",
 "a": [
@@ -83,6 +89,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP07",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Lequel de ces prénoms évoque un symbole de la République ?",
 "a": [
@@ -96,6 +103,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP08",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Lequel de ces symboles représente la République française ?",
 "a": [
@@ -109,6 +117,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP09",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Où peut-on voir la devise de la République ?",
 "a": [
@@ -122,6 +131,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP10",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Lesquels sont des symboles officiels de la République française ?",
 "a": [
@@ -135,6 +145,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP11",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Peut-on brûler publiquement un drapeau français ?",
 "a": [
@@ -148,6 +159,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP12",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Quand la sécurité sociale a-t-elle été établie en France ?",
 "a": [
@@ -161,6 +173,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP13",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Que commémore la fête nationale ?",
 "a": [
@@ -174,6 +187,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP14",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Que porte Marianne sur la tête ?",
 "a": [
@@ -187,6 +201,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP15",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Quel symbole de la République peut-on voir sur les maillots de l'équipe de France de football ?",
 "a": [
@@ -200,6 +215,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP16",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Quelle est la devise de la République française ?",
 "a": [
@@ -213,6 +229,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP17",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Qu'est-ce que la liberté d'association ?",
 "a": [
@@ -226,6 +243,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP18",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Qu'est-ce qu'une liberté ?",
 "a": [
@@ -239,6 +257,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP19",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Sur quel document peut-on voir Marianne ?",
 "a": [
@@ -252,6 +271,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP20",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Une des valeurs de la devise républicaine est l'Égalité. Qu'est-ce que cela signifie ?",
 "a": [
@@ -265,6 +285,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP21",
 "t": "P",
+"n": "P1",
 "o": 1,
 "q": "Une personne peut-elle changer librement de religion en France ?",
 "a": [
@@ -278,6 +299,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP22",
 "t": "P",
+"n": "P2",
 "o": 1,
 "q": "Que peut faire un usager du service public dans une mairie ?",
 "a": [
@@ -291,6 +313,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP23",
 "t": "P",
+"n": "P2",
 "o": 1,
 "q": "En France, il est possible pour l'État de financer :",
 "a": [
@@ -304,6 +327,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP24",
 "t": "P",
+"n": "P2",
 "o": 1,
 "q": "En quelle année la loi de séparation des Églises et de l'État a-t-elle été votée ?",
 "a": [
@@ -317,6 +341,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP25",
 "t": "P",
+"n": "P2",
 "o": 1,
 "q": "Que dit la loi de 1905 ?",
 "a": [
@@ -330,6 +355,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP26",
 "t": "P",
+"n": "P2",
 "o": 1,
 "q": "Que garantit le principe de laïcité ?",
 "a": [
@@ -343,6 +369,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP27",
 "t": "P",
+"n": "P2",
 "o": 1,
 "q": "Quel jour célèbre-t-on officiellement la laïcité en France ?",
 "a": [
@@ -356,6 +383,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP28",
 "t": "P",
+"n": "P2",
 "o": 1,
 "q": "Quel symbole religieux peut être porté dans une école publique dans le respect de la laïcité ?",
 "a": [
@@ -369,6 +397,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP29",
 "t": "P",
+"n": "P2",
 "o": 1,
 "q": "Quel terme désigne précisément la haine ou les préjugés contre les Juifs ?",
 "a": [
@@ -382,6 +411,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP30",
 "t": "P",
+"n": "P2",
 "o": 1,
 "q": "Quel texte est considéré comme le texte fondateur de la laïcité ?",
 "a": [
@@ -395,6 +425,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP31",
 "t": "P",
+"n": "P2",
 "o": 1,
 "q": "Quelle institution française doit rester neutre en matière de religion ?",
 "a": [
@@ -408,6 +439,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP32",
 "t": "P",
+"n": "P2",
 "o": 1,
 "q": "Qu'est-ce que la laïcité ?",
 "a": [
@@ -421,6 +453,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP33",
 "t": "P",
+"n": "P2",
 "o": 1,
 "q": "À l'école, la charte de la laïcité permet de :",
 "a": [
@@ -434,6 +467,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP34",
 "t": "P",
+"n": "P2",
 "o": 1,
 "q": "Qui doit respecter et veiller à la neutralité religieuse dans les services publics ?",
 "a": [
@@ -447,6 +481,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OP35",
 "t": "P",
+"n": "P2",
 "o": 1,
 "q": "Une personne déclare ne croire en aucun dieu. On peut dire :",
 "a": [
@@ -460,6 +495,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI01",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Comment est désigné le Premier ministre ?",
 "a": [
@@ -473,6 +509,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI02",
 "t": "I",
+"n": "I1",
 "o": 1,
 "q": "Qui peut se présenter aux élections présidentielles ?",
 "a": [
@@ -486,6 +523,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI03",
 "t": "I",
+"n": "I1",
 "o": 1,
 "q": "À qui appartient la souveraineté nationale ?",
 "a": [
@@ -499,6 +537,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI04",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Qui est élu lors des élections municipales ?",
 "a": [
@@ -512,6 +551,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI05",
 "t": "I",
+"n": "I1",
 "o": 1,
 "q": "L'inscription sur les listes électorales est :",
 "a": [
@@ -525,6 +565,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI06",
 "t": "I",
+"n": "I1",
 "o": 1,
 "q": "Quelle condition est nécessaire pour voter aux élections présidentielles ?",
 "a": [
@@ -538,6 +579,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI07",
 "t": "I",
+"n": "I1",
 "o": 1,
 "q": "Quelle condition faut-il remplir pour être candidat aux élections municipales ?",
 "a": [
@@ -551,6 +593,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI08",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Parmi ces autorités, laquelle est élue ?",
 "a": [
@@ -564,6 +607,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI09",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Quelles sont les fonctions du maire ?",
 "a": [
@@ -577,6 +621,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI10",
 "t": "I",
+"n": "I1",
 "o": 1,
 "q": "Qui peut se présenter aux élections présidentielles ?",
 "a": [
@@ -590,6 +635,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI11",
 "t": "I",
+"n": "I1",
 "o": 1,
 "q": "Une personne, n'ayant pas d'accès à internet, veut s'inscrire sur les listes électorales pour pouvoir voter aux prochaines élections politiques. Où peut-elle s'inscrire ?",
 "a": [
@@ -603,6 +649,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI12",
 "t": "I",
+"n": "I1",
 "o": 1,
 "q": "À quel âge peut-on devenir électeur ?",
 "a": [
@@ -616,6 +663,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI13",
 "t": "I",
+"n": "I1",
 "o": 1,
 "q": "En France, est-ce obligatoire de voter ?",
 "a": [
@@ -629,6 +677,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI14",
 "t": "I",
+"n": "I1",
 "o": 1,
 "q": "A-t-on le droit de ne pas respecter une loi ?",
 "a": [
@@ -642,6 +691,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI15",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Comment sont désignés les députés ?",
 "a": [
@@ -655,6 +705,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI16",
 "t": "I",
+"n": "I1",
 "o": 1,
 "q": "Qui vote les lois ?",
 "a": [
@@ -668,6 +719,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI17",
 "t": "I",
+"n": "I1",
 "o": 1,
 "q": "La séparation des pouvoirs est un principe fondamental. Quels sont les trois pouvoirs concernés ?",
 "a": [
@@ -681,6 +733,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI18",
 "t": "I",
+"n": "I1",
 "o": 1,
 "q": "Qu'est-ce que l'État de droit ?",
 "a": [
@@ -694,6 +747,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI19",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Quelles sont les durées du mandat du conseil municipal et du maire ?",
 "a": [
@@ -707,6 +761,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI20",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Qui est élu lors des élections législatives ?",
 "a": [
@@ -720,6 +775,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI21",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Quelle est la durée du mandat du Président de la République française ?",
 "a": [
@@ -733,6 +789,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI22",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Quelle est la durée du mandat des députés ?",
 "a": [
@@ -746,6 +803,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI23",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Quelle est la durée du mandat des sénateurs ?",
 "a": [
@@ -759,6 +817,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI24",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Qui dirige l'action du gouvernement ?",
 "a": [
@@ -772,6 +831,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI25",
 "t": "I",
+"n": "I1",
 "o": 1,
 "q": "En France, est-ce possible d'adhérer à un parti politique ?",
 "a": [
@@ -785,6 +845,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI26",
 "t": "I",
+"n": "I1",
 "o": 1,
 "q": "Qui sanctionne l'auteur d'un vol ?",
 "a": [
@@ -798,6 +859,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI27",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Qui gère les collèges publics ?",
 "a": [
@@ -811,6 +873,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI28",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Qui gère les écoles primaires et maternelles publiques ?",
 "a": [
@@ -824,6 +887,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI29",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Comment sont désignés les maires ?",
 "a": [
@@ -837,6 +901,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI30",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Quelle collectivité territoriale est responsable des transports régionaux ?",
 "a": [
@@ -850,6 +915,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI31",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Quelle est l'une des voies possibles pour modifier la Constitution ?",
 "a": [
@@ -863,6 +929,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI32",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Qui assure l'intérim du président de la République en cas de décès ?",
 "a": [
@@ -876,6 +943,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI33",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Quel est le rôle du Conseil constitutionnel ?",
 "a": [
@@ -889,6 +957,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI34",
 "t": "I",
+"n": "I1",
 "o": 1,
 "q": "Quelle condition est obligatoire pour se présenter à l'élection présidentielle ?",
 "a": [
@@ -902,6 +971,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI35",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Combien y a-t-il de départements en France ?",
 "a": [
@@ -915,6 +985,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI36",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Comment est organisé le découpage administratif de la France ?",
 "a": [
@@ -928,6 +999,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI37",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Qui représente l'État dans un département ?",
 "a": [
@@ -941,6 +1013,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI38",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Quel est le rôle du Président de la République ?",
 "a": [
@@ -954,6 +1027,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI39",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Quel est le rôle du Premier ministre ?",
 "a": [
@@ -967,6 +1041,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI40",
 "t": "I",
+"n": "I2",
 "o": 1,
 "q": "Quel est le rôle du Défenseur des droits ?",
 "a": [
@@ -980,6 +1055,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI41",
 "t": "I",
+"n": "I3",
 "o": 1,
 "q": "En quelle année la citoyenneté européenne a-t-elle été créée ?",
 "a": [
@@ -993,6 +1069,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI42",
 "t": "I",
+"n": "I3",
 "o": 1,
 "q": "Qui a composé l'hymne de l'Union européenne ?",
 "a": [
@@ -1006,6 +1083,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI43",
 "t": "I",
+"n": "I3",
 "o": 1,
 "q": "Quand est célébrée la journée de l'Europe ?",
 "a": [
@@ -1019,6 +1097,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI44",
 "t": "I",
+"n": "I3",
 "o": 1,
 "q": "Où est le siège de la Banque centrale européenne ?",
 "a": [
@@ -1032,6 +1111,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI45",
 "t": "I",
+"n": "I3",
 "o": 1,
 "q": "Où est le siège de la Commission européenne ?",
 "a": [
@@ -1045,6 +1125,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI46",
 "t": "I",
+"n": "I3",
 "o": 1,
 "q": "Qui siège au Parlement européen ?",
 "a": [
@@ -1058,6 +1139,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI47",
 "t": "I",
+"n": "I3",
 "o": 1,
 "q": "Combien d'États font partie de l'Union européenne au 1er janvier 2025 ?",
 "a": [
@@ -1071,6 +1153,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI48",
 "t": "I",
+"n": "I3",
 "o": 1,
 "q": "En quelle année le traité de Maastricht, qui marque la fondation de l'Union européenne, a-t-il été signé ?",
 "a": [
@@ -1084,6 +1167,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI49",
 "t": "I",
+"n": "I3",
 "o": 1,
 "q": "Quel traité concerne la construction de l'Union européenne ?",
 "a": [
@@ -1097,6 +1181,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI50",
 "t": "I",
+"n": "I3",
 "o": 1,
 "q": "Quel État a quitté l'Union Européenne en 2020 ?",
 "a": [
@@ -1110,6 +1195,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI51",
 "t": "I",
+"n": "I3",
 "o": 1,
 "q": "Quel est l'hymne de l'Union Européenne ?",
 "a": [
@@ -1123,6 +1209,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI52",
 "t": "I",
+"n": "I3",
 "o": 1,
 "q": "De quoi est composé le drapeau européen ?",
 "a": [
@@ -1136,6 +1223,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI53",
 "t": "I",
+"n": "I3",
 "o": 1,
 "q": "Qui élit les députés européens ?",
 "a": [
@@ -1149,6 +1237,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OI54",
 "t": "I",
+"n": "I3",
 "o": 1,
 "q": "Où est le siège du Parlement européen ?",
 "a": [
@@ -1162,6 +1251,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD01",
 "t": "D",
+"n": "D1",
 "o": 1,
 "q": "À quoi sert le droit de grève ?",
 "a": [
@@ -1175,6 +1265,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD02",
 "t": "D",
+"n": "D1",
 "o": 1,
 "q": "Au nom de quoi l'État justifie-t-il la restriction des droits ?",
 "a": [
@@ -1188,6 +1279,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD03",
 "t": "D",
+"n": "D1",
 "o": 1,
 "q": "Laquelle de ces citations est inscrite dans la Déclaration des Droits de l'Homme et du Citoyen de 1789 ?",
 "a": [
@@ -1201,6 +1293,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD04",
 "t": "D",
+"n": "D1",
 "o": 1,
 "q": "L'article 4 de la Déclaration des droits de l'homme et du citoyen affirme que \"la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui\". Qu'est-ce que cela signifie ?",
 "a": [
@@ -1214,6 +1307,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD05",
 "t": "D",
+"n": "D1",
 "o": 1,
 "q": "Que dit l'article 1er de la Constitution française ?",
 "a": [
@@ -1227,6 +1321,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD06",
 "t": "D",
+"n": "D1",
 "o": 1,
 "q": "Que garantit la liberté de la presse ?",
 "a": [
@@ -1240,6 +1335,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD07",
 "t": "D",
+"n": "D1",
 "o": 1,
 "q": "Que permet la liberté de circulation ?",
 "a": [
@@ -1253,6 +1349,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD08",
 "t": "D",
+"n": "D1",
 "o": 1,
 "q": "Que signifie être citoyen d'un État ?",
 "a": [
@@ -1266,6 +1363,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD09",
 "t": "D",
+"n": "D1",
 "o": 1,
 "q": "Que sont les droits fondamentaux ?",
 "a": [
@@ -1279,6 +1377,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD10",
 "t": "D",
+"n": "D1",
 "o": 1,
 "q": "Quel droit protège une personne contre une arrestation arbitraire ?",
 "a": [
@@ -1292,6 +1391,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD11",
 "t": "D",
+"n": "D1",
 "o": 1,
 "q": "Quel est le texte fondateur établissant les droits et les devoirs de chaque citoyen ?",
 "a": [
@@ -1305,6 +1405,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD12",
 "t": "D",
+"n": "D1",
 "o": 1,
 "q": "Quel texte affirme que tous les hommes naissent libres et égaux en droits ?",
 "a": [
@@ -1318,6 +1419,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD13",
 "t": "D",
+"n": "D1",
 "o": 1,
 "q": "Quelle situation est une atteinte à la dignité humaine ?",
 "a": [
@@ -1331,6 +1433,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD14",
 "t": "D",
+"n": "D1",
 "o": 1,
 "q": "Qu'est-ce que la liberté d'expression ?",
 "a": [
@@ -1344,6 +1447,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD15",
 "t": "D",
+"n": "D1",
 "o": 1,
 "q": "Suite à une interpellation par la police, il est possible de :",
 "a": [
@@ -1357,6 +1461,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD16",
 "t": "D",
+"n": "D1",
 "o": 1,
 "q": "Tous les citoyens français ont-ils une religion ?",
 "a": [
@@ -1370,6 +1475,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD17",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "À quel âge est la majorité numérique en France ?",
 "a": [
@@ -1383,6 +1489,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD18",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "Dans lequel de ces endroits est-on autorisé à fumer ?",
 "a": [
@@ -1396,6 +1503,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD19",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "En France, la conduite sans permis d'une moto est :",
 "a": [
@@ -1409,6 +1517,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD20",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "En quoi consiste le devoir de solidarité ?",
 "a": [
@@ -1422,6 +1531,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD21",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "Est-ce légal d'être marié à plusieurs personnes en même temps ?",
 "a": [
@@ -1435,6 +1545,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD22",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "Est-ce obligatoire de déclarer ses impôts chaque année en France ?",
 "a": [
@@ -1448,6 +1559,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD23",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "Est-il obligatoire de porter secours à une personne en danger ?",
 "a": [
@@ -1461,6 +1573,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD24",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "Être juré d'assises est :",
 "a": [
@@ -1474,6 +1587,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD25",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "La vente d'alcool en France est interdite aux personnes de moins de :",
 "a": [
@@ -1487,6 +1601,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD26",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "Le non-respect du code de la route est :",
 "a": [
@@ -1500,6 +1615,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD27",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "Lequel de ces crimes ou délits peut entrainer la privation des droits civils et politiques par un juge ?",
 "a": [
@@ -1513,6 +1629,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD28",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "Pour obtenir une carte d'identité, il faut :",
 "a": [
@@ -1526,6 +1643,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD29",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "Pour quel motif peut-on limiter la liberté d'expression ?",
 "a": [
@@ -1539,6 +1657,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD30",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "Que doit faire un citoyen s'il est appelé à être juré dans un procès d'assises ?",
 "a": [
@@ -1552,6 +1671,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD31",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "Quel est l'âge de la majorité civile en France ?",
 "a": [
@@ -1565,6 +1685,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD32",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "Quel est l'un des devoirs principaux d'un citoyen français ?",
 "a": [
@@ -1578,6 +1699,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD33",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "Quelle est l'infraction la plus grave ?",
 "a": [
@@ -1591,6 +1713,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD34",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "Qu'est-ce que la citoyenneté numérique ?",
 "a": [
@@ -1604,6 +1727,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD35",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "Qu'est-ce que le devoir de mémoire ?",
 "a": [
@@ -1617,6 +1741,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OD36",
 "t": "D",
+"n": "D2",
 "o": 1,
 "q": "Une personne est privée de ses droits civils et politiques pendant 5 ans suite à une condamnation. Parmi ces propositions laquelle est correcte ? Pendant 5 ans,...",
 "a": [
@@ -1630,6 +1755,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH01",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Parmi ces textes, lequel a été adopté sous Napoléon Ier ?",
 "a": [
@@ -1643,6 +1769,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH02",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Qui a été président de la Ve République ?",
 "a": [
@@ -1656,6 +1783,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH03",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Que signifie la date du 14 juillet pour les Français ?",
 "a": [
@@ -1669,6 +1797,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH04",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Lequel de ces pays est un pays fondateur de l'Union Européenne ?",
 "a": [
@@ -1682,6 +1811,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH05",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Dans quelle région est située une partie des plages du débarquement ayant permis d'engager la libération de la France ?",
 "a": [
@@ -1695,6 +1825,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH06",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Dans quelle ville les rois de France étaient-ils couronnés ?",
 "a": [
@@ -1708,6 +1839,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH07",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Quel roi de France a été guillotiné pendant la Révolution française ?",
 "a": [
@@ -1721,6 +1853,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH08",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "En quelle année a débuté la Révolution française ?",
 "a": [
@@ -1734,6 +1867,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH09",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "En quelle année Napoléon Ier est-il devenu empereur ?",
 "a": [
@@ -1747,6 +1881,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH10",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Lequel de ces personnages a un lien avec la République française ?",
 "a": [
@@ -1760,6 +1895,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH11",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "De quand date l'appel à la résistance du général de Gaulle ?",
 "a": [
@@ -1773,6 +1909,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH12",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Qu'est-ce que la Shoah ?",
 "a": [
@@ -1786,6 +1923,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH13",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Quel pays a été une colonie française ?",
 "a": [
@@ -1799,6 +1937,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH14",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Depuis quand les Français élisent-ils le président de la République au suffrage universel direct ?",
 "a": [
@@ -1812,6 +1951,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH15",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "En quelle année l'Union européenne a-t-elle été fondée?",
 "a": [
@@ -1825,6 +1965,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH16",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Quand a eu lieu la Seconde guerre mondiale ?",
 "a": [
@@ -1838,6 +1979,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH17",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Quand a eu lieu la Première guerre mondiale ?",
 "a": [
@@ -1851,6 +1993,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH18",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Sous quel président a été abolie la peine de mort en France ?",
 "a": [
@@ -1864,6 +2007,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH19",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Que célèbre-t-on le 8 mai ?",
 "a": [
@@ -1877,6 +2021,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH20",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Quelle est la première étape de la construction européenne en 1951 ?",
 "a": [
@@ -1890,6 +2035,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH21",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Qui était une figure de la Résistance française pendant la Seconde Guerre mondiale ?",
 "a": [
@@ -1903,6 +2049,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH22",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Le 11 novembre est un jour férié. À quoi correspond cette date ?",
 "a": [
@@ -1916,6 +2063,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH23",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Depuis quand l'esclavage a-t-il été aboli en France ?",
 "a": [
@@ -1929,6 +2077,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH24",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Qui a aboli l'esclavage en France ?",
 "a": [
@@ -1942,6 +2091,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH25",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Depuis quelle année l'école publique est-elle gratuite ?",
 "a": [
@@ -1955,6 +2105,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH26",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "En 1944, qu'est-ce qui a changé pour les femmes ?",
 "a": [
@@ -1968,6 +2119,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH27",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Quelle organisation a été créée en 1945 après la Seconde Guerre mondiale ?",
 "a": [
@@ -1981,6 +2133,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH28",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "En quelle année l'euro est-il devenu la monnaie officielle de la France ?",
 "a": [
@@ -1994,6 +2147,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH29",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Lors de la seconde guerre mondiale, à quelle date la ville de Paris a-t-elle été libérée ?",
 "a": [
@@ -2007,6 +2161,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH30",
 "t": "H",
+"n": "H1",
 "o": 1,
 "q": "Quel était le principal port français impliqué dans la traite négrière au XVIIIe siècle ?",
 "a": [
@@ -2020,6 +2175,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH31",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Quel célèbre philosophe des Lumières a dénoncé l'esclavage ?",
 "a": [
@@ -2033,6 +2189,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH32",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Quel peintre est français ?",
 "a": [
@@ -2046,6 +2203,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH33",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Quel plat est une spécialité de la cuisine française ?",
 "a": [
@@ -2059,6 +2217,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH34",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Qui était Marie Curie ?",
 "a": [
@@ -2072,6 +2231,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH35",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Qui a peint \"La liberté guidant le peuple\" ?",
 "a": [
@@ -2085,6 +2245,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH36",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Dans quel grand musée parisien est exposée la Joconde ?",
 "a": [
@@ -2098,6 +2259,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH37",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Quel château célèbre se trouve près de Paris et symbolise le pouvoir royal de Louis XIV ?",
 "a": [
@@ -2111,6 +2273,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH38",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Où peut-on voir des peintures préhistoriques en France ?",
 "a": [
@@ -2124,6 +2287,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH39",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Quel peintre célèbre a peint les Nymphéas ?",
 "a": [
@@ -2137,6 +2301,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH40",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Pendant quelles journées peut-on visiter gratuitement des lieux culturels en France ?",
 "a": [
@@ -2150,6 +2315,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH41",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Que symbolise le 1er mai ?",
 "a": [
@@ -2163,6 +2329,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH42",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Qui était Monsieur Rouget de Lisle ?",
 "a": [
@@ -2176,6 +2343,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH43",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "À quelle occasion a été construite la Tour Eiffel ?",
 "a": [
@@ -2189,6 +2357,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH44",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quelle chaîne de montagnes est située entre la France et l'Italie ?",
 "a": [
@@ -2202,6 +2371,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH45",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Qui était Molière ?",
 "a": [
@@ -2215,6 +2385,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH46",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Qui était Charles Baudelaire ?",
 "a": [
@@ -2228,6 +2399,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH47",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Qui était George Sand ?",
 "a": [
@@ -2241,6 +2413,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH48",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Qui était Simone de Beauvoir ?",
 "a": [
@@ -2254,6 +2427,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH49",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Qui était Albert Camus ?",
 "a": [
@@ -2267,6 +2441,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH50",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Qui était Marguerite Yourcenar ?",
 "a": [
@@ -2280,6 +2455,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH51",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Qui était Paul Cézanne ?",
 "a": [
@@ -2293,6 +2469,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH52",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Qui était Auguste Rodin ?",
 "a": [
@@ -2306,6 +2483,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH53",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Qui était un célèbre compositeur français ?",
 "a": [
@@ -2319,6 +2497,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH54",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Qui était Auguste Renoir ?",
 "a": [
@@ -2332,6 +2511,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH55",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Quel musée est situé à Paris ?",
 "a": [
@@ -2345,6 +2525,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH56",
 "t": "H",
+"n": "H3",
 "o": 1,
 "q": "Quel monument historique se trouve sur une île en Normandie ?",
 "a": [
@@ -2358,6 +2539,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH57",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quelle ville française fait partie des 10 plus grandes métropoles du pays ?",
 "a": [
@@ -2371,6 +2553,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH58",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quelle île fait partie des Antilles françaises ?",
 "a": [
@@ -2384,6 +2567,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH59",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quelle île est française ?",
 "a": [
@@ -2397,6 +2581,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH60",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quelle est la plus haute montagne de France ?",
 "a": [
@@ -2410,6 +2595,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH61",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quelle île française est située dans l'océan indien ?",
 "a": [
@@ -2423,6 +2609,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH62",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quel département français a une frontière avec le Brésil ?",
 "a": [
@@ -2436,6 +2623,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH63",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "De quelle ville française décolle la fusée Ariane ?",
 "a": [
@@ -2449,6 +2637,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH64",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quelle mer ou océan borde la France métropolitaine ?",
 "a": [
@@ -2462,6 +2651,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH66",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quelle île est un département d'outre-mer français ?",
 "a": [
@@ -2475,6 +2665,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH67",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Qu'est-ce que la France d'outre-mer ?",
 "a": [
@@ -2488,6 +2679,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH68",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quelle est la population approximative de la France en 2025 ?",
 "a": [
@@ -2501,6 +2693,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH69",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quel est le principal port maritime de France ?",
 "a": [
@@ -2514,6 +2707,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH70",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Combien y a-t-il de régions en France métropolitaine ?",
 "a": [
@@ -2527,6 +2721,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH71",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quelle île française se trouve au sud-est du continent africain ?",
 "a": [
@@ -2540,6 +2735,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH72",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quel est le chef-lieu de la région Auvergne-Rhône-Alpes ?",
 "a": [
@@ -2553,6 +2749,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH73",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quel est le chef-lieu de la région Bretagne ?",
 "a": [
@@ -2566,6 +2763,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH74",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quel est le chef-lieu de la région Provence-Alpes-Côte d'Azur ?",
 "a": [
@@ -2579,6 +2777,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH75",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quel est le 101ème département français depuis 2011 ?",
 "a": [
@@ -2592,6 +2791,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH76",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quelle région française est réputée pour ses stations de ski ?",
 "a": [
@@ -2605,6 +2805,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OH77",
 "t": "H",
+"n": "H2",
 "o": 1,
 "q": "Quel fleuve traverse Paris ?",
 "a": [
@@ -2618,6 +2819,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS01",
 "t": "S",
+"n": "S1",
 "o": 1,
 "q": "Où faut-il déclarer la naissance d'un enfant ?",
 "a": [
@@ -2631,6 +2833,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS02",
 "t": "S",
+"n": "S1",
 "o": 1,
 "q": "Quelle action peut réaliser le locataire d'un logement sans l'autorisation du propriétaire ?",
 "a": [
@@ -2644,6 +2847,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS03",
 "t": "S",
+"n": "S1",
 "o": 1,
 "q": "Quel mariage est reconnu légalement ?",
 "a": [
@@ -2657,6 +2861,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS04",
 "t": "S",
+"n": "S1",
 "o": 1,
 "q": "Le stationnement sur une place réservée aux personnes handicapées :",
 "a": [
@@ -2670,6 +2875,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS05",
 "t": "S",
+"n": "S1",
 "o": 1,
 "q": "Si une machine à laver est cassée, il est possible de :",
 "a": [
@@ -2683,6 +2889,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS06",
 "t": "S",
+"n": "S1",
 "o": 1,
 "q": "Dans quel cas faut-il déclarer son enfant au service d'état civil ?",
 "a": [
@@ -2696,6 +2903,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS07",
 "t": "S",
+"n": "S1",
 "o": 1,
 "q": "Quand faut-il déclarer son enfant au service d'état civil  ?",
 "a": [
@@ -2709,6 +2917,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS08",
 "t": "S",
+"n": "S2",
 "o": 1,
 "q": "Quel numéro d'urgence permet d'appeler la police ?",
 "a": [
@@ -2722,6 +2931,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS09",
 "t": "S",
+"n": "S2",
 "o": 1,
 "q": "Quel numéro d'urgence permet d'appeler le SAMU ?",
 "a": [
@@ -2735,6 +2945,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS10",
 "t": "S",
+"n": "S4",
 "o": 1,
 "q": "Auprès de quelle institution les parents peuvent inscrire leurs enfants à l'école publique ?",
 "a": [
@@ -2748,6 +2959,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS11",
 "t": "S",
+"n": "S4",
 "o": 1,
 "q": "En cas de divorce, qui exerce l'autorité parentale ?",
 "a": [
@@ -2761,6 +2973,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS12",
 "t": "S",
+"n": "S1",
 "o": 1,
 "q": "Quelle aide permet aux personnes qui ont des difficultés financières d'avoir un avocat ?",
 "a": [
@@ -2774,6 +2987,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS13",
 "t": "S",
+"n": "S1",
 "o": 1,
 "q": "Qui peut demander le divorce de personnes mariées ?",
 "a": [
@@ -2787,6 +3001,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS14",
 "t": "S",
+"n": "S2",
 "o": 1,
 "q": "Auprès de quel organisme faut-il demander le remboursement des frais de santé ?",
 "a": [
@@ -2800,6 +3015,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS15",
 "t": "S",
+"n": "S2",
 "o": 1,
 "q": "La contraception :",
 "a": [
@@ -2813,6 +3029,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS16",
 "t": "S",
+"n": "S2",
 "o": 1,
 "q": "À quoi sert la carte Vitale ?",
 "a": [
@@ -2826,6 +3043,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS17",
 "t": "S",
+"n": "S2",
 "o": 1,
 "q": "À quoi sert une mutuelle santé ?",
 "a": [
@@ -2839,6 +3057,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS18",
 "t": "S",
+"n": "S2",
 "o": 1,
 "q": "Qu'est-ce que le tiers payant ?",
 "a": [
@@ -2852,6 +3071,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS19",
 "t": "S",
+"n": "S2",
 "o": 1,
 "q": "L'inscription à l'Assurance maladie est :",
 "a": [
@@ -2865,6 +3085,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS20",
 "t": "S",
+"n": "S2",
 "o": 1,
 "q": "L'avortement est-il possible en France ?",
 "a": [
@@ -2878,6 +3099,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS21",
 "t": "S",
+"n": "S3",
 "o": 1,
 "q": "Travailler sans être déclaré est :",
 "a": [
@@ -2891,6 +3113,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS22",
 "t": "S",
+"n": "S3",
 "o": 1,
 "q": "Qu'est-ce que le SMIC ?",
 "a": [
@@ -2904,6 +3127,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS23",
 "t": "S",
+"n": "S3",
 "o": 1,
 "q": "Quelle est la première démarche à réaliser pour chercher un emploi ?",
 "a": [
@@ -2917,6 +3141,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS24",
 "t": "S",
+"n": "S3",
 "o": 1,
 "q": "Quelle est la durée légale du temps de travail par semaine ?",
 "a": [
@@ -2930,6 +3155,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS25",
 "t": "S",
+"n": "S3",
 "o": 1,
 "q": "Qui peut demander un congé parental d'éducation ?",
 "a": [
@@ -2943,6 +3169,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS26",
 "t": "S",
+"n": "S3",
 "o": 1,
 "q": "Une personne étrangère, en situation régulière, peut créer son entreprise :",
 "a": [
@@ -2956,6 +3183,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS27",
 "t": "S",
+"n": "S3",
 "o": 1,
 "q": "Une femme peut-elle créer son entreprise ?",
 "a": [
@@ -2969,6 +3197,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS28",
 "t": "S",
+"n": "S3",
 "o": 1,
 "q": "Quels sont les textes qui définissent les règles au travail ?",
 "a": [
@@ -2982,6 +3211,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS29",
 "t": "S",
+"n": "S3",
 "o": 1,
 "q": "Quelles sont les affaires traitées par le conseil de prud'hommes ?",
 "a": [
@@ -2995,6 +3225,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS30",
 "t": "S",
+"n": "S3",
 "o": 1,
 "q": "Qui a le droit de se syndiquer ?",
 "a": [
@@ -3008,6 +3239,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS31",
 "t": "S",
+"n": "S3",
 "o": 1,
 "q": "Est-il possible de licencier une femme enceinte ou en congé maternité, en raison de sa grossesse ?",
 "a": [
@@ -3021,6 +3253,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS32",
 "t": "S",
+"n": "S4",
 "o": 1,
 "q": "L'instruction des enfants est obligatoire de :",
 "a": [
@@ -3034,6 +3267,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS33",
 "t": "S",
+"n": "S4",
 "o": 1,
 "q": "Des parents ne respectent pas l'obligation d'instruction pour leurs enfants. Quelle sanction maximale risquent-ils ?",
 "a": [
@@ -3047,6 +3281,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS34",
 "t": "S",
+"n": "S4",
 "o": 1,
 "q": "Quelle est la définition de l'autorité parentale ?",
 "a": [
@@ -3060,6 +3295,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS35",
 "t": "S",
+"n": "S4",
 "o": 1,
 "q": "Quel motif d'absence est accepté par l'école ?",
 "a": [
@@ -3073,6 +3309,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS36",
 "t": "S",
+"n": "S4",
 "o": 1,
 "q": "Jusqu'à quel âge l'école est-elle obligatoire ?",
 "a": [
@@ -3086,6 +3323,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS37",
 "t": "S",
+"n": "S4",
 "o": 1,
 "q": "À quel âge commence l'instruction obligatoire des enfants ?",
 "a": [
@@ -3099,6 +3337,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS38",
 "t": "S",
+"n": "S4",
 "o": 1,
 "q": "Comment s'appellent les établissements scolaires que les élèves intègrent après l'école élémentaire ?",
 "a": [
@@ -3112,6 +3351,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS39",
 "t": "S",
+"n": "S4",
 "o": 1,
 "q": "En tant que parent d'élève, il est possible de :",
 "a": [
@@ -3125,6 +3365,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS40",
 "t": "S",
+"n": "S4",
 "o": 1,
 "q": "Quelle instruction est prévue pour les enfants qui ne parlent pas français ?",
 "a": [
@@ -3138,6 +3379,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS41",
 "t": "S",
+"n": "S4",
 "o": 1,
 "q": "S'agissant de l'accueil des enfants en situation de handicap à l'école, laquelle des propositions est vraie ?",
 "a": [
@@ -3151,6 +3393,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS42",
 "t": "S",
+"n": "S3",
 "o": 1,
 "q": "Depuis le 1er juillet 2021, quelle est la durée du congé paternité ?",
 "a": [
@@ -3164,6 +3407,7 @@ const OFFICIAL_QUESTIONS = [
 {
 "id": "OS43",
 "t": "S",
+"n": "S4",
 "o": 1,
 "q": "Est-ce possible de punir physiquement ses enfants ?",
 "a": [

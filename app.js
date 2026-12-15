@@ -7,9 +7,13 @@ const MASTERED_BOX = 3;
 const DAY = 86400000;
 // Connaissances : liste officielle du ministère (official.js). Mises en situation : non publiées, donc rédigées (questions.js).
 // Les anciennes questions de connaissance rédigées restent connues pour afficher l'historique, mais ne sont plus tirées.
-const ALL_QUESTIONS = [...OFFICIAL_QUESTIONS, ...QUESTIONS];
+const ALL_QUESTIONS = [...OFFICIAL_QUESTIONS, ...QUESTIONS, ...SITUATIONS];
+for (const q of ALL_QUESTIONS) if (q.s) q.n = q.t + "M";
 const QBYID = Object.fromEntries(ALL_QUESTIONS.map((q) => [q.id, q]));
 const POOL = ALL_QUESTIONS.filter((q) => q.o || q.s);
+// Probabilité qu'une question donnée tombe à l'examen : k questions tirées parmi les n de sa notion.
+const NOTION_POOL = Object.fromEntries(Object.keys(NOTIONS).map((n) => [n, POOL.filter((q) => q.n === n)]));
+const drawChance = (q) => NOTIONS[q.n].k / NOTION_POOL[q.n].length;
 
 let data = { attempts: [] };
 let session = null;
@@ -106,14 +110,23 @@ function questionStates() {
 const isDue = (s, now = Date.now()) => s.seen > 0 && now - s.last >= INTERVAL_DAYS[s.box] * DAY;
 
 // ---------- Construction des sessions ----------
+// Comme l'examen officiel (arrêté du 10/10/2025, art. 3) : un nombre fixe de questions par notion.
 function buildExam() {
-  const picked = [];
-  for (const [key, th] of Object.entries(THEMES)) {
-    const pool = POOL.filter((q) => q.t === key);
-    picked.push(...shuffle(pool.filter((q) => q.s)).slice(0, th.situations));
-    picked.push(...shuffle(pool.filter((q) => !q.s)).slice(0, th.exam - th.situations));
-  }
-  return picked;
+  return Object.entries(NOTIONS).flatMap(([n, x]) => shuffle(NOTION_POOL[n]).slice(0, x.k));
+}
+
+// Session sur une notion : d'abord ce qui n'est pas encore maîtrisé.
+function buildNotion(n) {
+  const st = questionStates();
+  const qs = shuffle(NOTION_POOL[n]).sort((a, b) => (st[a.id].box >= MASTERED_BOX) - (st[b.id].box >= MASTERED_BOX) || st[a.id].box - st[b.id].box);
+  return shuffle(qs.slice(0, 15));
+}
+
+// Parcours complet : toutes les questions jamais réussies, les plus probables à l'examen d'abord.
+function buildCoverage() {
+  const st = questionStates();
+  const todo = POOL.filter((q) => st[q.id].box === 0);
+  return shuffle(shuffle(todo).sort((a, b) => drawChance(b) - drawChance(a)).slice(0, 20));
 }
 
 function buildTheme(theme) {
@@ -122,14 +135,17 @@ function buildTheme(theme) {
 
 function buildRevision() {
   const st = questionStates();
-  const due = POOL.filter((q) => isDue(st[q.id])).sort((a, b) => st[a.id].box - st[b.id].box || st[b.id].wrong - st[a.id].wrong);
-  const unseen = shuffle(POOL.filter((q) => st[q.id].seen === 0));
+  // À échéance égale, priorité aux questions qui ont le plus de chances de tomber (notion à petite liste).
+  const due = POOL.filter((q) => isDue(st[q.id])).sort((a, b) => st[a.id].box - st[b.id].box || drawChance(b) - drawChance(a) || st[b.id].wrong - st[a.id].wrong);
+  const unseen = shuffle(POOL.filter((q) => st[q.id].seen === 0)).sort((a, b) => drawChance(b) - drawChance(a));
   const rest = POOL.filter((q) => st[q.id].seen > 0 && !isDue(st[q.id])).sort((a, b) => st[a.id].box - st[b.id].box);
   return shuffle([...due, ...unseen, ...rest].slice(0, 20));
 }
 
 function startSession(mode, theme) {
-  const qs = mode === "exam" ? buildExam() : mode === "theme" ? buildTheme(theme) : buildRevision();
+  const qs = mode === "exam" ? buildExam() : mode === "theme" ? buildTheme(theme) : mode === "notion" ? buildNotion(theme)
+    : mode === "coverage" ? buildCoverage() : buildRevision();
+  if (!qs.length) { alert("Rien à travailler ici pour l'instant."); return; }
   session = {
     mode, theme, startedAt: Date.now(), index: 0,
     items: qs.map((q) => ({ q, choices: shuffle(q.a), chosen: null, shownAt: 0, timeMs: 0, at: 0 })),
@@ -164,6 +180,7 @@ async function finishSession() {
     answers: s.items.map((it) => ({
       qid: it.q.id,
       theme: it.q.t,
+      notion: it.q.n,
       situation: !!it.q.s,
       chosen: it.chosen,
       correct: it.chosen === it.q.a[0],
@@ -179,6 +196,84 @@ async function finishSession() {
 }
 
 // ---------- Vues ----------
+const EXAM_DATE = new Date(2026, 11, 21, 13, 30);
+function daysLeftBanner() {
+  const d = Math.ceil((EXAM_DATE - Date.now()) / DAY);
+  return d >= 0 ? `<p><b>Examen réel : lundi 21 décembre, 13 h 30</b> <span class="muted">· J-${d}</span></p>` : "";
+}
+
+function modeName(a) {
+  return a.mode === "exam" ? "Examen blanc" : a.mode === "theme" ? "Thème : " + THEMES[a.theme].name
+    : a.mode === "notion" ? "Notion : " + NOTIONS[a.theme].name : a.mode === "coverage" ? "Parcours complet" : "Révision";
+}
+
+// Estimation grossière de la probabilité de réussir chaque question, d'après son historique.
+const pCorrect = (s) => (!s.seen ? 0.5 : s.box === 0 ? 0.4 : s.box < MASTERED_BOX ? 0.8 : 0.95);
+const notionExpected = (n, st) => NOTIONS[n].k * NOTION_POOL[n].reduce((t, q) => t + pCorrect(st[q.id]), 0) / NOTION_POOL[n].length;
+const expectedScore = (st) => Object.keys(NOTIONS).reduce((t, n) => t + notionExpected(n, st), 0);
+
+function viewProgramme() {
+  const st = questionStates();
+  const rows = Object.entries(THEMES).map(([t, th]) => {
+    const ns = Object.entries(NOTIONS).filter(([, x]) => x.t === t);
+    return `<h2>${th.name} <span class="muted" style="font-weight:400;font-size:.9rem">· ${th.exam} questions à l'examen</span></h2>
+      <div class="card"><table><tr><th>Notion</th><th>Tirées / liste</th><th>Chance par question</th><th>Vues</th><th>Maîtrisées</th><th>Points attendus</th><th></th></tr>
+      ${ns.map(([n, x]) => {
+        const qs = NOTION_POOL[n];
+        const seen = qs.filter((q) => st[q.id].seen).length, mast = qs.filter((q) => st[q.id].box >= MASTERED_BOX).length;
+        return `<tr><td>${x.name}</td><td>${x.k} / ${qs.length}</td><td>${qs.length ? Math.round((100 * x.k) / qs.length) : 0} %</td>
+          <td>${seen}/${qs.length}</td><td>${mast}/${qs.length}</td><td>${notionExpected(n, st).toFixed(1)} / ${x.k}</td>
+          <td style="white-space:nowrap"><button data-start="notion" data-notion="${n}">S'entraîner</button> <a href="#/fiche/${n}">fiche</a></td></tr>`;
+      }).join("")}</table></div>`;
+  }).join("");
+  return `<h1>Programme officiel et tirage</h1>
+    <p class="muted">L'arrêté du 10 octobre 2025 (art. 3) impose à chaque candidat un nombre fixe de questions par notion. Les questions officielles sont tirées dans la liste « naturalisation » du ministère (12/12/2025) ; les mises en situation ne sont pas publiées, celles-ci sont rédigées pour l'entraînement. Une question d'une notion à petite liste a plus de chances de tomber : la révision en tient compte.</p>
+    <div class="kpis" style="margin:14px 0">
+      <div class="card kpi"><div class="v">${POOL.filter((q) => st[q.id].seen).length}/${POOL.length}</div><div class="l">Questions déjà vues</div></div>
+      <div class="card kpi"><div class="v">${POOL.filter((q) => st[q.id].box >= MASTERED_BOX).length}/${POOL.length}</div><div class="l">Maîtrisées</div></div>
+      <div class="card kpi"><div class="v">${expectedScore(st).toFixed(1)}</div><div class="l">Score attendu estimé (seuil 32)</div></div>
+    </div>
+    <p class="muted" style="font-size:.85rem">Score attendu : jamais vue = 50 %, ratée la dernière fois = 40 %, en cours = 80 %, maîtrisée = 95 % de chances de réussite. C'est une estimation.</p>
+    ${rows}`;
+}
+
+function viewFiche(n) {
+  const x = NOTIONS[n];
+  if (!x) return "<p>Notion inconnue.</p>";
+  const st = questionStates();
+  const badge = (s) => (!s.seen ? '<span class="tag">jamais vue</span>' : s.box >= MASTERED_BOX ? '<span class="tag off">maîtrisée</span>' : s.box === 0 ? '<span class="tag sit">à revoir</span>' : '<span class="tag">en cours</span>');
+  return `<h1>Fiche : ${x.name}</h1>
+    <p class="muted">${THEMES[x.t].name} · ${x.k} question(s) tirée(s) parmi ${NOTION_POOL[n].length}. Toutes les questions avec la bonne réponse.</p>
+    <div class="actions"><button onclick="location.hash='#/programme'">← Programme</button><button class="primary" data-start="notion" data-notion="${n}">S'entraîner sur cette notion</button></div>
+    <div class="card" style="margin-top:12px">${NOTION_POOL[n].map((q) => `<div class="review-item">${badge(st[q.id])}<b>${esc(q.q)}</b><br>
+      <span class="pass">${esc(q.a[0])}</span><div class="muted" style="font-size:.9rem">${esc(q.e)}</div></div>`).join("")}</div>`;
+}
+
+// ---------- Export / import de l'historique (pour passer d'un appareil à l'autre) ----------
+function exportHistory() {
+  const blob = new Blob([JSON.stringify({ attempts: data.attempts }, null, 1)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `examen-civique-historique-${new Date().toISOString().slice(0, 10)}.json`;
+  a.click();
+}
+
+async function importHistory(file) {
+  let incoming;
+  try { incoming = JSON.parse(await file.text()).attempts; } catch { incoming = null; }
+  if (!Array.isArray(incoming)) return alert("Fichier non reconnu.");
+  const known = new Set(data.attempts.map((a) => a.id));
+  const fresh = incoming.filter((a) => a && a.id && Array.isArray(a.answers) && !known.has(a.id));
+  if (!fresh.length) return alert("Aucune nouvelle session dans ce fichier.");
+  if (STATIC) { data.attempts.push(...fresh); data.attempts.sort((a, b) => a.finishedAt - b.finishedAt); writeHistory(data); }
+  else {
+    writePending([...readPending(), ...fresh]);
+    await loadData();
+  }
+  alert(`${fresh.length} session(s) ajoutée(s).`);
+  render();
+}
+
 function viewHome() {
   const exams = data.attempts.filter((a) => a.mode === "exam");
   const st = questionStates();
@@ -189,15 +284,18 @@ function viewHome() {
     ${STATIC ? '<p class="muted">Version en ligne : vos résultats sont gardés sur cet appareil, dans ce navigateur.</p>' : ""}
     ${data.offline ?'<div class="warn">Serveur injoignable : vos résultats sont gardés dans ce navigateur et seront enregistrés dès que le site sera de nouveau accessible.</div>' : ""}
     <h1>S'entraîner à l'examen civique</h1>
-    <p class="muted">40 questions · 45 minutes · réussite à ${PASS_MARK}/40 (80 %). ${OFFICIAL_QUESTIONS.length} questions de connaissance de la liste officielle « naturalisation » + ${POOL.length - OFFICIAL_QUESTIONS.length} mises en situation d'entraînement.</p>
+    <p class="muted">40 questions · 45 minutes · réussite à ${PASS_MARK}/40 (80 %). ${OFFICIAL_QUESTIONS.length} questions de connaissance de la liste officielle « naturalisation » + ${POOL.length - OFFICIAL_QUESTIONS.length} mises en situation d'entraînement. Tirage comme le vrai examen : un nombre fixe de questions par notion (<a href="#/programme">programme</a>).</p>
+    ${daysLeftBanner()}
     <div class="kpis" style="margin:18px 0">
       <div class="card kpi"><div class="v">${last ? `${last.score}/40` : "—"}</div><div class="l">Dernier examen blanc</div></div>
       <div class="card kpi"><div class="v">${mastered}/${POOL.length}</div><div class="l">Questions maîtrisées</div></div>
       <div class="card kpi"><div class="v">${due}</div><div class="l">Questions à revoir aujourd'hui</div></div>
+      <div class="card kpi"><div class="v">${expectedScore(st).toFixed(1)}</div><div class="l">Score attendu estimé /40</div></div>
     </div>
     <div class="grid">
       <div class="card mode"><h3>Examen blanc</h3><p>40 questions réparties comme l'examen officiel, chronométré, correction à la fin.</p><button class="primary" data-start="exam">Commencer</button></div>
       <div class="card mode"><h3>Révision intelligente</h3><p>20 questions : d'abord celles que vous ratez ou qu'il faut revoir, puis les nouvelles. Correction immédiate.</p><button class="primary" data-start="revision">Réviser</button></div>
+      <div class="card mode"><h3>Parcours complet</h3><p>20 questions jamais réussies (${POOL.filter((q) => st[q.id].box === 0).length} restantes), celles qui ont le plus de chances de tomber d'abord.</p><button class="primary" data-start="coverage">Continuer</button></div>
       <div class="card mode"><h3>Par thème</h3><p>12 questions d'un seul thème, avec explications.</p>
         <select id="theme">${Object.entries(THEMES).map(([k, t]) => `<option value="${k}">${t.name}</option>`).join("")}</select>
         <button data-start="theme">S'entraîner</button></div>
@@ -217,12 +315,12 @@ function viewQuiz() {
   const left = exam ? Math.max(0, Math.round((s.deadline - Date.now()) / 1000)) : 0;
   return `
     <div class="quiz-head">
-      <div><b>Question ${s.index + 1}/${s.items.length}</b> <span class="muted">· ${exam ? "Examen blanc" : s.mode === "theme" ? "Thème" : "Révision"}</span></div>
+      <div><b>Question ${s.index + 1}/${s.items.length}</b> <span class="muted">· ${modeName(s)}</span></div>
       ${exam ? `<div class="timer">⏱ ${fmtTime(left)}</div>` : ""}
     </div>
     <div class="progress"><div style="width:${pct(exam ? answered : s.index, s.items.length)}%"></div></div>
     <div class="card">
-      <span class="tag">${THEMES[q.t].name}</span>${q.s ? '<span class="tag sit">Mise en situation (rédigée pour l\'entraînement)</span>' : q.o ? '<span class="tag off">Question officielle</span>' : ""}
+      <span class="tag">${NOTIONS[q.n].name}</span>${q.s ? '<span class="tag sit">Mise en situation (rédigée pour l\'entraînement)</span>' : q.o ? '<span class="tag off">Question officielle</span>' : ""}
       <div class="question">${esc(q.q)}</div>
       <div class="choices">${it.choices.map((c, i) => `<button class="choice ${choiceClass(c)}" data-choice="${i}" ${reveal ? "disabled" : ""}>${String.fromCharCode(65 + i)}. ${esc(c)}</button>`).join("")}</div>
       ${reveal ? `<div class="expl">${it.chosen === q.a[0] ? "✅ Bonne réponse." : `❌ La bonne réponse : <b>${esc(q.a[0])}</b>.`}<br>${esc(q.e)}</div>` : ""}
@@ -231,7 +329,7 @@ function viewQuiz() {
         ${exam
           ? s.index < s.items.length - 1
             ? `<button class="primary" data-go="1">Suivante →</button>`
-            : `<button class="primary" data-finish>Terminer (${answered}/40 répondues)</button>`
+            : `<button class="primary" data-finish>Terminer (${answered}/${s.items.length} répondues)</button>`
           : reveal
             ? `<button class="primary" data-next>${s.index < s.items.length - 1 ? "Question suivante →" : "Voir le résultat"}</button>`
             : `<button class="primary" data-check ${it.chosen === null ? "disabled" : ""}>Valider</button>`}
@@ -359,8 +457,11 @@ function viewBilan() {
     <h2>Historique</h2>
     <div class="card"><table><tr><th>Date</th><th>Mode</th><th>Score</th><th></th></tr>
       ${data.attempts.slice().reverse().map((a) => `<tr><td>${new Date(a.finishedAt).toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" })}</td>
-        <td>${a.mode === "exam" ? "Examen blanc" : a.mode === "theme" ? "Thème : " + THEMES[a.theme].name : "Révision"}</td>
-        <td>${a.score}/${a.total}</td><td><a href="#/resultat/${a.id}">détail</a></td></tr>`).join("")}</table></div>`;
+        <td>${modeName(a)}</td>
+        <td>${a.score}/${a.total}</td><td><a href="#/resultat/${a.id}">détail</a></td></tr>`).join("")}</table></div>
+    <h2>Changer d'appareil</h2>
+    <div class="card"><p class="muted" style="margin-top:0">${STATIC ? "Sur la version en ligne, l'historique reste dans ce navigateur." : "Ici, l'historique est enregistré sur le serveur de la maison."} Exportez-le en fichier pour le reprendre sur un autre appareil (téléphone, version en ligne ↔ france.local) : l'import ajoute les sessions sans créer de doublon.</p>
+      <div class="actions" style="justify-content:flex-start"><button data-export>Exporter l'historique</button><label class="btn">Importer un fichier<input type="file" accept=".json,application/json" data-import hidden></label></div></div>`;
 }
 
 // ---------- Routage et événements ----------
@@ -370,6 +471,8 @@ function render() {
   document.querySelectorAll("[data-nav]").forEach((a) => a.classList.toggle("active", h === "#/" + (a.dataset.nav === "home" ? "" : a.dataset.nav)));
   if (h === "#/quiz") $app.innerHTML = viewQuiz();
   else if (h === "#/bilan") $app.innerHTML = viewBilan();
+  else if (h === "#/programme") $app.innerHTML = viewProgramme();
+  else if (h.startsWith("#/fiche/")) $app.innerHTML = viewFiche(h.slice(8));
   else if (h.startsWith("#/resultat/")) $app.innerHTML = viewResult(h.slice(11));
   else $app.innerHTML = viewHome();
 }
@@ -381,7 +484,8 @@ function recordTime(it) {
 $app.addEventListener("click", (e) => {
   const b = e.target.closest("button");
   if (!b) return;
-  if (b.dataset.start) return startSession(b.dataset.start, document.getElementById("theme")?.value);
+  if (b.dataset.start) return startSession(b.dataset.start, b.dataset.notion || document.getElementById("theme")?.value);
+  if (b.dataset.export !== undefined) return exportHistory();
   if (!session) return;
   const it = session.items[session.index];
   if (b.dataset.choice !== undefined) { it.chosen = it.choices[+b.dataset.choice]; it.at = Date.now(); }
@@ -401,6 +505,9 @@ $app.addEventListener("click", (e) => {
   render();
 });
 
+$app.addEventListener("change", (e) => {
+  if (e.target.matches("[data-import]") && e.target.files[0]) importHistory(e.target.files[0]);
+});
 window.addEventListener("hashchange", render);
 window.addEventListener("beforeunload", (e) => { if (session) e.preventDefault(); });
 loadData().then(render);

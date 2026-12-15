@@ -8,6 +8,27 @@ const THEMES = {
   S: { name: "Vivre dans la société française", exam: 4, situations: 0 },
 };
 
+// Notions de l'arrêté du 10 octobre 2025 (art. 3) : chaque candidat reçoit exactement k questions par notion.
+// Les questions officielles portent leur notion (n) ; les mises en situation sont rattachées à PM ou DM.
+const NOTIONS = {
+  P1: { t: "P", name: "Devise et symboles de la République", k: 3 },
+  P2: { t: "P", name: "Laïcité", k: 2 },
+  PM: { t: "P", name: "Mises en situation (principes et valeurs)", k: 6 },
+  I1: { t: "I", name: "Démocratie et droit de vote", k: 3 },
+  I2: { t: "I", name: "Organisation de la République française", k: 2 },
+  I3: { t: "I", name: "Institutions européennes", k: 1 },
+  D1: { t: "D", name: "Droits fondamentaux", k: 2 },
+  D2: { t: "D", name: "Obligations et devoirs", k: 3 },
+  DM: { t: "D", name: "Mises en situation (droits et devoirs)", k: 6 },
+  H1: { t: "H", name: "Périodes et personnages historiques", k: 3 },
+  H2: { t: "H", name: "Territoires et géographie", k: 3 },
+  H3: { t: "H", name: "Patrimoine français", k: 2 },
+  S1: { t: "S", name: "S'installer et résider en France", k: 1 },
+  S2: { t: "S", name: "L'accès aux soins", k: 1 },
+  S3: { t: "S", name: "Travailler en France", k: 1 },
+  S4: { t: "S", name: "Autorité parentale et système éducatif", k: 1 },
+};
+
 const QUESTIONS = [
   // ---------- Principes et valeurs : connaissances ----------
   { id: "P01", t: "P", q: "Quelle est la devise de la République française ?", a: ["Liberté, Égalité, Fraternité", "Travail, Famille, Patrie", "Unité, Progrès, Justice", "Liberté, Sécurité, Prospérité"], e: "« Liberté, Égalité, Fraternité » est inscrite à l'article 2 de la Constitution. « Travail, Famille, Patrie » était la devise du régime de Vichy." },
