@@ -274,32 +274,69 @@ function viewCours() {
   const st = questionStates(), lus = readLessons();
   if (!LESSONS.length) return "<h1>Cours</h1><p class='muted'>Les cours arrivent bientôt.</p>";
   return `<h1>Cours racontés</h1>
-    <p class="muted">Un mini-cours par notion du programme officiel : une histoire pour comprendre, des astuces pour retenir, les pièges à éviter et une fiche « à retenir ». Chaque cours se termine par un QCM sur la notion.</p>
+    <p class="muted">Un mini-cours par notion du programme : une histoire pour comprendre, une fiche en cartes pour retenir, puis un quiz.</p>
+    <a class="card mode lesson-card flash-promo" href="#/fiches"><h3>🃏 Fiches éclair</h3><p>Toutes les cartes mélangées, en mode devinette. Parfait pour 5 minutes dans le métro.</p></a>
     ${Object.entries(THEMES).map(([t, th]) => `<h2>${th.name}</h2><div class="grid">${LESSONS.filter((l) => NOTIONS[l.n].t === t).map((l) => {
       const qs = NOTION_POOL[l.n] || [], mast = qs.filter((q) => st[q.id].box >= MASTERED_BOX).length;
       return `<a class="card mode lesson-card" href="#/cours/${l.n}"><div class="muted" style="font-size:.8rem">${NOTIONS[l.n].name} · ${NOTIONS[l.n].k} question(s) à l'examen</div>
-        <h3>${esc(l.title)}</h3><p>${lus[l.n] ? "✅ lu" : "À lire"} · ${mast}/${qs.length} questions maîtrisées</p></a>`;
+        <h3>${esc(l.title)}</h3><p>${lus[l.n] ? "✅ lu" : "📖 à lire"} · ⏱ ${readMinutes(l)} min · ⭐ ${mast}/${qs.length}</p></a>`;
     }).join("")}</div>`).join("")}`;
 }
 
-function viewLesson(n) {
+const readMinutes = (l) => Math.max(2, Math.round(l.sections.reduce((t, x) => t + x.body.split(/\s+/).length, 0) / 200));
+let guessMode = false; // fiches : réponses cachées, un clic pour révéler
+
+const cardHtml = (c, i, note) => `<button class="flash ${guessMode ? "hidden" : ""}" data-flip="${i}">
+  <span class="fi">${esc(c.i || "📌")}</span><span class="fk">${esc(c.k)}</span><span class="fv">${esc(c.v)}</span>${note ? `<span class="fn">${note}</span>` : ""}</button>`;
+
+function guessBar(total) {
+  return `<div class="guessbar"><label class="switch"><input type="checkbox" data-guess ${guessMode ? "checked" : ""}> 🙈 Mode devinette</label>
+    ${guessMode ? `<span class="muted" id="guess-count">0/${total} révélées</span><button data-reveal-all>Tout révéler</button>` : '<span class="muted">Active-le pour cacher les réponses et te tester.</span>'}</div>`;
+}
+
+function viewLesson(n, tab) {
   const l = LBYN[n];
   if (!l) return "<p>Cours introuvable.</p>";
   const i = LESSONS.indexOf(l), prev = LESSONS[i - 1], next = LESSONS[i + 1];
-  const box = (title, items, cls) => (items && items.length ? `<div class="card lesson-box ${cls}"><h3>${title}</h3><ul>${items.map((x) => `<li>${inline(x)}</li>`).join("")}</ul></div>` : "");
-  return `<p class="muted"><a href="#/cours">← Cours</a> · ${THEMES[NOTIONS[n].t].name} · ${NOTIONS[n].name}</p>
+  const st = questionStates(), qs = NOTION_POOL[n] || [], mast = qs.filter((q) => st[q.id].box >= MASTERED_BOX).length;
+  const lu = readLessons()[n];
+  tab = tab === "fiche" ? "fiche" : "histoire";
+  const cards = l.cards || [];
+  const story = `
+    <nav class="toc">${l.sections.map((x, k) => `<a href="#/cours/${n}/histoire" data-toc="${k}">${esc(x.h)}</a>`).join("")}</nav>
+    ${l.sections.map((x, k) => `<section class="card lesson" id="sec-${k}"><h2>${esc(x.h)}</h2>${md(x.body)}</section>`).join("")}
+    <div class="card next-step"><b>Fini ?</b> Passe à la fiche pour vérifier que tu as retenu l'essentiel.
+      <div class="actions"><button data-markread="${n}">${lu ? "✅ Lu" : "Marquer comme lu"}</button><a class="btn primary" href="#/cours/${n}/fiche">🃏 Voir la fiche →</a></div></div>`;
+  const fiche = `
+    ${guessBar(cards.length)}
+    <div class="flashgrid">${cards.map((c, k) => cardHtml(c, k)).join("")}</div>
+    ${l.pieges && l.pieges.length ? `<div class="card tipbox warn-box"><h3>⚠️ Pièges</h3><ul>${l.pieges.map((x) => `<li>${inline(x)}</li>`).join("")}</ul></div>` : ""}
+    ${l.memo && l.memo.length ? `<div class="card tipbox memo-box"><h3>🧠 Astuces</h3><ul>${l.memo.map((x) => `<li>${inline(x)}</li>`).join("")}</ul></div>` : ""}
+    <div class="card next-step"><b>Prêt ?</b> ${qs.length} questions dans cette notion, ${mast} maîtrisées.
+      <div class="actions"><a class="btn" href="#/fiche/${n}">Toutes les questions</a><button class="primary" data-start="notion" data-notion="${n}">✅ QCM sur cette notion</button></div></div>`;
+  return `<p class="crumb"><a href="#/cours">← Tous les cours</a> · ${THEMES[NOTIONS[n].t].name}</p>
     <h1>${esc(l.title)}</h1>
-    ${l.intro ? `<p class="lesson-intro">${inline(l.intro)}</p>` : ""}
-    <div class="card lesson">${l.sections.map((s) => `<h2>${esc(s.h)}</h2>${md(s.body)}`).join("")}</div>
-    ${box("🧠 Pour retenir", l.memo, "memo")}
-    ${box("⚠️ Pièges classiques", l.pieges, "pieges")}
-    ${box("📌 Fiche à retenir", l.fiche, "fiche")}
-    <div class="actions">
-      <button data-markread="${n}">${readLessons()[n] ? "✅ Lu" : "Marquer comme lu"}</button>
-      <a class="btn" href="#/fiche/${n}">Toutes les questions</a>
-      <button class="primary" data-start="notion" data-notion="${n}">QCM sur cette notion →</button>
-    </div>
-    <div class="actions">${prev ? `<a href="#/cours/${prev.n}">← ${esc(prev.title)}</a>` : "<span></span>"}${next ? `<a href="#/cours/${next.n}">${esc(next.title)} →</a>` : ""}</div>`;
+    <p class="meta"><span>⏱ ${readMinutes(l)} min</span><span>🎯 ${NOTIONS[n].k} question(s) à l'examen</span><span>⭐ ${mast}/${qs.length} maîtrisées</span>${lu ? "<span>✅ lu</span>" : ""}</p>
+    ${l.intro && tab === "histoire" ? `<p class="lesson-intro">${inline(l.intro)}</p>` : ""}
+    <div class="tabs"><a href="#/cours/${n}/histoire" class="${tab === "histoire" ? "on" : ""}">📖 Histoire</a><a href="#/cours/${n}/fiche" class="${tab === "fiche" ? "on" : ""}">🃏 Fiche</a>
+      <button class="tab-quiz" data-start="notion" data-notion="${n}">✅ Quiz</button></div>
+    ${tab === "histoire" ? story : fiche}
+    <div class="pager">${prev ? `<a href="#/cours/${prev.n}">← ${esc(prev.title)}</a>` : "<span></span>"}${next ? `<a href="#/cours/${next.n}">${esc(next.title)} →</a>` : ""}</div>`;
+}
+
+// Fiches éclair : les cartes de tous les cours, mélangées, filtrables par thème.
+let flashTheme = "";
+let flashOrder = null;
+function viewFlash() {
+  const all = LESSONS.flatMap((l) => (l.cards || []).map((c) => ({ ...c, n: l.n })));
+  if (!flashOrder || flashOrder.length !== all.length) flashOrder = shuffle(all.map((_, i) => i));
+  const list = flashOrder.map((i) => all[i]).filter((c) => !flashTheme || NOTIONS[c.n].t === flashTheme);
+  return `<h1>🃏 Fiches éclair</h1>
+    <p class="muted">${all.length} cartes tirées de tous les cours. Active le mode devinette, essaie de répondre de tête, puis clique pour vérifier.</p>
+    <div class="chips"><button class="${!flashTheme ? "on" : ""}" data-flashtheme="">Tout</button>${Object.entries(THEMES).map(([t, th]) => `<button class="${flashTheme === t ? "on" : ""}" data-flashtheme="${t}">${th.name}</button>`).join("")}
+      <button data-reshuffle>🔀 Mélanger</button></div>
+    ${guessBar(list.length)}
+    <div class="flashgrid">${list.map((c, k) => cardHtml(c, k, `<a href="#/cours/${c.n}/histoire">${esc(NOTIONS[c.n].name)}</a>`)).join("")}</div>`;
 }
 
 // ---------- Export / import de l'historique (pour passer d'un appareil à l'autre) ----------
@@ -527,7 +564,8 @@ function render() {
   else if (h === "#/bilan") $app.innerHTML = viewBilan();
   else if (h === "#/programme") $app.innerHTML = viewProgramme();
   else if (h === "#/cours") $app.innerHTML = viewCours();
-  else if (h.startsWith("#/cours/")) { $app.innerHTML = viewLesson(h.slice(8)); window.scrollTo(0, 0); }
+  else if (h === "#/fiches") $app.innerHTML = viewFlash();
+  else if (h.startsWith("#/cours/")) { const [n, tab] = h.slice(8).split("/"); $app.innerHTML = viewLesson(n, tab); window.scrollTo(0, 0); }
   else if (h.startsWith("#/fiche/")) $app.innerHTML = viewFiche(h.slice(8));
   else if (h.startsWith("#/resultat/")) $app.innerHTML = viewResult(h.slice(11));
   else $app.innerHTML = viewHome();
@@ -543,6 +581,10 @@ $app.addEventListener("click", (e) => {
   if (b.dataset.start) return startSession(b.dataset.start, b.dataset.notion || document.getElementById("theme")?.value);
   if (b.dataset.export !== undefined) return exportHistory();
   if (b.dataset.markread) { markRead(b.dataset.markread); return render(); }
+  if (b.dataset.flip !== undefined) { b.classList.toggle("hidden"); return updateGuessCount(); }
+  if (b.dataset.revealAll !== undefined) { document.querySelectorAll(".flash.hidden").forEach((x) => x.classList.remove("hidden")); return updateGuessCount(); }
+  if (b.dataset.flashtheme !== undefined) { flashTheme = b.dataset.flashtheme; return render(); }
+  if (b.dataset.reshuffle !== undefined) { flashOrder = null; return render(); }
   if (!session) return;
   const it = session.items[session.index];
   if (b.dataset.choice !== undefined) { it.chosen = it.choices[+b.dataset.choice]; it.at = Date.now(); }
@@ -562,7 +604,20 @@ $app.addEventListener("click", (e) => {
   render();
 });
 
+function updateGuessCount() {
+  const el = document.getElementById("guess-count");
+  const all = document.querySelectorAll(".flash").length, hidden = document.querySelectorAll(".flash.hidden").length;
+  if (el) el.textContent = `${all - hidden}/${all} révélées`;
+}
+// Sommaire du cours : défilement vers la section sans changer de page.
+$app.addEventListener("click", (e) => {
+  const t = e.target.closest("[data-toc]");
+  if (!t) return;
+  e.preventDefault();
+  document.getElementById("sec-" + t.dataset.toc)?.scrollIntoView({ behavior: "smooth", block: "start" });
+}, true);
 $app.addEventListener("change", (e) => {
+  if (e.target.matches("[data-guess]")) { guessMode = e.target.checked; return render(); }
   if (e.target.matches("[data-import]") && e.target.files[0]) importHistory(e.target.files[0]);
 });
 window.addEventListener("hashchange", render);

@@ -32,42 +32,66 @@ const LESSONS = [
 }
 ],
 "memo": [
-"Fronton = mairies + écoles publiques : les deux bâtiments où la République accueille tout le monde.",
-"Marianne = Marie-Anne, la femme du peuple ; bonnet phrygien = bonnet de l'esclave libéré, donc de la liberté.",
-"Coq = gallus = Gaulois : le jeu de mots latin qui finit sur le maillot des Bleus.",
-"14 juillet = 89 + 90 : la Bastille (la colère) puis la Fédération (la fête).",
-"Les 3 symboles officiels tiennent dans une phrase : on hisse le DRAPEAU, on chante LA MARSEILLAISE, on lit la DEVISE.",
-"1901 association, 1945 Sécurité sociale : 19-01 pour se réunir, 19-45 pour se protéger après la guerre."
+"Fronton = mairies + écoles publiques : là où la République accueille tout le monde.",
+"On hisse le DRAPEAU, on chante LA MARSEILLAISE, on lit la DEVISE : les 3 officiels.",
+"14 juillet = 89 + 90 : la Bastille (la colère) puis la Fédération (la fête)."
 ],
-"fiche": [
-"Devise : « Liberté, Égalité, Fraternité » (article 2 de la Constitution).",
-"On voit la devise sur le fronton des mairies et des écoles publiques.",
-"Symboles officiels : drapeau tricolore, La Marseillaise, la devise (et la fête nationale du 14 juillet).",
-"Marianne : prénom qui évoque la République et figure qui la représente.",
-"Marianne porte un bonnet phrygien (symbole de liberté).",
-"Marianne figure sur les timbres-poste (et les bustes des mairies, les pièces de centimes).",
-"Le coq figure sur le maillot de l'équipe de France de football.",
-"Brûler ou outrager le drapeau en public : interdit, l'outrage au drapeau est puni par la loi (amende).",
-"Marseillaise : « Allons enfants de la patrie, le jour de gloire est arrivé ! » (Rouget de Lisle, 1792).",
-"Fête nationale du 14 juillet : prise de la Bastille (1789) et fête de la Fédération (1790).",
-"Liberté : faire ce que l'on veut dans le respect de la loi et des droits des autres.",
-"Égalité : tous les citoyens sont égaux devant la loi, sans distinction.",
-"Entretien d'embauche : on ne peut demander que les compétences et l'expérience professionnelle.",
-"Liberté d'association : liberté fondamentale garantie par la loi du 1er juillet 1901.",
-"Liberté d'association = créer une association, y adhérer ou en sortir librement.",
-"Liberté d'expression sur les réseaux sociaux : garantie mais encadrée (injure, diffamation, appel à la haine punis).",
-"Changer de religion : oui, droit garanti par la liberté de conscience.",
-"Les impôts financent les services publics (école, police, routes).",
-"Déclarer ses revenus : obligation légale.",
-"Sécurité sociale : créée en 1945."
+"cards": [
+{
+"i": "🇫🇷",
+"k": "Symboles officiels",
+"v": "Drapeau tricolore, Marseillaise, devise Liberté, Égalité, Fraternité"
+},
+{
+"i": "🏛️",
+"k": "Où voir la devise ?",
+"v": "Au fronton des mairies et des écoles publiques"
+},
+{
+"i": "👩",
+"k": "Marianne",
+"v": "Symbole de la République, bonnet phrygien, sur les timbres"
+},
+{
+"i": "🐓",
+"k": "Le coq",
+"v": "Sur le maillot de l'équipe de France de football"
+},
+{
+"i": "🎵",
+"k": "Allons enfants de la patrie...",
+"v": "Le jour de gloire est arrivé ! (Rouget de Lisle, 1792)"
+},
+{
+"i": "🎆",
+"k": "Fête nationale",
+"v": "14 juillet : Bastille (1789) et fête de la Fédération (1790)"
+},
+{
+"i": "🔥",
+"k": "Brûler le drapeau",
+"v": "Interdit : outrage au drapeau, puni par la loi"
+},
+{
+"i": "🗽",
+"k": "Liberté et Égalité",
+"v": "Libre dans le respect de la loi ; tous égaux devant elle"
+},
+{
+"i": "🤝",
+"k": "Association",
+"v": "Loi du 1er juillet 1901 : créer, adhérer, quitter librement"
+},
+{
+"i": "💶",
+"k": "Impôts et Sécu",
+"v": "Déclarer est obligatoire ; impôts financent services publics ; Sécu 1945"
+}
 ],
 "pieges": [
-"Marianne ou le coq ? Le symbole qui représente la République, c'est Marianne ; le coq, c'est le sport et le maillot des Bleus.",
-"Symboles officiels : drapeau + Marseillaise + devise. Marianne et le coq ne sont pas dans la liste « officielle » de la Constitution.",
-"Le 14 juillet ne célèbre pas seulement 1789 : c'est la Bastille (1789) ET la Fédération (1790).",
-"Liberté ≠ faire tout ce qu'on veut : toujours « dans le respect de la loi et des droits des autres ».",
-"Association : loi de 1901 (pas 1905, qui est la laïcité). Sécurité sociale : 1945 (pas 1958).",
-"Liberté d'expression : ni « totale » ni « interdite » sur internet : garantie mais encadrée."
+"Marianne ≠ coq : Marianne représente la République, le coq orne le maillot des Bleus.",
+"1901 ≠ 1905 : associations en 1901, laïcité en 1905 ; Sécu en 1945.",
+"Liberté ≠ tout faire : toujours dans le respect de la loi et d'autrui."
 ],
 "covers": [
 "OP01",
@@ -116,35 +140,66 @@ const LESSONS = [
 }
 ],
 "memo": [
-"1901 + 4 = 1905 : quatre ans après la loi sur les associations, la loi de séparation confie les cultes à des « associations cultuelles ». Promulguée le 9 décembre, juste avant Noël : c'est la journée de la laïcité.",
-"La loi en 3 verbes NÉGATIFS : ne reconnaît, ne salarie, ne subventionne. Et 1 verbe POSITIF : assure la liberté de conscience.",
-"Aumônerie = là où tu ne peux pas sortir (hôpital, prison, armée) : l'État paie pour que la foi vienne à toi.",
-"Agent = neutre, usager = libre. Le guichet est neutre, la file d'attente est libre.",
-"Discret = petit (médaille, petite croix) : autorisé. Ostensible = qui se voit de loin : interdit aux élèves du public."
+"1901 + 4 = 1905 : après les associations, la séparation ; fêtée chaque 9 décembre.",
+"Trois NE : ne reconnaît, ne salarie, ne subventionne. Un OUI : la liberté de conscience.",
+"Aumônerie = là où on ne peut pas sortir : hôpital, prison, armée."
 ],
-"fiche": [
-"Loi de séparation des Églises et de l'État : 1905 (loi du 9 décembre 1905).",
-"C'est le texte fondateur de la laïcité.",
-"Loi de 1905 : la République assure la liberté de conscience et ne reconnaît, ne salarie ni ne subventionne aucun culte.",
-"Exception : l'État peut financer des aumôneries dans les hôpitaux, les prisons, l'armée.",
-"Laïcité : séparation des religions et de l'État, garantissant la liberté de conscience.",
-"La laïcité garantit la liberté de croire ou de ne pas croire et la neutralité de l'État.",
-"Journée de la laïcité : le 9 décembre.",
-"Les agents des services publics doivent respecter et faire respecter la neutralité religieuse.",
-"L'école publique doit rester neutre en matière de religion.",
-"À l'école publique, un élève peut porter un signe discret (petite médaille, petite croix), pas un signe ostensible (loi de 2004).",
-"La charte de la laïcité à l'école (2013) rappelle les règles de la laïcité et le respect de chacun.",
-"Athée : personne qui ne croit en aucun dieu.",
-"Antisémitisme : haine ou préjugés contre les Juifs.",
-"À la mairie, un usager peut notamment s'inscrire sur les listes électorales."
+"cards": [
+{
+"i": "📜",
+"k": "Loi de laïcité",
+"v": "9 décembre 1905 : séparation des Églises et de l'État"
+},
+{
+"i": "🚫",
+"k": "Ce que dit 1905",
+"v": "Liberté de conscience ; ne reconnaît, ne salarie, ne subventionne aucun culte"
+},
+{
+"i": "⛪",
+"k": "Aumôneries",
+"v": "Financées par l'État : hôpitaux, prisons, armée"
+},
+{
+"i": "⚖️",
+"k": "Laïcité garantit",
+"v": "Croire, ne pas croire, changer de religion ; État neutre"
+},
+{
+"i": "🎂",
+"k": "Journée de la laïcité",
+"v": "Le 9 décembre"
+},
+{
+"i": "💼",
+"k": "Qui doit être neutre ?",
+"v": "Les agents des services publics, et l'école publique"
+},
+{
+"i": "✝️",
+"k": "Élève du public + signe religieux",
+"v": "Discret oui (petite croix, médaille) ; ostensible non (loi 2004)"
+},
+{
+"i": "🏫",
+"k": "Charte de la laïcité (2013)",
+"v": "Rappelle aux élèves les règles de laïcité et le respect"
+},
+{
+"i": "🔤",
+"k": "Athée / antisémitisme",
+"v": "Athée : ne croit en aucun dieu ; antisémitisme : haine des Juifs"
+},
+{
+"i": "🗳️",
+"k": "Usager à la mairie",
+"v": "Peut s'inscrire sur les listes électorales"
+}
 ],
 "pieges": [
-"1905 (laïcité) ≠ 1901 (associations) ≠ 2004 (signes religieux à l'école).",
-"La neutralité s'impose aux AGENTS publics, pas aux usagers.",
-"La loi dit que l'État ne finance aucun culte, MAIS les aumôneries (hôpital, prison, armée) peuvent être financées : ce n'est pas une contradiction, c'est la garantie de la liberté de culte.",
-"Laïcité ≠ interdiction des religions : elle protège aussi le croyant.",
-"Signe discret (autorisé) ≠ signe ostensible (interdit aux élèves du public).",
-"Athée (ne croit en aucun dieu) ≠ agnostique (pense qu'on ne peut pas savoir)."
+"1905 ≠ 2004 : séparation Églises-État en 1905, signes religieux à l'école en 2004.",
+"Discret ≠ ostensible : petite croix permise, grand signe interdit aux élèves du public.",
+"Athée ≠ agnostique : l'athée ne croit en aucun dieu, l'agnostique doute."
 ],
 "covers": [
 "OP22",
@@ -194,56 +249,66 @@ const LESSONS = [
 }
 ],
 "memo": [
-"Le guichet est neutre, la file d'attente est libre : agent = neutralité, usager = liberté (sauf s'il désorganise le service).",
-"Élève du public = pas de signe ostensible, ni en classe ni en sortie scolaire ; pas de cours « à la carte » (natation, évolution).",
-"Mariage = 3 mots : 18 ans, OUI libre, UN seul conjoint. Le sexe et la religion du conjoint ne regardent pas le maire.",
-"On peut se moquer d'une religion (une idée), pas insulter les croyants (des personnes) : pas de blasphème, mais pas de haine.",
-"Racisme, antisémitisme, homophobie = circonstance aggravante : la haine alourdit toujours la peine.",
-"Répartition = relais : les actifs d'aujourd'hui passent le témoin aux retraités d'aujourd'hui."
+"Guichet neutre, file d'attente libre : l'agent se tait, l'usager peut croire.",
+"Mariage : 18 ans, un OUI libre, UN conjoint ; confisquer ses papiers est puni.",
+"Se moquer d'une idée : permis. Insulter des personnes : puni. La haine alourdit la peine."
 ],
-"fiche": [
-"Agent public (mairie...) : neutre, pas de signe religieux pendant le service.",
-"Usager (préfecture...) : peut porter un signe religieux.",
-"Élu : pas de prière en séance du conseil municipal, la mairie est un lieu neutre.",
-"Hôpital public : le patient ne peut pas imposer le sexe du médecin si cela perturbe le service.",
-"Cantine scolaire : menus de substitution = choix de la commune, pas une obligation.",
-"Élèves du public : signes religieux ostensibles interdits (loi de 2004), y compris en sortie scolaire.",
-"Enseignements obligatoires (natation...) : s'imposent à tous, pas de dispense religieuse.",
-"Aucun élève ne peut contester un enseignement (évolution...) au nom de sa religion.",
-"Entreprise privée : le prosélytisme qui fait pression ou perturbe le travail peut être interdit.",
-"Interdiction de couvre-chef pour hygiène/sécurité : légale si justifiée et proportionnée.",
-"Une femme peut diriger une équipe comme un homme (égalité femmes-hommes).",
-"À travail égal, salaire égal.",
-"Changer ou quitter sa religion : droit (liberté de conscience).",
-"Blasphème : pas une infraction ; injure ou appel à la haine contre les croyants : punis.",
-"Critiquer le gouvernement sans insulter ni menacer : aucun risque (liberté d'opinion et d'expression).",
-"Association : se crée librement ; déclaration en préfecture = existence juridique.",
-"Mariage : libre consentement et 18 ans minimum ; mariage forcé interdit.",
-"Mariage entre personnes de même sexe : légal depuis 2013.",
-"Le maire ne peut pas refuser un mariage pour une différence de religion : libre choix du conjoint.",
-"Polygamie : interdite en France.",
-"Confisquer les papiers de son conjoint : interdit (liberté d'aller et venir), peut être puni comme un vol.",
-"La loi est la même pour tous : le fils du maire peut être verbalisé.",
-"Injure raciste : délit, on peut porter plainte.",
-"Refuser l'entrée pour la couleur de peau : discrimination, délit.",
-"Caractère antisémite : aggrave la peine.",
-"Infractions homophobes : punies plus sévèrement ; discriminations liées à l'orientation sexuelle interdites.",
-"Arracher et piétiner le drapeau : outrage au drapeau, puni d'une amende.",
-"14 juillet : fête nationale (prise de la Bastille + fête de la Fédération).",
-"Buste au bonnet phrygien en mairie : Marianne.",
-"Chant de la cérémonie d'accueil dans la citoyenneté : La Marseillaise, hymne national.",
-"Langue de la République et de l'administration : le français.",
-"Impôts : chacun contribue aux dépenses communes selon ses moyens.",
-"Cotisations vieillesse : paient les pensions des retraités actuels (retraite par répartition).",
-"À 16 ans (jeune Français) : recensement à la mairie, puis Journée défense et citoyenneté (JDC)."
+"cards": [
+{
+"i": "💼",
+"k": "Agent ou élu + religion en service",
+"v": "Interdit : neutralité, ni signe ni prière au conseil municipal"
+},
+{
+"i": "🧕",
+"k": "Usager + signe religieux",
+"v": "Autorisé ; mais pas d'exigence qui perturbe le service (médecin)"
+},
+{
+"i": "🎒",
+"k": "Élève du public + religion",
+"v": "Signe ostensible interdit (sorties aussi), cours obligatoires, cantine adaptée non due"
+},
+{
+"i": "🏭",
+"k": "Entreprise privée + religion",
+"v": "Restrictions permises si justifiées : hygiène, sécurité, prosélytisme pressant"
+},
+{
+"i": "💍",
+"k": "Mariage",
+"v": "18 ans, libre consentement, un seul conjoint, même sexe (2013)"
+},
+{
+"i": "⚖️",
+"k": "Femme cheffe, salaire inégal, passe-droit",
+"v": "Interdit : égalité, à travail égal salaire égal, loi pour tous"
+},
+{
+"i": "🚫",
+"k": "Insulte ou refus pour origine, orientation",
+"v": "Délit, porter plainte ; racisme, antisémitisme, homophobie aggravent la peine"
+},
+{
+"i": "🗣️",
+"k": "Critiquer gouvernement, religion, changer de foi",
+"v": "Libre : pas de blasphème ; insulte, menace, haine punies"
+},
+{
+"i": "🎂",
+"k": "Jeune Français de 16 ans",
+"v": "Recensement à la mairie, puis Journée défense et citoyenneté (JDC)"
+},
+{
+"i": "💶",
+"k": "Impôts, cotisations retraite",
+"v": "Chacun selon ses moyens ; répartition : paie les retraités actuels"
+}
 ],
 "pieges": [
-"Agent vs usager : l'agent de mairie doit être neutre, l'usager en préfecture peut porter un signe religieux. Ne mélange pas les deux.",
-"Sortie scolaire : l'ÉLÈVE reste soumis à la loi de 2004 (les parents accompagnateurs, eux, ne sont pas des élèves).",
-"Entreprise privée ≠ service public : pas de neutralité automatique, mais restrictions possibles si justifiées (hygiène, sécurité, prosélytisme).",
-"Blasphème (critiquer une religion) = permis ; injure/haine contre des croyants = puni.",
-"Cantine : la commune n'est NI obligée NI interdite de proposer un menu de substitution : c'est son choix.",
-"Recensement à 16 ans à la MAIRIE (pas en préfecture), puis JDC ; mariage à 18 ans minimum (pas 16)."
+"Agent ≠ usager : l'agent est neutre, l'usager peut afficher sa religion.",
+"Entreprise privée ≠ service public : restrictions seulement si justifiées et proportionnées.",
+"Mairie ≠ préfecture : recensement à 16 ans à la mairie, puis JDC."
 ],
 "covers": [
 "PS01",
@@ -311,40 +376,66 @@ const LESSONS = [
 }
 ],
 "memo": [
-"« 3 pouvoirs, 3 verbes » : faire la loi (législatif), appliquer la loi (exécutif), juger (judiciaire). LÉGISlatif = LÉGIS comme « loi » en latin (lex, legis).",
-"Le chiffre 18 sert partout : électeur à 18 ans, candidat aux municipales à 18 ans, candidat à la présidentielle à 18 ans.",
-"Présidentielle = « 500 signatures » : retiens le chiffre rond et le mot parrainage, comme un parrain qui te présente au public.",
-"Inscription OBLIGATOIRE, vote LIBRE : « Je m'inscris parce que je dois, je vote parce que je veux. »",
-"Pas internet ? Pense à ta MAIRIE : c'est la maison de tous les papiers de la commune, listes électorales comprises.",
-"Article 3 de la Constitution = souveraineté au peuple ; article 3 de la Déclaration de 1789 = souveraineté dans la Nation : le 3 du pouvoir."
+"3 pouvoirs, 3 verbes : faire la loi, l'appliquer, juger.",
+"18 partout : électeur, candidat aux municipales, candidat à la présidentielle.",
+"Je m'inscris parce que je dois, je vote parce que je veux."
 ],
-"fiche": [
-"La souveraineté nationale appartient au peuple (article 3 de la Constitution de 1958).",
-"Le peuple l'exerce par ses représentants élus et par le référendum.",
-"Les lois sont votées par le Parlement : l'Assemblée nationale et le Sénat.",
-"Séparation des pouvoirs (Montesquieu, 1748) : pouvoir législatif, pouvoir exécutif, pouvoir judiciaire.",
-"Législatif = Parlement ; exécutif = Président et Gouvernement ; judiciaire = juges et tribunaux.",
-"L'auteur d'un vol est sanctionné par le juge (le tribunal), jamais par la victime ou la police.",
-"État de droit : tous, y compris les autorités publiques, sont soumis au respect du droit.",
-"Personne n'a le droit de ne pas respecter une loi : tout le monde doit la respecter (on peut la contester par des voies légales).",
-"On devient électeur à 18 ans (majorité abaissée de 21 à 18 ans en 1974).",
-"Droit de vote des femmes : ordonnance du 21 avril 1944, premier vote en 1945.",
-"Pour voter à la présidentielle, il faut avoir la nationalité française.",
-"Voter n'est pas obligatoire : c'est un droit et un devoir civique.",
-"L'inscription sur les listes électorales est obligatoire (automatique à 18 ans pour les jeunes recensés).",
-"Sans internet, on s'inscrit sur les listes électorales à la mairie de sa commune (sinon en ligne sur service-public.fr).",
-"Candidat aux municipales : avoir au moins 18 ans.",
-"Candidat à la présidentielle : citoyen français, au moins 18 ans, électeur, au moins 500 parrainages d'élus.",
-"La nationalité française est obligatoire pour se présenter à la présidentielle.",
-"Adhérer à un parti politique est une liberté garantie (article 4 de la Constitution)."
+"cards": [
+{
+"i": "👑",
+"k": "Souveraineté nationale",
+"v": "Appartient au peuple (article 3 de la Constitution)"
+},
+{
+"i": "🏛️",
+"k": "Qui vote les lois ?",
+"v": "Le Parlement : Assemblée nationale et Sénat"
+},
+{
+"i": "⚖️",
+"k": "Les 3 pouvoirs",
+"v": "Législatif (Parlement), exécutif (Président, Gouvernement), judiciaire (juges)"
+},
+{
+"i": "🚔",
+"k": "Qui sanctionne un vol ?",
+"v": "Le juge (le tribunal), pas la police ni la victime"
+},
+{
+"i": "📜",
+"k": "État de droit",
+"v": "Tous soumis au droit, autorités comprises : personne n'échappe à la loi"
+},
+{
+"i": "🎂",
+"k": "Âge pour voter ou candidater",
+"v": "18 ans : électeur, municipales et présidentielle"
+},
+{
+"i": "📝",
+"k": "Inscription sur les listes",
+"v": "Obligatoire ; à la mairie sans internet (ou service-public.fr)"
+},
+{
+"i": "🗳️",
+"k": "Voter, c'est obligatoire ?",
+"v": "Non : un droit et un devoir civique, mais libre"
+},
+{
+"i": "🇫🇷",
+"k": "Présidentielle : voter ou candidater",
+"v": "Nationalité française obligatoire ; candidat : électeur, 18 ans, 500 parrainages"
+},
+{
+"i": "🤝",
+"k": "Adhérer à un parti",
+"v": "Oui, liberté garantie (article 4 de la Constitution)"
+}
 ],
 "pieges": [
-"Inscription sur les listes = obligatoire, mais vote = PAS obligatoire. Ne mélange pas les deux.",
-"« Qui vote les lois ? » : le Parlement (Assemblée nationale ET Sénat), pas le Gouvernement ni le Président, qui les proposent ou les promulguent.",
-"La souveraineté appartient au peuple, pas au Président, ni au Parlement, ni à l'État.",
-"Qui sanctionne un vol ? Le juge, pas la police (qui arrête) ni le maire.",
-"Pour la présidentielle, l'âge minimum est 18 ans (pas 23 ni 35) et il faut 500 parrainages (pas 50 ni 5 000).",
-"Les Européens résidant en France votent aux municipales et européennes, mais seule la nationalité française permet de voter et d'être candidat à la présidentielle."
+"Inscription ≠ vote : s'inscrire est obligatoire, voter ne l'est pas.",
+"Parlement ≠ Gouvernement : le Parlement vote les lois, le Gouvernement les propose.",
+"Juge ≠ police : la police arrête, le juge sanctionne."
 ],
 "covers": [
 "OI02",
@@ -396,43 +487,66 @@ const LESSONS = [
 }
 ],
 "memo": [
-"5-5-6-6 : Président 5 ans, députés 5 ans ; sénateurs 6 ans, maire et conseil municipal 6 ans. Les élus « nationaux du direct » à 5, les élus « du terroir » à 6.",
-"Le Sénat est la « roue de secours » : si le Président disparaît, c'est le président du Sénat qui prend le volant (Alain Poher l'a fait deux fois).",
-"École → commune, collège → département, lycée → région : plus l'élève grandit, plus la collectivité est grande.",
-"Le Premier ministre est NOMMÉ (comme un manager) ; le maire est ÉLU (comme un capitaine choisi par son équipe, le conseil municipal).",
-"101 départements = « 100 + 1 » : 96 en métropole + 5 en outre-mer.",
-"Le préfet = « l'œil de l'État » dans le département, créé par Napoléon en 1800 ; le maire = le chef de la commune, élu."
+"5-5-6-6 : Président, députés 5 ans ; sénateurs, maire 6 ans.",
+"École, collège, lycée : plus l'élève grandit, plus la collectivité grandit.",
+"Le Sénat, roue de secours : son président remplace le Président."
 ],
-"fiche": [
-"Constitution de la Ve République : 4 octobre 1958.",
-"Président de la République : élu pour 5 ans au suffrage universel direct.",
-"Rôle du Président : veille au respect de la Constitution, garantit l'indépendance nationale, chef des armées.",
-"En cas de décès (ou démission) du Président, l'intérim est assuré par le président du Sénat.",
-"Le Premier ministre est nommé par le Président de la République.",
-"Le Premier ministre dirige l'action du Gouvernement.",
-"Députés (577) : élus au suffrage universel direct lors des élections législatives, mandat de 5 ans.",
-"Sénateurs (348) : élus au suffrage indirect, mandat de 6 ans.",
-"Révision de la Constitution : adoptée par référendum ou par le Parlement réuni en Congrès (majorité des 3/5).",
-"Conseil constitutionnel : vérifie que les lois respectent la Constitution.",
-"Défenseur des droits : défend les droits et libertés des personnes, notamment face aux administrations et contre les discriminations.",
-"Découpage administratif : communes, départements et régions.",
-"Il y a 101 départements (96 en métropole, 5 en outre-mer).",
-"Le préfet représente l'État dans le département.",
-"La commune gère les écoles maternelles et primaires publiques.",
-"Le département gère les collèges publics.",
-"La région gère les lycées et est responsable des transports régionaux (TER).",
-"Aux élections municipales, on élit les conseillers municipaux.",
-"Le maire est élu par le conseil municipal (il est donc une autorité élue, contrairement au préfet).",
-"Mandat du conseil municipal et du maire : 6 ans pour les deux.",
-"Le maire est officier d'état civil, exerce la police municipale et exécute les décisions du conseil municipal."
+"cards": [
+{
+"i": "🎖️",
+"k": "Rôle du Président",
+"v": "Garant de la Constitution et de l'indépendance nationale, chef des armées"
+},
+{
+"i": "🔁",
+"k": "Intérim du Président",
+"v": "Le président du Sénat, en cas de décès ou démission"
+},
+{
+"i": "🤵",
+"k": "Premier ministre",
+"v": "Nommé par le Président, il dirige l'action du Gouvernement"
+},
+{
+"i": "🗳️",
+"k": "Élus au suffrage direct",
+"v": "Président, députés (législatives), conseillers municipaux ; sénateurs : indirect"
+},
+{
+"i": "⏳",
+"k": "Durée des mandats",
+"v": "5 ans : Président, députés. 6 ans : sénateurs, maire, conseil"
+},
+{
+"i": "🏘️",
+"k": "Le maire",
+"v": "Élu par le conseil municipal ; état civil, police, exécute ses décisions"
+},
+{
+"i": "📜",
+"k": "Constitution : contrôle et révision",
+"v": "Conseil constitutionnel contrôle les lois ; révision par référendum ou Congrès"
+},
+{
+"i": "🛡️",
+"k": "Défenseur des droits",
+"v": "Défend les droits face aux administrations et contre les discriminations"
+},
+{
+"i": "🗺️",
+"k": "Découpage de la France",
+"v": "Communes, 101 départements, régions ; le préfet y représente l'État"
+},
+{
+"i": "🎒",
+"k": "Qui gère l'école ?",
+"v": "École : commune, collège : département, lycée et TER : région"
+}
 ],
 "pieges": [
-"Président et députés = 5 ans ; sénateurs, maire et conseillers municipaux = 6 ans. Le 7 ans (septennat) n'existe plus depuis 2002.",
-"Intérim du Président : le président du SÉNAT, pas le Premier ministre ni le président de l'Assemblée nationale.",
-"Le maire n'est pas élu directement par les habitants : les électeurs élisent le conseil municipal, qui élit le maire.",
-"Le Premier ministre est nommé, pas élu. Le préfet aussi est nommé : parmi ces autorités, celle qui est élue est le maire.",
-"Collèges = département, lycées = région, écoles = commune. Ne confonds pas collège et lycée.",
-"Conseil constitutionnel (contrôle les lois) ≠ Défenseur des droits (aide les personnes face aux administrations et aux discriminations)."
+"Président du Sénat ≠ Premier ministre : l'intérim revient au président du Sénat.",
+"Maire ≠ préfet : le maire est élu, le préfet est nommé.",
+"Collège ≠ lycée : collège = département, lycée = région."
 ],
 "covers": [
 "OI01",
@@ -488,35 +602,66 @@ const LESSONS = [
 }
 ],
 "memo": [
-"Le 9 mai = Schuman, « 9 mai 1950 » : la journée de l'Europe fête l'anniversaire de sa déclaration.",
-"1992 en double : Maastricht (fondation de l'UE) ET citoyenneté européenne. Même traité, même année.",
-"Rome 1957 = la « recette de base » (la CEE) ; Maastricht 1992 = l'Union européenne.",
-"Villes : « Strasbourg vote, Bruxelles propose, Francfort compte » (Parlement, Commission, BCE).",
-"12 étoiles comme 12 heures sur une horloge : un cercle complet, parfait, qui ne change jamais même quand le nombre de pays change.",
-"Brexit en 2020 : 28 - 1 = 27 États membres."
+"Strasbourg vote, Bruxelles propose, Francfort compte.",
+"1992 en double : Maastricht et citoyenneté européenne, même traité.",
+"Brexit 2020 : 28 - 1 = 27 États membres."
 ],
-"fiche": [
-"9 mai 1950 : déclaration Schuman ; le 9 mai est la journée de l'Europe.",
-"Traité de Rome (1957) : crée la CEE, traité de la construction européenne.",
-"Traité de Maastricht signé en 1992 : fonde l'Union européenne.",
-"La citoyenneté européenne est créée en 1992 (traité de Maastricht).",
-"Le Royaume-Uni a quitté l'UE en 2020 (31 janvier 2020, après le référendum de 2016).",
-"Au 1er janvier 2025, l'UE compte 27 États membres.",
-"Drapeau : un cercle de 12 étoiles dorées sur fond bleu (12 ne correspond pas au nombre de pays).",
-"Hymne : l'« Ode à la joie », composée par Ludwig van Beethoven (9e symphonie).",
-"Siège du Parlement européen : Strasbourg.",
-"Au Parlement européen siègent les députés européens, élus par les citoyens des pays de l'UE (au suffrage universel direct, tous les 5 ans).",
-"Siège de la Commission européenne : Bruxelles.",
-"Siège de la Banque centrale européenne : Francfort.",
-"Euro en pièces et billets depuis le 1er janvier 2002."
+"cards": [
+{
+"i": "🕊️",
+"k": "Journée de l'Europe",
+"v": "Le 9 mai (déclaration Schuman, 1950)"
+},
+{
+"i": "🏺",
+"k": "Traité de Rome",
+"v": "1957 : crée la CEE, base de la construction européenne"
+},
+{
+"i": "📅",
+"k": "Maastricht et citoyenneté européenne",
+"v": "1992 : fondation de l'UE et citoyenneté européenne"
+},
+{
+"i": "🇪🇺",
+"k": "Nombre d'États membres",
+"v": "27 au 1er janvier 2025"
+},
+{
+"i": "👋",
+"k": "Brexit",
+"v": "Le Royaume-Uni a quitté l'UE en 2020"
+},
+{
+"i": "⭐",
+"k": "Drapeau européen",
+"v": "Cercle de 12 étoiles dorées sur fond bleu"
+},
+{
+"i": "🎵",
+"k": "Hymne européen",
+"v": "L'Ode à la joie, de Ludwig van Beethoven"
+},
+{
+"i": "🏛️",
+"k": "Parlement européen",
+"v": "Strasbourg ; députés élus par les citoyens, tous les 5 ans"
+},
+{
+"i": "🏢",
+"k": "Commission européenne",
+"v": "Siège à Bruxelles"
+},
+{
+"i": "💶",
+"k": "Banque centrale européenne",
+"v": "Siège à Francfort ; euro en poche depuis 2002"
+}
 ],
 "pieges": [
-"Rome (1957) vs Maastricht (1992) : Rome = construction européenne / CEE ; Maastricht = fondation de l'Union européenne et citoyenneté européenne.",
-"Strasbourg (Parlement) vs Bruxelles (Commission) vs Francfort (BCE) : ne les échange pas.",
-"Le drapeau a 12 étoiles, pas 27 : le nombre d'étoiles n'est pas celui des pays.",
-"L'hymne est de Beethoven, pas de Mozart ni de Bach ; ce n'est pas la Marseillaise.",
-"Les députés européens sont élus directement par les citoyens, ils ne sont pas nommés par les gouvernements.",
-"Journée de l'Europe : 9 mai, pas le 8 mai (victoire de 1945) ni le 14 juillet."
+"Rome ≠ Maastricht : Rome 1957 crée la CEE, Maastricht 1992 fonde l'UE.",
+"12 étoiles ≠ 27 pays : le nombre d'étoiles ne suit pas les membres.",
+"9 mai ≠ 8 mai : Europe le 9, victoire de 1945 le 8."
 ],
 "covers": [
 "OI41",
@@ -566,35 +711,66 @@ const LESSONS = [
 }
 ],
 "memo": [
-"« 26 août 89 » : la DDHC arrive à peine six semaines après la Bastille (14 juillet).",
-"Article 1 de la DDHC = « libres et égaux » ; article 1 de la Constitution = « indivisible, laïque, démocratique et sociale » (I-L-D-S : « Il Lit Des Sociologues »). Chaque « article 1 » ouvre son propre texte.",
-"Article 4 = les 4 murs de ta liberté : tu fais ce que tu veux à l'intérieur, tant que tu ne casses pas le mur du voisin.",
-"Sûreté = « sûr de ne pas être enfermé sans raison » (à ne pas confondre avec la sécurité).",
-"Liberté d'expression et liberté de la presse : toujours la même fin de phrase, « dans les limites fixées par la loi »."
+"26 août 89 : la DDHC arrive six semaines après la Bastille.",
+"Constitution I-L-D-S, « Il Lit Des Sociologues » : indivisible, laïque, démocratique, sociale.",
+"Article 4 = 4 murs : libre dedans, sans casser le mur du voisin."
 ],
-"fiche": [
-"DDHC adoptée le 26 août 1789 : texte fondateur des droits et devoirs de chaque citoyen.",
-"Article 1 DDHC : « Les hommes naissent et demeurent libres et égaux en droits ».",
-"Article 4 DDHC : la liberté = faire tout ce qui ne nuit pas à autrui ; libre tant qu'on ne cause pas de tort aux autres.",
-"Droits fondamentaux = droits essentiels reconnus à toute personne : liberté, égalité, dignité.",
-"L'État restreint un droit au nom de l'ordre public et de la protection des droits des autres (par la loi).",
-"Liberté d'expression = exprimer librement ses opinions, dans les limites fixées par la loi.",
-"Liberté de la presse (loi de 1881) = publier et informer librement, dans les limites fixées par la loi.",
-"Droit à la sûreté = protection contre l'arrestation arbitraire.",
-"Interpellé par la police : droit de garder le silence et d'être assisté par un avocat.",
-"Religion : chacun est libre d'en avoir une ou de ne pas en avoir ; tous les Français n'ont pas de religion.",
-"Liberté de circulation = se déplacer librement et choisir son lieu de résidence.",
-"Droit de grève (Préambule de 1946) = permettre aux salariés de défendre leurs revendications professionnelles.",
-"Atteinte à la dignité : faire travailler quelqu'un sans salaire en lui confisquant ses papiers.",
-"Article 1er de la Constitution : République indivisible, laïque, démocratique et sociale.",
-"Citoyen = avoir la nationalité, avec des droits (voter) et des devoirs (respecter les lois)."
+"cards": [
+{
+"i": "📜",
+"k": "DDHC",
+"v": "26 août 1789, texte fondateur des droits et devoirs"
+},
+{
+"i": "🕊️",
+"k": "Article 1 de la DDHC",
+"v": "Les hommes naissent et demeurent libres et égaux en droits"
+},
+{
+"i": "🧱",
+"k": "Article 4 de la DDHC",
+"v": "Libre tant qu'on ne nuit pas à autrui"
+},
+{
+"i": "🇫🇷",
+"k": "Article 1 de la Constitution",
+"v": "République indivisible, laïque, démocratique et sociale"
+},
+{
+"i": "🔒",
+"k": "Contre l'arrestation arbitraire",
+"v": "Le droit à la sûreté"
+},
+{
+"i": "🗣️",
+"k": "Liberté d'expression et de presse",
+"v": "Libres, dans les limites fixées par la loi"
+},
+{
+"i": "⚖️",
+"k": "Pourquoi l'État restreint un droit",
+"v": "Ordre public et protection des droits des autres"
+},
+{
+"i": "👮",
+"k": "Interpellé par la police",
+"v": "Je peux me taire et demander un avocat"
+},
+{
+"i": "✊",
+"k": "Droit de grève",
+"v": "Défendre ses revendications professionnelles"
+},
+{
+"i": "🛂",
+"k": "Papiers confisqués, travail sans salaire",
+"v": "Atteinte à la dignité humaine"
+}
 ],
 "pieges": [
-"Sûreté ≠ sécurité : le droit contre l'arrestation arbitraire s'appelle la sûreté.",
-"La phrase « libres et égaux en droits » vient de la DDHC de 1789, pas de la Constitution de 1958.",
-"Article 1 DDHC (libres et égaux) vs article 1 Constitution (indivisible, laïque, démocratique et sociale) : ne pas mélanger.",
-"Les libertés ne sont jamais absolues : la bonne réponse contient souvent « dans les limites fixées par la loi » ; l'État restreint au nom de l'ordre public et des droits d'autrui, jamais pour l'intérêt du gouvernement ou d'une religion.",
-"Face à la police : tu peux te taire et demander un avocat ; tu n'es pas obligé de tout avouer, mais tu ne dois ni résister ni fuir."
+"Sûreté ≠ sécurité : contre l'arrestation arbitraire, c'est la sûreté.",
+"Article 1 DDHC ≠ article 1 Constitution : libres et égaux vs République indivisible.",
+"Liberté ≠ absolue : toujours « dans les limites fixées par la loi »."
 ],
 "covers": [
 "OD01",
@@ -650,40 +826,66 @@ const LESSONS = [
 }
 ],
 "memo": [
-"15 / 18 / 23 : réseaux sociaux seul à 15 ans, majorité et alcool à 18 ans, juré d'assises à partir de 23 ans.",
-"Contravention < délit < crime : « C-D-C » comme « Ça Dérape Complètement » ; le crime est tout en haut.",
-"Impôts : « pas imposable ≠ pas déclarable » : on déclare toujours.",
-"Fraude électorale → privé de vote : la punition colle à la faute.",
-"Fumer : la seule réponse sûre, c'est « à la maison »."
+"15 / 18 / 23 : réseaux sociaux, majorité et alcool, juré d'assises.",
+"C-D-C, « Ça Dérape Complètement » : contravention < délit < crime.",
+"Pas imposable ≠ pas déclarable : on déclare toujours ses revenus."
 ],
-"fiche": [
-"Devoir principal du citoyen : respecter les lois.",
-"Infraction la plus grave : le crime (puis délit, puis contravention).",
-"Non-respect du code de la route = infraction sanctionnée (amende, retrait de points, voire prison).",
-"Conduire une moto sans permis = un délit puni par la loi.",
-"On peut fumer chez soi, à son domicile ; interdit dans les lieux publics fermés.",
-"Polygamie interdite en France : on ne peut pas être marié à plusieurs personnes à la fois.",
-"Devoir de solidarité = contribuer aux charges communes et aider les personnes en difficulté.",
-"Déclarer ses revenus chaque année est obligatoire, même si on n'est pas imposable.",
-"Porter secours est obligatoire si on peut le faire sans risque pour soi ou pour les autres.",
-"Être juré d'assises = devoir civique obligatoire ; se présenter au tribunal sauf motif grave reconnu.",
-"Majorité civile : 18 ans.",
-"Vente d'alcool interdite aux moins de 18 ans.",
-"Majorité numérique : 15 ans.",
-"Citoyenneté numérique = utiliser Internet de manière responsable, en respectant la loi et les autres.",
-"Liberté d'expression limitée pour sanctionner l'injure, la diffamation, l'incitation à la haine.",
-"La fraude électorale peut entraîner la privation des droits civils et politiques.",
-"Privé de droits civiques 5 ans = ne peut ni voter ni se présenter à une élection pendant 5 ans.",
-"Carte d'identité : il faut être de nationalité française.",
-"Devoir de mémoire = se souvenir des événements tragiques du passé et honorer leurs victimes."
+"cards": [
+{
+"i": "🎂",
+"k": "Majorités et alcool",
+"v": "Civile 18 ans, numérique 15 ans, alcool interdit avant 18 ans"
+},
+{
+"i": "🪜",
+"k": "Gravité des infractions",
+"v": "Contravention < délit < crime (le plus grave)"
+},
+{
+"i": "🏍️",
+"k": "Moto sans permis",
+"v": "Un délit puni par la loi"
+},
+{
+"i": "🧾",
+"k": "Déclarer ses revenus",
+"v": "Chaque année, même si on n'est pas imposable"
+},
+{
+"i": "🏛️",
+"k": "Convoqué comme juré d'assises",
+"v": "Obligatoire : j'y vais, sauf motif grave reconnu"
+},
+{
+"i": "🆘",
+"k": "Personne en danger",
+"v": "Porter secours, si c'est sans risque pour soi ou autrui"
+},
+{
+"i": "🗳️",
+"k": "Fraude électorale",
+"v": "Privation des droits civiques : ni voter ni être élu"
+},
+{
+"i": "🚬",
+"k": "Où peut-on fumer ?",
+"v": "Chez soi, à son domicile"
+},
+{
+"i": "💍",
+"k": "Marié à plusieurs personnes",
+"v": "Interdit : la polygamie est illégale en France"
+},
+{
+"i": "🤝",
+"k": "Solidarité et mémoire",
+"v": "Contribuer et aider ; se souvenir et honorer les victimes"
+}
 ],
 "pieges": [
-"Majorité numérique (15 ans) ≠ majorité civile (18 ans).",
-"Alcool : 18 ans, pas 16 (ancienne règle).",
-"Conduite sans permis : délit, pas une simple contravention.",
-"Juré : obligatoire, pas « volontaire » ; seul un motif grave reconnu dispense.",
-"Le crime est plus grave que le délit (le vol est un délit, le meurtre un crime).",
-"La privation des droits civiques ne retire pas le droit de travailler : elle touche surtout le vote et l'éligibilité."
+"Majorité numérique ≠ civile : 15 ans pour les réseaux, 18 ans sinon.",
+"Délit ≠ contravention : conduire sans permis est un délit.",
+"Juré obligatoire ≠ volontaire : seul un motif grave reconnu dispense."
 ],
 "covers": [
 "OD17",
@@ -743,59 +945,66 @@ const LESSONS = [
 }
 ],
 "memo": [
-"Numéros : 15 SAMU, 17 police, 18 pompiers, 112 européen, 119 enfant en danger, 3919 femmes victimes de violences. Astuce : le plus court (119) pour les plus petits, le plus long (3919) pour les adultes.",
-"Infraction → tribunal : Contravention → tribunal de Police ; Délit → Correctionnel ; Crime → assises. Stationnement = contravention, vol = délit.",
-"Alcool au volant : « 0,5 pour les conducteurs confirmés, 0,2 pour les jeunes permis ».",
-"Contrôle sans papiers : « 4 heures max » pour vérifier l'identité (pas 24 h : ça, c'est la garde à vue).",
-"Règle d'or : je ne me fais pas justice moi-même ; j'alerte (numéro d'urgence), je signale (Défenseur des droits, inspection du travail, CAF), je porte plainte.",
-"Excision, violences sur un enfant : la loi française suit l'enfant qui vit en France, même à l'étranger."
+"Je ne me fais pas justice : j'alerte, je signale, je porte plainte.",
+"119 le plus court pour les petits, 3919 le plus long pour les adultes.",
+"Alcool au volant : 0,5 g/L confirmé, 0,2 g/L jeune permis."
 ],
-"fiche": [
-"Refus de location pour nom étranger = discrimination : Défenseur des droits ou plainte.",
-"Voisin qui frappe sa femme qui crie à l'aide : appeler le 17.",
-"Paie sous le SMIC : inspection du travail ou conseil de prud'hommes.",
-"Partir 3 mois sans instruction avec un enfant de 8 ans : non, instruction obligatoire, absences injustifiées signalées.",
-"Travail au noir = travail dissimulé, illégal, aucune protection sociale.",
-"Accident avec blessé : alerter (15, 18 ou 112) et protéger la zone.",
-"Gestes/propos sexuels répétés d'un chef = harcèlement sexuel puni ; alerter l'employeur, porter plainte.",
-"Convocation de juré : s'y rendre, obligation civique des citoyens tirés au sort.",
-"Manifestation : la déclarer à l'avance en mairie ou en préfecture.",
-"Refus d'embauche d'une femme enceinte = discrimination interdite et punie.",
-"Nouveau Français qui veut voter : vérifier son inscription sur les listes électorales de sa commune.",
-"Portefeuille trouvé : commissariat, gendarmerie ou objets trouvés.",
-"Accuser publiquement sans preuve (« voleur ») = poursuites pour diffamation.",
-"Filmer chez quelqu'un et diffuser = atteinte à la vie privée, punie par le Code pénal.",
-"Gifles « éducatives » interdites : autorité parentale sans violences physiques ou psychologiques.",
-"Excision = crime puni en France même si faite à l'étranger.",
-"Licencier des grévistes : interdit, la grève est un droit garanti par la Constitution.",
-"Casser une vitrine en manifestation = poursuites pénales pour dégradation.",
-"Garde à vue : droit d'être assisté par un avocat.",
-"Personne arrêtée : présumée innocente tant qu'un tribunal ne l'a pas déclarée coupable.",
-"Contrôle sans papiers : justifier de son identité par tout moyen, sinon retenue jusqu'à 4 heures.",
-"Petits revenus : déclaration obligatoire même si non imposable.",
-"Garé sur un passage piéton = contravention.",
-"Vol d'un téléphone = délit → tribunal correctionnel.",
-"Absent le jour du vote : donner procuration à un autre électeur.",
-"Isoloir : seul ; le vote est personnel et secret.",
-"Insultes, menaces, contrôle, isolement par le conjoint = violences psychologiques ; 3919 et plainte.",
-"Harcèlement scolaire = délit.",
-"Un seul message chacun, mais à plusieurs = cyberharcèlement collectif puni.",
-"Fraude au RSA : remboursement de l'aide + sanction pour fraude.",
-"Assurance auto obligatoire pour circuler, dès le premier jour.",
-"Alcool au volant (permis de 10 ans) : 0,5 g par litre de sang maximum.",
-"Cannabis : l'usage de stupéfiants est un délit.",
-"Tapage nocturne : parler d'abord, puis police ; puni d'une amende.",
-"Matelas sur le trottoir = dépôt sauvage, puni d'une amende.",
-"Enfant battu : appeler le 119 (enfance en danger).",
-"Chef qui humilie et donne des tâches impossibles = harcèlement moral puni."
+"cards": [
+{
+"i": "🏠",
+"k": "Refusé pour son nom ou grossesse",
+"v": "Discrimination : Défenseur des droits ou plainte"
+},
+{
+"i": "🚓",
+"k": "Voisin qui frappe sa femme",
+"v": "J'appelle le 17"
+},
+{
+"i": "🧒",
+"k": "Enfant battu chez le voisin",
+"v": "J'appelle le 119"
+},
+{
+"i": "💬",
+"k": "Conjoint qui insulte, menace, isole",
+"v": "Violences psychologiques : 3919 et plainte"
+},
+{
+"i": "🚑",
+"k": "Accident avec un blessé",
+"v": "J'alerte (15, 18 ou 112) et je protège la zone"
+},
+{
+"i": "💶",
+"k": "Payé sous le SMIC",
+"v": "Inspection du travail ou conseil de prud'hommes"
+},
+{
+"i": "😣",
+"k": "Chef qui harcèle (sexuel ou moral)",
+"v": "Puni par la loi : j'alerte et je porte plainte"
+},
+{
+"i": "🆔",
+"k": "Contrôlé sans papiers",
+"v": "Justifier son identité, sinon retenue 4 heures max"
+},
+{
+"i": "🚫",
+"k": "Gifles ou excision « culturelles »",
+"v": "Interdit et puni, même faite à l'étranger"
+},
+{
+"i": "🗳️",
+"k": "Absent ou accompagné pour voter",
+"v": "Procuration ; dans l'isoloir, toujours seul : vote secret"
+}
 ],
 "pieges": [
-"17 (police, violence en cours) vs 119 (enfant en danger) vs 3919 (violences faites aux femmes, écoute) : choisis selon la victime et l'urgence.",
-"Harcèlement sexuel (connotation sexuelle) vs harcèlement moral (humiliations, tâches impossibles).",
-"Vol = délit = tribunal correctionnel, pas la cour d'assises ; stationnement interdit = contravention, pas délit.",
-"0,5 g/L de sang (permis confirmé) vs 0,2 g/L (jeune conducteur).",
-"Contrôle d'identité : pas obligé d'avoir sa carte, mais obligé de justifier son identité ; retenue max 4 heures (pas 24 h ni 48 h, qui concernent la garde à vue).",
-"« C'est légal là-bas » ou « je n'ai posté qu'un message » ne sont jamais des excuses : excision à l'étranger et cyberharcèlement en groupe sont punis."
+"17 ≠ 119 ≠ 3919 : police, enfant en danger, femmes victimes.",
+"Vol ≠ stationnement : vol = délit (correctionnel), passage piéton = contravention.",
+"Contrôle d'identité ≠ garde à vue : 4 heures max, pas 24 h."
 ],
 "covers": [
 "DS01",
@@ -868,49 +1077,76 @@ const LESSONS = [
 }
 ],
 "memo": [
-"Reims = « Rois » : les deux mots commencent pareil, c'est la ville des sacres.",
-"1789 Révolution, 1804 Empire et Code civil : « 89, la Bastille tombe ; 04, Napoléon prend la couronne et la plume ».",
-"Les guerres : 14-18 (facile, c'est dans le nom de la date) et 39-45. 11 novembre = fin de la 1re, 8 mai = fin de la 2de (en Europe). Ordre du calendrier : mai avant novembre, mais 1945 après 1918, attention !",
-"1944, la double libération : Paris libéré (25 août) et les femmes « libérées » dans les urnes (droit de vote).",
-"L'Europe en 4 dates qui montent : 1951 CECA (le charbon), 1957 Rome, 1992 Maastricht (l'Union), 2002 l'euro (dans la poche).",
-"Abolitions : esclavage 1848 (Schœlcher, avec un « S » comme « Supprimer l'esclavage ») ; peine de mort 1981 (Mitterrand-Badinter)."
+"Reims = « Rois » : même début, c'est la ville des sacres.",
+"« 89, la Bastille tombe ; 04, Napoléon prend la couronne et la plume. »",
+"L'Europe qui monte : 1951 le charbon, 1992 Maastricht, 2002 l'euro en poche."
 ],
-"fiche": [
-"Les rois de France étaient sacrés à Reims (baptême de Clovis).",
-"Révolution française : débute en 1789 ; prise de la Bastille le 14 juillet 1789.",
-"14 juillet = fête nationale, en souvenir de la prise de la Bastille.",
-"Louis XVI : roi guillotiné en 1793 pendant la Révolution.",
-"Marianne : symbole (allégorie) de la République française.",
-"Napoléon Ier devient empereur en 1804 ; il fait adopter le Code civil (1804).",
-"Nantes : principal port français de la traite négrière au XVIIIe siècle.",
-"Esclavage aboli définitivement en 1848, grâce à Victor Schœlcher.",
-"École publique gratuite depuis 1881 (lois Jules Ferry).",
-"L'Algérie a été une colonie française (1830-1962).",
-"Première Guerre mondiale : 1914-1918 ; 11 novembre (férié) = armistice de 1918.",
-"Seconde Guerre mondiale : 1939-1945.",
-"Appel du général de Gaulle à la résistance : 18 juin 1940, depuis Londres.",
-"Jean Moulin : grande figure de la Résistance.",
-"Shoah : génocide des Juifs d'Europe par les nazis pendant la Seconde Guerre mondiale.",
-"Débarquement du 6 juin 1944 sur les plages de Normandie.",
-"Paris libéré le 25 août 1944.",
-"8 mai : victoire des Alliés et fin de la guerre en Europe (1945).",
-"1944 : les femmes obtiennent le droit de vote et d'éligibilité.",
-"1945 : création de l'ONU.",
-"1951 : CECA, première étape de la construction européenne.",
-"6 pays fondateurs : France, Allemagne, Italie, Belgique, Pays-Bas, Luxembourg.",
-"Union européenne fondée en 1992 par le traité de Maastricht.",
-"Euro monnaie officielle (pièces et billets) en 2002.",
-"Charles de Gaulle : premier président de la Ve République (1958/59-1969).",
-"Président élu au suffrage universel direct depuis 1962 (référendum) ; première élection en 1965.",
-"Peine de mort abolie en 1981 sous François Mitterrand (loi Badinter)."
+"cards": [
+{
+"i": "👑",
+"k": "Rois et République",
+"v": "Sacres à Reims ; Louis XVI guillotiné en 1793 ; Marianne = République"
+},
+{
+"i": "🏰",
+"k": "Début de la Révolution",
+"v": "1789 — Bastille prise le 14 juillet, devenu fête nationale"
+},
+{
+"i": "🦅",
+"k": "Napoléon Ier",
+"v": "Empereur en 1804, fait adopter le Code civil (1804)"
+},
+{
+"i": "⛓️",
+"k": "Traite et esclavage",
+"v": "Nantes, port négrier ; aboli en 1848 par Victor Schœlcher"
+},
+{
+"i": "🎒",
+"k": "École gratuite et colonie",
+"v": "École gratuite en 1881 (Jules Ferry) ; Algérie colonisée 1830-1962"
+},
+{
+"i": "🪖",
+"k": "Première Guerre mondiale",
+"v": "1914-1918 ; 11 novembre = armistice de 1918"
+},
+{
+"i": "💣",
+"k": "Seconde Guerre mondiale",
+"v": "1939-1945 ; 8 mai 1945 = victoire ; ONU créée en 1945"
+},
+{
+"i": "📻",
+"k": "Résistance et Shoah",
+"v": "Appel du 18 juin 1940, Jean Moulin ; Shoah = génocide des Juifs"
+},
+{
+"i": "🗳️",
+"k": "1944, année des libérations",
+"v": "Débarquement en Normandie, Paris libéré le 25 août, femmes votent"
+},
+{
+"i": "🇪🇺",
+"k": "Étapes de l'Europe",
+"v": "CECA 1951, UE 1992 (Maastricht), euro 2002 ; Italie fondatrice"
+},
+{
+"i": "🏛️",
+"k": "Ve République",
+"v": "De Gaulle 1er président ; président élu au suffrage direct depuis 1962"
+},
+{
+"i": "⚖️",
+"k": "Peine de mort abolie",
+"v": "1981, sous François Mitterrand (loi Badinter)"
+}
 ],
 "pieges": [
-"1792/1793 (fin de la monarchie, mort du roi) n'est pas le début de la Révolution : c'est 1789.",
-"Code civil = Napoléon (1804), pas Louis XIV ni la Révolution.",
-"11 novembre = 1918 (1re guerre) ; 8 mai = 1945 (2de guerre). Ne pas inverser.",
-"Suffrage universel direct pour le président : réforme en 1962, mais première élection en 1965 (et pas 1958, date de la Constitution).",
-"UE fondée en 1992 (Maastricht) ≠ CECA 1951 ≠ euro 2002. Le Royaume-Uni, l'Espagne, la Pologne ne sont pas fondateurs ; l'Italie oui.",
-"Esclavage : 1794 est une première abolition annulée en 1802 ; la date retenue est 1848 (Schœlcher)."
+"11 novembre ≠ 8 mai : fin de 14-18 contre fin de 39-45 en Europe",
+"1962 ≠ 1965 : réforme du suffrage direct, puis première élection du président",
+"CECA 1951 ≠ UE 1992 : l'UE naît à Maastricht ; l'euro arrive en 2002"
 ],
 "covers": [
 "OH01",
@@ -968,38 +1204,76 @@ const LESSONS = [
 }
 ],
 "memo": [
-"Mont Blanc ≈ 4 805 m : retiens « presque 4 800 », le seul sommet de France à dépasser 4 800 m ; blanc de neige toute l'année, dans les Alpes.",
-"Les 3 chefs-lieux : « Lyon rugit en Rhône-Alpes, Rennes règne en Bretagne, Marseille mène PACA ».",
-"Mayotte, 101e département en 2011 : deux « 1 » dans 101 et deux « 1 » dans 2011.",
-"La Réunion « réunit » trois réponses : océan Indien, sud-est de l'Afrique, département d'outre-mer.",
-"Guyane = Brésil + Kourou + Ariane : « En Guyane, Ariane s'envole au-dessus du Brésil ».",
-"13 régions en métropole : 13 comme un jeu de cartes d'une couleur (as à roi)."
+"« Lyon rugit en Rhône-Alpes, Rennes règne en Bretagne, Marseille mène PACA. »",
+"La Réunion « réunit » trois réponses : océan Indien, sud-est de l'Afrique, DOM.",
+"« En Guyane, Ariane s'envole au-dessus du Brésil. »"
 ],
-"fiche": [
-"La mer Méditerranée borde la France métropolitaine (avec l'Atlantique, la Manche et la mer du Nord).",
-"Les Alpes : chaîne de montagnes entre la France et l'Italie.",
-"Le mont Blanc (≈ 4 805 m) : plus haute montagne de France.",
-"La Seine traverse Paris.",
-"Auvergne-Rhône-Alpes : région réputée pour ses stations de ski.",
-"13 régions en France métropolitaine (depuis 2016).",
-"Lyon : chef-lieu d'Auvergne-Rhône-Alpes et l'une des 10 plus grandes métropoles.",
-"Rennes : chef-lieu de la Bretagne.",
-"Marseille : chef-lieu de PACA et principal port maritime de France.",
-"Population de la France en 2025 : environ 68 millions d'habitants.",
-"France d'outre-mer : ensemble des territoires français situés hors du continent européen.",
-"Martinique (et Guadeloupe) : Antilles françaises.",
-"La Réunion : île française de l'océan Indien, au sud-est de l'Afrique, département d'outre-mer.",
-"Mayotte : 101e département depuis 2011.",
-"Guyane : département frontalier du Brésil ; Kourou : base de lancement d'Ariane.",
-"La Corse est une île française (Méditerranée)."
+"cards": [
+{
+"i": "🏔️",
+"k": "Plus haute montagne",
+"v": "Le mont Blanc (≈ 4 805 m), dans les Alpes"
+},
+{
+"i": "⛰️",
+"k": "Frontière France-Italie",
+"v": "Les Alpes (les Pyrénées, c'est l'Espagne)"
+},
+{
+"i": "🌊",
+"k": "Mers et océans",
+"v": "Méditerranée, Atlantique, Manche et mer du Nord bordent la métropole"
+},
+{
+"i": "🚣",
+"k": "Fleuve de Paris",
+"v": "La Seine"
+},
+{
+"i": "🗺️",
+"k": "Régions de métropole",
+"v": "13 régions depuis 2016"
+},
+{
+"i": "⛷️",
+"k": "Lyon",
+"v": "Chef-lieu d'Auvergne-Rhône-Alpes (région du ski), grande métropole"
+},
+{
+"i": "⚓",
+"k": "Rennes et Marseille",
+"v": "Rennes : Bretagne ; Marseille : PACA et premier port de France"
+},
+{
+"i": "👥",
+"k": "Population en 2025",
+"v": "Environ 68 millions d'habitants"
+},
+{
+"i": "🌍",
+"k": "France d'outre-mer",
+"v": "Hors d'Europe ; 5 DROM : Guadeloupe, Martinique, Guyane, Réunion, Mayotte"
+},
+{
+"i": "🏝️",
+"k": "Îles françaises",
+"v": "Corse (Méditerranée) ; Martinique et Guadeloupe (Antilles)"
+},
+{
+"i": "🌴",
+"k": "La Réunion",
+"v": "Département d'outre-mer, océan Indien, au sud-est de l'Afrique"
+},
+{
+"i": "🚀",
+"k": "Guyane et Mayotte",
+"v": "Guyane : frontière brésilienne, Ariane à Kourou ; Mayotte : 101e département (2011)"
+}
 ],
 "pieges": [
-"Chef-lieu de Bretagne = Rennes, pas Nantes (Pays de la Loire) ni Brest.",
-"Les Pyrénées séparent la France de l'Espagne ; c'est les Alpes avec l'Italie.",
-"Martinique = Antilles (Caraïbes) ; La Réunion = océan Indien. Ne pas mélanger.",
-"Mayotte (101e, 2011) ≠ La Réunion (département depuis 1946).",
-"13 régions en métropole, mais 18 au total avec l'outre-mer ; 101 départements au total.",
-"Principal port : Marseille (pas Le Havre, ni Nantes qui était le port de la traite)."
+"Rennes ≠ Nantes : Rennes est chef-lieu de Bretagne, Nantes des Pays de la Loire",
+"Martinique ≠ La Réunion : Antilles (Caraïbes) contre océan Indien",
+"Alpes ≠ Pyrénées : les Alpes vers l'Italie, les Pyrénées vers l'Espagne"
 ],
 "covers": [
 "OH44",
@@ -1048,45 +1322,76 @@ const LESSONS = [
 }
 ],
 "memo": [
-"Monet et les Nymphéas : « MONET = M comme Mare » (la mare aux nénuphars de Giverny).",
-"Les 3 « R » de l'art : Renoir peint, Rodin sculpte (« Rodin = Roc »), Rouget de Lisle chante (Marseillaise).",
-"Marie Curie, deux Nobel : 1903 et 1911, physique puis chimie (« P avant C, comme dans l'alphabet »).",
-"Yourcenar = « Your » first : première femme à l'Académie française (1980).",
-"Tour Eiffel 1889 = 1789 + 100 : elle fête le centenaire de la Révolution.",
-"George Sand est une femme malgré le prénom masculin ; Simone de Beauvoir est la féministe du Deuxième Sexe."
+"Tour Eiffel 1889 = 1789 + 100 : le centenaire de la Révolution.",
+"Les 3 R : Renoir peint, Rodin sculpte, Rouget de Lisle chante.",
+"Yourcenar = « Your » first : première femme à l'Académie française (1980)."
 ],
-"fiche": [
-"Grotte de Lascaux (Dordogne) : peintures préhistoriques.",
-"Mont-Saint-Michel : monument sur une île en Normandie.",
-"Château de Versailles : près de Paris, symbole du pouvoir royal de Louis XIV.",
-"Tour Eiffel : construite pour l'Exposition universelle de 1889.",
-"Journées européennes du patrimoine : visites gratuites de lieux culturels (3e week-end de septembre).",
-"Musée du Louvre : à Paris ; on y voit la Joconde.",
-"Eugène Delacroix : peintre de « La Liberté guidant le peuple » (1830).",
-"Claude Monet : peintre français impressionniste, auteur des Nymphéas.",
-"Auguste Renoir : peintre impressionniste.",
-"Paul Cézanne : peintre (Sainte-Victoire).",
-"Auguste Rodin : sculpteur (Le Penseur).",
-"Claude Debussy : célèbre compositeur français.",
-"Molière : auteur et comédien de théâtre du XVIIe siècle.",
-"Montesquieu : philosophe des Lumières qui a dénoncé l'esclavage.",
-"Charles Baudelaire : poète du XIXe siècle (Les Fleurs du mal).",
-"George Sand : romancière du XIXe siècle (une femme, pseudonyme masculin).",
-"Simone de Beauvoir : philosophe et écrivaine féministe.",
-"Albert Camus : écrivain et philosophe, prix Nobel de littérature (1957).",
-"Marguerite Yourcenar : écrivaine, première femme élue à l'Académie française (1980).",
-"Marie Curie : physicienne et chimiste, deux fois prix Nobel.",
-"Rouget de Lisle : auteur de La Marseillaise (1792).",
-"1er mai : fête du Travail et des travailleurs.",
-"Bœuf bourguignon : spécialité de la cuisine française."
+"cards": [
+{
+"i": "🦴",
+"k": "Peintures préhistoriques",
+"v": "Grotte de Lascaux, en Dordogne"
+},
+{
+"i": "🏰",
+"k": "Monuments vedettes",
+"v": "Mont-Saint-Michel (île normande) ; Versailles, pouvoir royal de Louis XIV"
+},
+{
+"i": "🗼",
+"k": "Tour Eiffel",
+"v": "Construite pour l'Exposition universelle de 1889"
+},
+{
+"i": "🖼️",
+"k": "Musées et visites gratuites",
+"v": "Joconde au Louvre (Paris) ; Journées du patrimoine : visites gratuites"
+},
+{
+"i": "🗽",
+"k": "La Liberté guidant le peuple",
+"v": "Eugène Delacroix (1830)"
+},
+{
+"i": "🌸",
+"k": "Peintres",
+"v": "Monet (Nymphéas) et Renoir, impressionnistes ; Cézanne (Sainte-Victoire)"
+},
+{
+"i": "🗿",
+"k": "Sculpteur et compositeur",
+"v": "Rodin sculpte (Le Penseur) ; Debussy compose"
+},
+{
+"i": "🎭",
+"k": "Écrivains d'avant 1900",
+"v": "Molière, théâtre XVIIe ; Baudelaire, poète XIXe ; George Sand, romancière XIXe"
+},
+{
+"i": "📚",
+"k": "Écrivains du XXe siècle",
+"v": "Beauvoir féministe ; Camus prix Nobel ; Yourcenar, 1re femme académicienne"
+},
+{
+"i": "🔬",
+"k": "Science et Lumières",
+"v": "Marie Curie, deux fois Nobel ; Montesquieu dénonce l'esclavage"
+},
+{
+"i": "🎶",
+"k": "La Marseillaise",
+"v": "Écrite par Rouget de Lisle en 1792"
+},
+{
+"i": "🥘",
+"k": "Traditions françaises",
+"v": "1er mai = fête du Travail ; bœuf bourguignon, plat typique"
+}
 ],
 "pieges": [
-"Les Nymphéas = Monet, pas Manet (« Le Déjeuner sur l'herbe ») ni Renoir.",
-"La Liberté guidant le peuple = Delacroix, pas David (qui a peint le sacre de Napoléon).",
-"La Joconde est au Louvre, pas à Orsay ; elle a été peinte par Léonard de Vinci, un Italien.",
-"Rodin sculpte, Cézanne et Renoir peignent, Debussy compose : ne pas mélanger les métiers.",
-"George Sand est une femme (romancière), malgré son prénom. Pour « le philosophe des Lumières qui a dénoncé l'esclavage », la réponse attendue est Montesquieu.",
-"Le 1er mai = fête du Travail ; le 8 mai = victoire de 1945 ; le 14 juillet = fête nationale."
+"Monet ≠ Manet : Monet peint les Nymphéas, Manet le Déjeuner sur l'herbe",
+"Delacroix ≠ David : Delacroix peint la Liberté, David le sacre de Napoléon",
+"George Sand ≠ un homme : romancière du XIXe sous pseudonyme masculin"
 ],
 "covers": [
 "OH31",
@@ -1143,33 +1448,61 @@ const LESSONS = [
 }
 ],
 "memo": [
-"« 5 doigts de la main pour 5 jours » : une main pour compter les jours qui restent pour déclarer bébé.",
-"Naissance = lieu de naissance : on déclare là où le bébé a poussé son premier cri, pas là où on habite.",
-"1792, l'année où la mairie a « pris » les registres au curé : naissance, mariage, décès passent à la commune.",
-"Locataire : « pinceau et perceuse, oui ; marteau-piqueur, non ».",
-"Machine en panne ? Pense « 2 ans, 0 € » : 2 ans de garantie légale, 0 € de réparation par le vendeur."
+"5 doigts de la main = 5 jours pour déclarer bébé.",
+"Locataire : pinceau et perceuse, oui ; marteau-piqueur, non.",
+"Machine en panne ? « 2 ans, 0 € » : garantie légale, réparation gratuite par le vendeur."
 ],
-"fiche": [
-"Naissance : déclaration à la mairie du lieu de naissance (service d'état civil).",
-"Délai : dans les 5 jours qui suivent la naissance.",
-"Toute naissance en France doit être déclarée, dans tous les cas (parents français ou étrangers, mariés ou non).",
-"L'état civil est tenu par les communes depuis 1792 (avant : par les curés).",
-"Seul le mariage civil, célébré à la mairie, est reconnu légalement ; la cérémonie religieuse est facultative et vient après.",
-"Divorce : demandé par l'un des époux ou par les deux.",
-"Divorce par consentement mutuel possible sans juge depuis 2017 (avocats + notaire).",
-"Aide juridictionnelle : prise en charge des frais d'avocat pour les personnes en difficulté financière (loi de 1991).",
-"Locataire : peut repeindre les murs ou poser des étagères sans autorisation ; les travaux de transformation exigent l'accord du propriétaire.",
-"Place handicapé : stationnement interdit sans la carte mobilité inclusion (CMI) « stationnement » ; amende 135 €.",
-"Appareil cassé : on peut le faire réparer ; s'il est sous garantie, le vendeur le répare ou le remplace gratuitement.",
-"Garantie légale de conformité : 2 ans pour un produit neuf."
+"cards": [
+{
+"i": "👶",
+"k": "Déclarer une naissance",
+"v": "À la mairie du lieu de naissance"
+},
+{
+"i": "⏱️",
+"k": "Délai de déclaration",
+"v": "Dans les 5 jours qui suivent la naissance"
+},
+{
+"i": "📋",
+"k": "Quelles naissances déclarer ?",
+"v": "Toutes, en France, dans tous les cas"
+},
+{
+"i": "💍",
+"k": "Mariage reconnu par la loi",
+"v": "Le mariage civil, célébré à la mairie"
+},
+{
+"i": "💔",
+"k": "Qui demande le divorce ?",
+"v": "L'un des époux ou les deux"
+},
+{
+"i": "⚖️",
+"k": "Pas d'argent pour un avocat",
+"v": "L'aide juridictionnelle prend en charge les frais d'avocat"
+},
+{
+"i": "🖌️",
+"k": "Locataire, sans autorisation",
+"v": "Repeindre les murs, poser des étagères"
+},
+{
+"i": "♿",
+"k": "Place réservée aux handicapés",
+"v": "Interdite sans CMI « stationnement » : 135 € d'amende"
+},
+{
+"i": "🔧",
+"k": "Machine à laver cassée",
+"v": "La faire réparer ; sous garantie, le vendeur répare ou remplace gratuitement"
+}
 ],
 "pieges": [
-"Mairie du lieu de naissance, pas mairie du domicile ni préfecture.",
-"5 jours, pas 3 jours ni 1 mois.",
-"Le mariage religieux seul n'a aucune valeur légale, même célébré en France.",
-"Divorce : pas seulement le mari, pas seulement le juge : l'un des époux ou les deux.",
-"Repeindre ou poser des étagères : pas besoin d'autorisation ; abattre un mur : oui.",
-"« Juste une minute » ne compte pas : sans CMI « stationnement », c'est interdit."
+"Mairie du lieu de naissance ≠ mairie du domicile : on déclare où bébé naît",
+"Mariage civil ≠ mariage religieux : seul le civil a valeur légale",
+"Repeindre ≠ abattre un mur : transformer le logement exige l'accord du propriétaire"
 ],
 "covers": [
 "OS01",
@@ -1206,32 +1539,66 @@ const LESSONS = [
 }
 ],
 "memo": [
-"Ordre des urgences : 15-17-18 = « Santé, Sécurité, Sapeurs » ; le plus petit chiffre (15) pour le plus précieux : ta vie.",
-"17 comme « dix-sept, police » qui rime presque ; 18 comme les pompiers et leur grande échelle.",
-"CPAM : « C'est Par Ameli que je suis reMboursé ».",
-"Carte Vitale = preuve de droits ; mutuelle = complément ; tiers payant = « un tiers paie à ma place ».",
+"15-17-18 = « Santé, Sécurité, Sapeurs », dans l'ordre.",
+"Tiers payant = « un tiers paie à ma place ».",
 "IVG : 1975 la loi Veil, 2024 la Constitution : d'abord la loi, puis le texte suprême."
 ],
-"fiche": [
-"15 = SAMU (urgence médicale).",
-"17 = police / gendarmerie.",
-"18 = pompiers ; 112 = urgence européenne ; 114 = urgence par SMS.",
-"Sécurité sociale créée par les ordonnances d'octobre 1945.",
-"Remboursement des frais de santé : auprès de la CPAM (caisse primaire d'assurance maladie).",
-"Inscription à l'Assurance maladie : un droit pour toute personne qui travaille ou réside en France de façon stable et régulière (PUMa).",
-"Carte Vitale : justifie de tes droits à l'assurance maladie pour être remboursé de tes frais de santé.",
-"Mutuelle santé : complète les remboursements de l'Assurance maladie.",
-"Tiers payant : dispense le patient d'avancer les frais de santé.",
-"Contraception : autorisée (loi Neuwirth, 1967) et accessible librement, y compris pour les mineures, de façon confidentielle.",
-"Avortement (IVG) : légal depuis la loi Veil (1975) ; liberté garantie par la loi et par la Constitution depuis le 4 mars 2024."
+"cards": [
+{
+"i": "🚑",
+"k": "Appeler le SAMU",
+"v": "Le 15, pour une urgence médicale"
+},
+{
+"i": "🚓",
+"k": "Appeler la police",
+"v": "Le 17 (police ou gendarmerie)"
+},
+{
+"i": "🚒",
+"k": "Pompiers et autres urgences",
+"v": "18 pompiers ; 112 urgence européenne ; 114 par SMS"
+},
+{
+"i": "🏥",
+"k": "Remboursement des frais de santé",
+"v": "La CPAM, caisse primaire d'assurance maladie"
+},
+{
+"i": "💳",
+"k": "À quoi sert la carte Vitale ?",
+"v": "Prouver tes droits à l'assurance maladie pour être remboursé"
+},
+{
+"i": "🤝",
+"k": "Rôle de la mutuelle santé",
+"v": "Compléter les remboursements de l'Assurance maladie"
+},
+{
+"i": "🙌",
+"k": "Le tiers payant",
+"v": "Tu n'avances pas les frais de santé"
+},
+{
+"i": "📝",
+"k": "Inscription à l'Assurance maladie",
+"v": "Un droit si tu travailles ou résides en France régulièrement"
+},
+{
+"i": "💊",
+"k": "Contraception",
+"v": "Autorisée, libre et confidentielle, même pour les mineures"
+},
+{
+"i": "✊",
+"k": "Avortement (IVG)",
+"v": "Liberté garantie : loi Veil 1975, Constitution 2024"
+}
 ],
 "pieges": [
-"15 vs 17 vs 18 : SAMU = 15, police = 17, pompiers = 18. Ne les inverse pas.",
-"Remboursement : CPAM, pas la mairie, pas la CAF (la CAF verse les allocations familiales et les aides au logement).",
-"La carte Vitale n'est ni une pièce d'identité ni une carte bancaire : elle prouve tes droits.",
-"La mutuelle ne remplace pas la Sécu : elle la complète.",
-"Contraception des mineures : pas besoin de l'accord des parents.",
-"IVG : pas seulement « tolérée » : c'est une liberté garantie aussi par la Constitution."
+"15 ≠ 17 ≠ 18 : SAMU, police, pompiers, dans cet ordre",
+"CPAM ≠ CAF : la CAF verse allocations familiales et aides au logement",
+"Mutuelle ≠ Sécu : la mutuelle complète, elle ne remplace pas"
 ],
 "covers": [
 "OS08",
@@ -1272,33 +1639,66 @@ const LESSONS = [
 }
 ],
 "memo": [
-"35 heures : « 7 heures × 5 jours = 35 ».",
-"Congé paternité : 25 + 3 = 28, comme les jours d'un mois de février : le « février de papa ».",
-"Prud'hommes = « hommes prudents » : le juge du contrat de travail, né à Lyon chez les canuts en 1806.",
-"SMIC : « Salaire Minimum, Interdit de Creuser en dessous ».",
+"35 heures = 7 heures × 5 jours.",
+"Congé paternité : 25 + 3 = 28, comme février : le « février de papa ».",
 "Congé parental : « 1 an dans la boîte pour 1 congé parental »."
 ],
-"fiche": [
-"Règles au travail : Code du travail + conventions collectives (négociées par secteur).",
-"SMIC = salaire minimum légal en France (depuis 1970, revalorisé chaque année).",
-"Durée légale du travail : 35 heures par semaine (lois Aubry 1998-2000) ; au-delà, heures supplémentaires.",
-"Travailler sans être déclaré (travail dissimulé) : interdit et puni par la loi.",
-"Chercher un emploi : première démarche = s'inscrire à France Travail (ex-Pôle emploi, depuis 2024).",
-"Conseil de prud'hommes : litiges entre employeurs et salariés liés au contrat de travail (créé en 1806).",
-"Syndicats légaux depuis 1884 ; tous les salariés ont le droit de se syndiquer.",
-"Une femme peut créer son entreprise dans les mêmes conditions qu'un homme.",
-"Étranger en situation régulière : peut créer son entreprise si son titre de séjour le permet.",
-"Interdit de licencier une femme enceinte ou en congé maternité en raison de sa grossesse.",
-"Congé paternité depuis le 1er juillet 2021 : 25 jours (28 avec les 3 jours du congé de naissance).",
-"Congé parental d'éducation : père ou mère salarié(e) justifiant d'au moins 1 an d'ancienneté."
+"cards": [
+{
+"i": "📕",
+"k": "Textes des règles au travail",
+"v": "Code du travail et conventions collectives"
+},
+{
+"i": "💶",
+"k": "SMIC et travail non déclaré",
+"v": "SMIC = salaire minimum légal ; travail au noir interdit et puni"
+},
+{
+"i": "⏰",
+"k": "Durée légale par semaine",
+"v": "35 heures ; au-delà, heures supplémentaires"
+},
+{
+"i": "🔎",
+"k": "Première démarche pour un emploi",
+"v": "S'inscrire à France Travail (ex-Pôle emploi)"
+},
+{
+"i": "⚖️",
+"k": "Conseil de prud'hommes",
+"v": "Litiges employeur-salarié liés au contrat de travail"
+},
+{
+"i": "✊",
+"k": "Qui peut se syndiquer ?",
+"v": "Tous les salariés (syndicats légaux depuis 1884)"
+},
+{
+"i": "🏢",
+"k": "Créer son entreprise",
+"v": "Femmes comme hommes ; étrangers si leur titre de séjour le permet"
+},
+{
+"i": "🤰",
+"k": "Licencier pour grossesse ?",
+"v": "Non, interdit : enceinte ou en congé maternité"
+},
+{
+"i": "🍼",
+"k": "Congé paternité (depuis 2021)",
+"v": "25 jours, 28 avec le congé de naissance"
+},
+{
+"i": "🧸",
+"k": "Congé parental d'éducation",
+"v": "Père ou mère salarié, au moins 1 an d'ancienneté"
+}
 ],
 "pieges": [
-"35 heures, pas 39 (durée de 1982) ni 40 (1936).",
-"Congé paternité : 25 jours (28 avec naissance), pas 11 jours (ancienne règle) ni 14.",
-"Prud'hommes : contrat de travail uniquement, pas les litiges entre voisins ni avec l'administration.",
-"Congé parental : ouvert au père ET à la mère, mais il faut 1 an d'ancienneté.",
-"Créer son entreprise quand on est étranger : ni « jamais » ni « toujours » : ça dépend du titre de séjour.",
-"France Travail est le nouveau nom de Pôle emploi : ne choisis pas la mairie ou la CAF."
+"35 heures ≠ 39 ou 40 : anciennes durées de 1982 et 1936",
+"Congé paternité 25 jours ≠ 11 jours : 11, c'était l'ancienne règle",
+"Prud'hommes ≠ voisins ou administration : seulement les litiges du contrat de travail"
 ],
 "covers": [
 "OS21",
@@ -1342,34 +1742,66 @@ const LESSONS = [
 }
 ],
 "memo": [
-"« 3, 2, 1... 16 ! » : l'école démarre à 3 ans et la cloche finale sonne à 16 ans.",
-"Sanction : « 6 mois, 7 500 € » : un 6 puis un 7 qui se suivent.",
-"Inscription = mairie (comme la déclaration de naissance !) ; admission = directeur d'école.",
-"Maternelle → Élémentaire → Collège → Lycée : « Mon Élève Court Loin ».",
-"UPE2A = « Un Petit Élan pour Apprendre » le français, en restant avec sa classe."
+"« 3, 2, 1... 16 ! » : l'école démarre à 3 ans et finit à 16.",
+"Sanction « 6 mois, 7 500 € » : un 6 puis un 7 qui se suivent.",
+"La mairie, toujours : déclarer bébé, puis l'inscrire à l'école."
 ],
-"fiche": [
-"Autorité parentale = ensemble de droits et de devoirs des parents, dans l'intérêt de l'enfant (art. 371-1 Code civil).",
-"Elle remplace la « puissance paternelle » depuis 1970.",
-"En cas de divorce : exercée par les deux parents, en principe.",
-"Violences physiques sur les enfants interdites (loi « anti-fessée » du 10 juillet 2019) : pas de punition physique.",
-"Instruction obligatoire de 3 à 16 ans (début à 3 ans depuis 2019 ; fin à 16 ans).",
-"Lois Jules Ferry 1881-1882 : école gratuite, laïque, obligatoire.",
-"Non-respect de l'obligation d'instruction : au maximum 6 mois d'emprisonnement et 7 500 € d'amende.",
-"Motif d'absence accepté : la maladie de l'enfant (pas les vacances).",
-"Inscription à l'école publique : à la mairie.",
-"Après l'école élémentaire : le collège (6e à 3e), puis le lycée.",
-"Parent d'élève : peut voter aux élections des représentants des parents d'élèves.",
-"Enfant ne parlant pas français : UPE2A, accompagnement spécifique pour apprendre le français tout en suivant les cours avec les autres élèves.",
-"Handicap : tout enfant a le droit d'être scolarisé, de préférence dans l'école ordinaire de son quartier (loi du 11 février 2005)."
+"cards": [
+{
+"i": "🏫",
+"k": "Inscrire à l'école publique",
+"v": "À la mairie"
+},
+{
+"i": "🎒",
+"k": "Instruction obligatoire",
+"v": "De 3 ans à 16 ans"
+},
+{
+"i": "🚨",
+"k": "Sanction si pas d'instruction",
+"v": "Jusqu'à 6 mois de prison et 7 500 € d'amende"
+},
+{
+"i": "🤒",
+"k": "Absence acceptée par l'école",
+"v": "La maladie de l'enfant, pas les vacances"
+},
+{
+"i": "➡️",
+"k": "Après l'école élémentaire",
+"v": "Le collège (6e à 3e), puis le lycée"
+},
+{
+"i": "🗳️",
+"k": "Droit du parent d'élève",
+"v": "Voter pour les représentants des parents d'élèves"
+},
+{
+"i": "🗣️",
+"k": "Enfant qui ne parle pas français",
+"v": "UPE2A : soutien en français, en restant avec sa classe"
+},
+{
+"i": "♿",
+"k": "Enfant en situation de handicap",
+"v": "Droit d'être scolarisé, de préférence à l'école du quartier"
+},
+{
+"i": "👪",
+"k": "Autorité parentale (même après divorce)",
+"v": "Droits et devoirs des deux parents, dans l'intérêt de l'enfant"
+},
+{
+"i": "✋",
+"k": "Punir physiquement son enfant ?",
+"v": "Non, interdit (loi anti-fessée, 2019)"
+}
 ],
 "pieges": [
-"3 à 16 ans, pas 6 à 16 (ancienne règle) ni 3 à 18 (16-18 ans = obligation de formation, pas d'école).",
-"Sanction : 6 mois et 7 500 €, pas 2 ans ni 30 000 €.",
-"Inscription à la mairie, pas au rectorat ni à la préfecture.",
-"Divorce : pas « la mère » automatiquement, ni « le juge » : les deux parents en principe.",
-"Après l'élémentaire, c'est le collège, pas le lycée.",
-"Enfant allophone : pas une classe séparée toute l'année ; il reste avec les autres élèves + soutien UPE2A."
+"3-16 ans ≠ 6-16 ans : l'instruction commence à 3 ans depuis 2019",
+"Mairie ≠ rectorat ou préfecture : on inscrit son enfant à la mairie",
+"UPE2A ≠ classe séparée : l'enfant reste avec les autres élèves"
 ],
 "covers": [
 "OS10",

@@ -69,12 +69,56 @@ svg text { fill: var(--muted); font-size: 11px; }
 .warn { background: var(--amber-soft); color: var(--amber); padding: 10px 14px; border-radius: 10px; margin-bottom: 14px; font-size: .9rem; }
 @media (max-width: 560px) { .bar { grid-template-columns: 1fr 90px 44px; } .result-score { font-size: 2.3rem; } }
 
-.lesson-card { text-decoration: none; color: inherit; display: block; }
-.lesson-card:hover { border-color: var(--blue); }
-.lesson-intro { font-size: 1.08rem; color: var(--muted); }
-.lesson { line-height: 1.7; font-size: 1.02rem; }
-.lesson h2 { margin-top: 22px; } .lesson h2:first-child { margin-top: 0; }
-.lesson b { color: var(--blue); }
-.lesson-box { margin-top: 14px; } .lesson-box h3 { margin: 0 0 6px; font-size: 1.02rem; } .lesson-box ul { margin: 0; padding-left: 20px; } .lesson-box li { margin: 4px 0; }
-.lesson-box.memo { border-left: 4px solid var(--green); } .lesson-box.pieges { border-left: 4px solid var(--amber); } .lesson-box.fiche { border-left: 4px solid var(--blue); }
-a.btn { text-decoration: none; display: inline-block; }
+/* Couleurs de texte lisibles (contraste ≥ 4,5 vérifié) — non écrasées par bridge-france.css. */
+:root { --link: #1a5bb0; --primary: #1f5fbf; --hl: #fff0a6; --hl-text: #10131c; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --link: #8ab4f8; --primary: #2b62c0; --hl: #42371f; --hl-text: #ffe9b0; } }
+:root[data-theme="dark"] { --link: #8ab4f8; --primary: #2b62c0; --hl: #42371f; --hl-text: #ffe9b0; }
+a { color: var(--link); }
+button.primary, a.btn.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+.tag { color: var(--link); }
+nav a.active { color: var(--link); }
+
+/* Cours */
+.lesson-card { text-decoration: none; color: inherit; display: block; transition: transform .12s, border-color .12s; }
+.lesson-card:hover { border-color: var(--link); transform: translateY(-2px); }
+.flash-promo { margin: 12px 0 4px; background: var(--hl); color: var(--hl-text); border-color: transparent; }
+.flash-promo p { color: inherit; opacity: .85; }
+.crumb { font-size: .9rem; margin: 0 0 6px; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 12px; }
+.meta span { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; font-size: .85rem; }
+.lesson-intro { font-size: 1.08rem; }
+.tabs { display: flex; gap: 6px; position: sticky; top: 58px; z-index: 1; background: var(--bg); padding: 8px 0; margin-bottom: 8px; }
+.tabs a, .tabs button { flex: 1; text-align: center; text-decoration: none; color: var(--text); border: 1px solid var(--line); background: var(--card); border-radius: 10px; padding: 10px 8px; font-weight: 600; font-size: .95rem; }
+.tabs a.on { background: var(--primary); border-color: var(--primary); color: #fff; }
+.tabs .tab-quiz { flex: .8; }
+.toc { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 10px; scrollbar-width: none; }
+.toc a { white-space: nowrap; text-decoration: none; font-size: .85rem; padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--text); }
+.lesson { line-height: 1.7; font-size: 1.02rem; margin-bottom: 12px; scroll-margin-top: 120px; }
+.lesson h2 { margin: 0 0 8px; font-size: 1.12rem; }
+.lesson p { margin: 0 0 12px; } .lesson p:last-child { margin-bottom: 0; }
+.lesson b { background: var(--hl); color: var(--hl-text); padding: 0 4px; border-radius: 4px; font-weight: 600; }
+.lesson ul { margin: 0 0 12px; padding-left: 20px; } .lesson li { margin: 4px 0; }
+.next-step { margin: 14px 0; } .next-step .actions { margin-top: 10px; }
+.pager { display: flex; justify-content: space-between; gap: 10px; margin-top: 18px; font-size: .9rem; }
+
+/* Cartes de fiche */
+.guessbar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 12px; }
+.switch { display: inline-flex; gap: 6px; align-items: center; font-weight: 600; cursor: pointer; }
+.switch input { width: 18px; height: 18px; accent-color: var(--primary); }
+.flashgrid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.flash { display: flex; flex-direction: column; gap: 4px; text-align: left; padding: 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); min-height: 110px; position: relative; }
+.flash .fi { font-size: 1.5rem; line-height: 1; }
+.flash .fk { font-weight: 700; color: var(--muted); font-size: .88rem; text-transform: uppercase; letter-spacing: .02em; }
+.flash .fv { font-size: 1.02rem; font-weight: 600; color: var(--text); }
+.flash .fn { font-size: .78rem; margin-top: auto; }
+.flash.hidden .fv { color: transparent; background: repeating-linear-gradient(45deg, var(--line) 0 6px, transparent 6px 12px); border-radius: 6px; user-select: none; }
+.flash.hidden .fv::before { content: "👆 touche pour voir"; display: block; color: var(--muted); font-size: .8rem; font-weight: 500; padding: 2px 6px; background: var(--card); width: fit-content; border-radius: 6px; }
+.flash.hidden .fv { max-height: 3.2em; overflow: hidden; }
+.flash:not(.hidden) { border-color: color-mix(in srgb, var(--link) 40%, var(--line)); }
+.tipbox { margin-top: 12px; } .tipbox h3 { margin: 0 0 6px; font-size: 1rem; } .tipbox ul { margin: 0; padding-left: 20px; } .tipbox li { margin: 5px 0; }
+.warn-box { border-left: 4px solid var(--amber); } .memo-box { border-left: 4px solid var(--green); }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 10px 0; }
+.chips button { border-radius: 999px; padding: 6px 12px; font-size: .85rem; }
+.chips button.on { background: var(--primary); border-color: var(--primary); color: #fff; }
+a.btn { text-decoration: none; display: inline-block; color: var(--text); }
+@media (max-width: 560px) { .tabs { top: 96px; } .flashgrid { grid-template-columns: 1fr 1fr; } .flash { min-height: 120px; padding: 12px; } .flash .fv { font-size: .95rem; } }
