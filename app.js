@@ -223,7 +223,7 @@ function viewProgramme() {
         const seen = qs.filter((q) => st[q.id].seen).length, mast = qs.filter((q) => st[q.id].box >= MASTERED_BOX).length;
         return `<tr><td>${x.name}</td><td>${x.k} / ${qs.length}</td><td>${qs.length ? Math.round((100 * x.k) / qs.length) : 0} %</td>
           <td>${seen}/${qs.length}</td><td>${mast}/${qs.length}</td><td>${notionExpected(n, st).toFixed(1)} / ${x.k}</td>
-          <td style="white-space:nowrap"><button data-start="notion" data-notion="${n}">S'entraîner</button> <a href="#/fiche/${n}">fiche</a></td></tr>`;
+          <td style="white-space:nowrap"><button data-start="notion" data-notion="${n}">S'entraîner</button> <a href="#/fiche/${n}">questions</a>${LBYN[n] ? ` · <a href="#/cours/${n}">cours</a>` : ""}</td></tr>`;
       }).join("")}</table></div>`;
   }).join("");
   return `<h1>Programme officiel et tirage</h1>
@@ -247,6 +247,59 @@ function viewFiche(n) {
     <div class="actions"><button onclick="location.hash='#/programme'">← Programme</button><button class="primary" data-start="notion" data-notion="${n}">S'entraîner sur cette notion</button></div>
     <div class="card" style="margin-top:12px">${NOTION_POOL[n].map((q) => `<div class="review-item">${badge(st[q.id])}<b>${esc(q.q)}</b><br>
       <span class="pass">${esc(q.a[0])}</span><div class="muted" style="font-size:.9rem">${esc(q.e)}</div></div>`).join("")}</div>`;
+}
+
+// ---------- Cours racontés et fiches ----------
+const LBYN = Object.fromEntries(LESSONS.map((l) => [l.n, l]));
+const READ_KEY = "examen-civique-cours-lus";
+const readLessons = () => { try { return JSON.parse(localStorage.getItem(READ_KEY)) || {}; } catch { return {}; } };
+const markRead = (n) => { const r = readLessons(); r[n] = Date.now(); try { localStorage.setItem(READ_KEY, JSON.stringify(r)); } catch {} };
+// Mise en forme minimale : paragraphes séparés par une ligne vide, **gras**.
+const inline = (txt) => esc(txt).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+// Paragraphes séparés par une ligne vide ; les lignes « - … » deviennent une liste à puces.
+const md = (txt) => String(txt).split(/\n\s*\n/).map((p) => {
+  const lines = p.split("\n"), out = [];
+  let list = [];
+  const flush = () => { if (list.length) out.push(`<ul>${list.map((l) => `<li>${inline(l)}</li>`).join("")}</ul>`); list = []; };
+  for (const l of lines) {
+    const m = l.match(/^\s*[-•]\s+(.*)/);
+    if (m) list.push(m[1]);
+    else { flush(); if (l.trim()) out.push(`<p>${inline(l)}</p>`); }
+  }
+  flush();
+  return out.join("");
+}).join("");
+
+function viewCours() {
+  const st = questionStates(), lus = readLessons();
+  if (!LESSONS.length) return "<h1>Cours</h1><p class='muted'>Les cours arrivent bientôt.</p>";
+  return `<h1>Cours racontés</h1>
+    <p class="muted">Un mini-cours par notion du programme officiel : une histoire pour comprendre, des astuces pour retenir, les pièges à éviter et une fiche « à retenir ». Chaque cours se termine par un QCM sur la notion.</p>
+    ${Object.entries(THEMES).map(([t, th]) => `<h2>${th.name}</h2><div class="grid">${LESSONS.filter((l) => NOTIONS[l.n].t === t).map((l) => {
+      const qs = NOTION_POOL[l.n] || [], mast = qs.filter((q) => st[q.id].box >= MASTERED_BOX).length;
+      return `<a class="card mode lesson-card" href="#/cours/${l.n}"><div class="muted" style="font-size:.8rem">${NOTIONS[l.n].name} · ${NOTIONS[l.n].k} question(s) à l'examen</div>
+        <h3>${esc(l.title)}</h3><p>${lus[l.n] ? "✅ lu" : "À lire"} · ${mast}/${qs.length} questions maîtrisées</p></a>`;
+    }).join("")}</div>`).join("")}`;
+}
+
+function viewLesson(n) {
+  const l = LBYN[n];
+  if (!l) return "<p>Cours introuvable.</p>";
+  const i = LESSONS.indexOf(l), prev = LESSONS[i - 1], next = LESSONS[i + 1];
+  const box = (title, items, cls) => (items && items.length ? `<div class="card lesson-box ${cls}"><h3>${title}</h3><ul>${items.map((x) => `<li>${inline(x)}</li>`).join("")}</ul></div>` : "");
+  return `<p class="muted"><a href="#/cours">← Cours</a> · ${THEMES[NOTIONS[n].t].name} · ${NOTIONS[n].name}</p>
+    <h1>${esc(l.title)}</h1>
+    ${l.intro ? `<p class="lesson-intro">${inline(l.intro)}</p>` : ""}
+    <div class="card lesson">${l.sections.map((s) => `<h2>${esc(s.h)}</h2>${md(s.body)}`).join("")}</div>
+    ${box("🧠 Pour retenir", l.memo, "memo")}
+    ${box("⚠️ Pièges classiques", l.pieges, "pieges")}
+    ${box("📌 Fiche à retenir", l.fiche, "fiche")}
+    <div class="actions">
+      <button data-markread="${n}">${readLessons()[n] ? "✅ Lu" : "Marquer comme lu"}</button>
+      <a class="btn" href="#/fiche/${n}">Toutes les questions</a>
+      <button class="primary" data-start="notion" data-notion="${n}">QCM sur cette notion →</button>
+    </div>
+    <div class="actions">${prev ? `<a href="#/cours/${prev.n}">← ${esc(prev.title)}</a>` : "<span></span>"}${next ? `<a href="#/cours/${next.n}">${esc(next.title)} →</a>` : ""}</div>`;
 }
 
 // ---------- Export / import de l'historique (pour passer d'un appareil à l'autre) ----------
@@ -295,6 +348,7 @@ function viewHome() {
     <div class="grid">
       <div class="card mode"><h3>Examen blanc</h3><p>40 questions réparties comme l'examen officiel, chronométré, correction à la fin.</p><button class="primary" data-start="exam">Commencer</button></div>
       <div class="card mode"><h3>Révision intelligente</h3><p>20 questions : d'abord celles que vous ratez ou qu'il faut revoir, puis les nouvelles. Correction immédiate.</p><button class="primary" data-start="revision">Réviser</button></div>
+      <div class="card mode"><h3>Cours racontés</h3><p>Comprendre chaque notion par des histoires, avec fiche et pièges, puis un QCM dessus. ${Object.keys(readLessons()).length}/${LESSONS.length} lus.</p><button class="primary" onclick="location.hash='#/cours'">Lire</button></div>
       <div class="card mode"><h3>Parcours complet</h3><p>20 questions jamais réussies (${POOL.filter((q) => st[q.id].box === 0).length} restantes), celles qui ont le plus de chances de tomber d'abord.</p><button class="primary" data-start="coverage">Continuer</button></div>
       <div class="card mode"><h3>Par thème</h3><p>12 questions d'un seul thème, avec explications.</p>
         <select id="theme">${Object.entries(THEMES).map(([k, t]) => `<option value="${k}">${t.name}</option>`).join("")}</select>
@@ -371,7 +425,7 @@ function viewResult(id) {
       const q = QBYID[x.qid];
       return `<div class="review-item"><b>${esc(q.q)}</b><br>
         ${x.chosen ? `<span class="fail">Votre réponse : ${esc(x.chosen)}</span><br>` : '<span class="fail">Sans réponse</span><br>'}
-        <span class="pass">Bonne réponse : ${esc(q.a[0])}</span><div class="muted" style="font-size:.9rem">${esc(q.e)}</div></div>`;
+        <span class="pass">Bonne réponse : ${esc(q.a[0])}</span><div class="muted" style="font-size:.9rem">${esc(q.e)}${LBYN[q.n] ? ` <a href="#/cours/${q.n}">→ revoir le cours</a>` : ""}</div></div>`;
     }).join("") : "Aucune erreur, bravo !"}</div>
     <div class="actions"><button onclick="location.hash='#/'">Accueil</button><button class="primary" onclick="location.hash='#/bilan'">Voir le bilan</button></div>`;
 }
@@ -468,10 +522,12 @@ function viewBilan() {
 function render() {
   const h = location.hash || "#/";
   if (h !== "#/quiz" && session) { clearInterval(timerHandle); session = null; }
-  document.querySelectorAll("[data-nav]").forEach((a) => a.classList.toggle("active", h === "#/" + (a.dataset.nav === "home" ? "" : a.dataset.nav)));
+  document.querySelectorAll("[data-nav]").forEach((a) => a.classList.toggle("active", a.dataset.nav === "home" ? h === "#/" : h.startsWith("#/" + a.dataset.nav)));
   if (h === "#/quiz") $app.innerHTML = viewQuiz();
   else if (h === "#/bilan") $app.innerHTML = viewBilan();
   else if (h === "#/programme") $app.innerHTML = viewProgramme();
+  else if (h === "#/cours") $app.innerHTML = viewCours();
+  else if (h.startsWith("#/cours/")) { $app.innerHTML = viewLesson(h.slice(8)); window.scrollTo(0, 0); }
   else if (h.startsWith("#/fiche/")) $app.innerHTML = viewFiche(h.slice(8));
   else if (h.startsWith("#/resultat/")) $app.innerHTML = viewResult(h.slice(11));
   else $app.innerHTML = viewHome();
@@ -486,6 +542,7 @@ $app.addEventListener("click", (e) => {
   if (!b) return;
   if (b.dataset.start) return startSession(b.dataset.start, b.dataset.notion || document.getElementById("theme")?.value);
   if (b.dataset.export !== undefined) return exportHistory();
+  if (b.dataset.markread) { markRead(b.dataset.markread); return render(); }
   if (!session) return;
   const it = session.items[session.index];
   if (b.dataset.choice !== undefined) { it.chosen = it.choices[+b.dataset.choice]; it.at = Date.now(); }

@@ -68,3 +68,13 @@ svg text { fill: var(--muted); font-size: 11px; }
 .boxes b { display: block; font-size: 1.3rem; }
 .warn { background: var(--amber-soft); color: var(--amber); padding: 10px 14px; border-radius: 10px; margin-bottom: 14px; font-size: .9rem; }
 @media (max-width: 560px) { .bar { grid-template-columns: 1fr 90px 44px; } .result-score { font-size: 2.3rem; } }
+
+.lesson-card { text-decoration: none; color: inherit; display: block; }
+.lesson-card:hover { border-color: var(--blue); }
+.lesson-intro { font-size: 1.08rem; color: var(--muted); }
+.lesson { line-height: 1.7; font-size: 1.02rem; }
+.lesson h2 { margin-top: 22px; } .lesson h2:first-child { margin-top: 0; }
+.lesson b { color: var(--blue); }
+.lesson-box { margin-top: 14px; } .lesson-box h3 { margin: 0 0 6px; font-size: 1.02rem; } .lesson-box ul { margin: 0; padding-left: 20px; } .lesson-box li { margin: 4px 0; }
+.lesson-box.memo { border-left: 4px solid var(--green); } .lesson-box.pieges { border-left: 4px solid var(--amber); } .lesson-box.fiche { border-left: 4px solid var(--blue); }
+a.btn { text-decoration: none; display: inline-block; }
