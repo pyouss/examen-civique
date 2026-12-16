@@ -146,7 +146,7 @@ nav a.active { color: var(--link); }
 .chips button { border-radius: 999px; padding: 6px 12px; font-size: .85rem; }
 .chips button.on { background: var(--primary); border-color: var(--primary); color: #fff; }
 a.btn { text-decoration: none; display: inline-block; color: var(--text); }
-@media (max-width: 560px) { .tabs { top: 96px; } 
+@media (max-width: 560px) { .tabs { top: 96px; } .qgrid { grid-template-columns: 1fr; } .lesson { font-size: 1.04rem; } .deck-card { padding: 22px 16px; } .deck-q { font-size: 1.15rem; } }
 /* Objectifs et médias des cours */
 .goals { max-width: 680px; margin: 6px auto 22px; padding: 16px 18px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); }
 .goals ul { margin: 8px 0 0; padding-left: 20px; } .goals li { margin: 4px 0; }
