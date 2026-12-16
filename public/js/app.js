@@ -276,7 +276,7 @@ function viewCours() {
   if (!LESSONS.length) return "<h1>Cours</h1><p class='muted'>Les cours arrivent bientôt.</p>";
   return `<h1>Cours racontés</h1>
     <p class="muted">Un mini-cours par notion du programme : une histoire pour comprendre, une fiche en cartes pour retenir, puis un quiz.</p>
-    <a class="card mode lesson-card flash-promo" href="#/fiches"><h3>🃏 Fiches éclair</h3><p>Toutes les cartes mélangées, en mode devinette. Parfait pour 5 minutes dans le métro.</p></a>
+    <a class="card mode lesson-card flash-promo" href="#/fiches"><h3>🃏 Fiches éclair</h3><p>Les questions de tous les cours, une carte à la fois : tu réponds de tête, tu retournes, tu dis si tu savais. Parfait pour 5 minutes dans le métro.</p></a>
     ${Object.entries(THEMES).map(([t, th]) => `<h2>${th.name}</h2><div class="grid">${LESSONS.filter((l) => NOTIONS[l.n].t === t).map((l) => {
       const qs = NOTION_POOL[l.n] || [], mast = qs.filter((q) => st[q.id].box >= MASTERED_BOX).length;
       return `<a class="card mode lesson-card" href="#/cours/${l.n}"><div class="muted" style="font-size:.8rem">${NOTIONS[l.n].name} · ${NOTIONS[l.n].k} question(s) à l'examen</div>
@@ -284,11 +284,41 @@ function viewCours() {
     }).join("")}</div>`).join("")}`;
 }
 
+// ---------- Médias des cours : photos et cartes (Wikimedia Commons), frises, schémas, tableaux ----------
+const commonsUrl = (file, w = 960) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(String(file).replace(/^File:/, ""))}?width=${w}`;
+const commonsPage = (file) => `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(String(file).replace(/^File:/, ""))}`;
+function mediaHtml(m) {
+  if (!m) return "";
+  if (m.type === "image") return `<figure class="media img ${m.wide ? "wide" : ""}">
+      <a href="${commonsPage(m.file)}" target="_blank" rel="noopener"><img loading="lazy" src="${commonsUrl(m.file, m.map ? 1200 : 960)}" alt="${esc(m.alt || m.caption || "")}"></a>
+      <figcaption>${inline(m.caption || "")}${m.credit ? `<span class="credit">${esc(m.credit)}${m.license ? ` · ${esc(m.license)}` : ""} · Wikimedia Commons</span>` : ""}</figcaption></figure>`;
+  if (m.type === "timeline") return `<div class="media timeline">${m.title ? `<div class="mtitle">${esc(m.title)}</div>` : ""}<ol>${(m.items || []).map((x) =>
+      `<li><span class="tl-d">${esc(x.d)}</span><span class="tl-t">${inline(x.t)}</span>${x.x ? `<span class="tl-x">${inline(x.x)}</span>` : ""}</li>`).join("")}</ol></div>`;
+  if (m.type === "boxes") return `<div class="media boxes-d">${m.title ? `<div class="mtitle">${esc(m.title)}</div>` : ""}<div class="bx ${m.flow ? "flow" : ""}">${(m.items || []).map((x) =>
+      `<div class="bx-i"><div class="bx-h">${x.i ? `<span>${esc(x.i)}</span>` : ""}${esc(x.t)}</div>${(x.lines || []).map((l) => `<div class="bx-l">${inline(l)}</div>`).join("")}</div>`).join(m.flow ? '<div class="bx-arrow">→</div>' : "")}</div>${m.note ? `<div class="mnote">${inline(m.note)}</div>` : ""}</div>`;
+  if (m.type === "table") return `<div class="media tbl">${m.title ? `<div class="mtitle">${esc(m.title)}</div>` : ""}<table><tr>${(m.head || []).map((h) => `<th>${esc(h)}</th>`).join("")}</tr>${(m.rows || []).map((r) =>
+      `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</table></div>`;
+  return "";
+}
+// Corps d'une partie : un paragraphe « [[0]] » place le média n°0 à cet endroit ; les autres vont à la fin.
+function sectionBody(x) {
+  const media = x.media || [], placed = new Set();
+  const html = String(x.body).split(/\n\s*\n/).map((p) => {
+    const m = p.trim().match(/^\[\[(\d+)\]\]$/);
+    if (m) { placed.add(+m[1]); return mediaHtml(media[+m[1]]); }
+    return md(p);
+  }).join("");
+  return html + media.filter((_, k) => !placed.has(k)).map(mediaHtml).join("");
+}
+
 const readMinutes = (l) => Math.max(2, Math.round(l.sections.reduce((t, x) => t + x.body.split(/\s+/).length, 0) / 200));
 let guessMode = false; // fiches : réponses cachées, un clic pour révéler
 
-const cardHtml = (c, i, note) => `<button class="flash ${guessMode ? "hidden" : ""}" data-flip="${i}">
-  <span class="fi">${esc(c.i || "📌")}</span><span class="fk">${esc(c.k)}</span><span class="fv">${esc(c.v)}</span>${note ? `<span class="fn">${note}</span>` : ""}</button>`;
+// Carte : une vraie question ; en mode devinette, la réponse est cachée jusqu'au clic.
+const cardHtml = (c, i, note) => `<div class="qcard ${guessMode ? "hidden" : ""}" data-flip="${i}">
+  <div class="qq"><span class="fi">${esc(c.i || "❓")}</span><span>${esc(c.q || c.k || "")}</span></div>
+  <div class="qa"><b>${esc(c.a || c.v || "")}</b>${c.x ? `<span>${esc(c.x)}</span>` : ""}</div>
+  <button class="reveal" data-flipbtn="${i}">Voir la réponse</button>${note ? `<div class="fn">${note}</div>` : ""}</div>`;
 
 function guessBar(total) {
   return `<div class="guessbar"><label class="switch"><input type="checkbox" data-guess ${guessMode ? "checked" : ""}> 🙈 Mode devinette</label>
@@ -305,12 +335,13 @@ function viewLesson(n, tab) {
   const cards = l.cards || [];
   const story = `
     <nav class="toc">${l.sections.map((x, k) => `<a href="#/cours/${n}/histoire" data-toc="${k}">${esc(x.h)}</a>`).join("")}</nav>
-    ${l.sections.map((x, k) => `<section class="card lesson" id="sec-${k}"><h2>${esc(x.h)}</h2>${md(x.body)}</section>`).join("")}
-    <div class="card next-step"><b>Fini ?</b> Passe à la fiche pour vérifier que tu as retenu l'essentiel.
+    ${l.sections.map((x, k) => `<section class="lesson" id="sec-${k}"><div class="secnum">Partie ${k + 1} sur ${l.sections.length}</div><h2>${esc(x.h)}</h2>${sectionBody(x)}
+      ${x.key ? `<div class="key">💡 <b>À retenir :</b> ${inline(x.key)}</div>` : ""}</section>`).join("")}
+    <div class="card next-step"><b>Fini ?</b> Passe à la fiche : ${cards.length} questions pour vérifier que tu as retenu l'essentiel.
       <div class="actions"><button data-markread="${n}">${lu ? "✅ Lu" : "Marquer comme lu"}</button><a class="btn primary" href="#/cours/${n}/fiche">🃏 Voir la fiche →</a></div></div>`;
   const fiche = `
     ${guessBar(cards.length)}
-    <div class="flashgrid">${cards.map((c, k) => cardHtml(c, k)).join("")}</div>
+    <div class="qgrid">${cards.map((c, k) => cardHtml(c, k)).join("")}</div>
     ${l.pieges && l.pieges.length ? `<div class="card tipbox warn-box"><h3>⚠️ Pièges</h3><ul>${l.pieges.map((x) => `<li>${inline(x)}</li>`).join("")}</ul></div>` : ""}
     ${l.memo && l.memo.length ? `<div class="card tipbox memo-box"><h3>🧠 Astuces</h3><ul>${l.memo.map((x) => `<li>${inline(x)}</li>`).join("")}</ul></div>` : ""}
     <div class="card next-step"><b>Prêt ?</b> ${qs.length} questions dans cette notion, ${mast} maîtrisées.
@@ -319,25 +350,133 @@ function viewLesson(n, tab) {
     <h1>${esc(l.title)}</h1>
     <p class="meta"><span>⏱ ${readMinutes(l)} min</span><span>🎯 ${NOTIONS[n].k} question(s) à l'examen</span><span>⭐ ${mast}/${qs.length} maîtrisées</span>${lu ? "<span>✅ lu</span>" : ""}</p>
     ${l.intro && tab === "histoire" ? `<p class="lesson-intro">${inline(l.intro)}</p>` : ""}
+    ${l.goals && l.goals.length && tab === "histoire" ? `<div class="goals"><b>🎯 Dans ce cours, tu vas découvrir</b><ul>${l.goals.map((g) => `<li>${inline(g)}</li>`).join("")}</ul></div>` : ""}
     <div class="tabs"><a href="#/cours/${n}/histoire" class="${tab === "histoire" ? "on" : ""}">📖 Histoire</a><a href="#/cours/${n}/fiche" class="${tab === "fiche" ? "on" : ""}">🃏 Fiche</a>
       <button class="tab-quiz" data-start="notion" data-notion="${n}">✅ Quiz</button></div>
     ${tab === "histoire" ? story : fiche}
     <div class="pager">${prev ? `<a href="#/cours/${prev.n}">← ${esc(prev.title)}</a>` : "<span></span>"}${next ? `<a href="#/cours/${next.n}">${esc(next.title)} →</a>` : ""}</div>`;
 }
 
-// Fiches éclair : les cartes de tous les cours, mélangées, filtrables par thème.
-let flashTheme = "";
-let flashOrder = null;
-function viewFlash() {
+// Fiches éclair : un paquet de cartes, une à la fois. « Je savais » ou « À revoir », puis on recommence avec les ratées.
+let deck = null;
+function newDeck(theme, only) {
   const all = LESSONS.flatMap((l) => (l.cards || []).map((c) => ({ ...c, n: l.n })));
-  if (!flashOrder || flashOrder.length !== all.length) flashOrder = shuffle(all.map((_, i) => i));
-  const list = flashOrder.map((i) => all[i]).filter((c) => !flashTheme || NOTIONS[c.n].t === flashTheme);
-  return `<h1>🃏 Fiches éclair</h1>
-    <p class="muted">${all.length} cartes tirées de tous les cours. Active le mode devinette, essaie de répondre de tête, puis clique pour vérifier.</p>
-    <div class="chips"><button class="${!flashTheme ? "on" : ""}" data-flashtheme="">Tout</button>${Object.entries(THEMES).map(([t, th]) => `<button class="${flashTheme === t ? "on" : ""}" data-flashtheme="${t}">${th.name}</button>`).join("")}
-      <button data-reshuffle>🔀 Mélanger</button></div>
-    ${guessBar(list.length)}
-    <div class="flashgrid">${list.map((c, k) => cardHtml(c, k, `<a href="#/cours/${c.n}/histoire">${esc(NOTIONS[c.n].name)}</a>`)).join("")}</div>`;
+  const pool = only || all.filter((c) => !theme || NOTIONS[c.n].t === theme);
+  deck = { theme, cards: shuffle(pool), i: 0, shown: false, ok: [], ko: [] };
+}
+function viewFlash() {
+  if (!deck) newDeck("");
+  const d = deck, c = d.cards[d.i];
+  const chips = `<div class="chips"><button class="${!d.theme ? "on" : ""}" data-flashtheme="">Tout</button>${Object.entries(THEMES).map(([t, th]) =>
+    `<button class="${d.theme === t ? "on" : ""}" data-flashtheme="${t}">${th.name}</button>`).join("")}</div>`;
+  if (!c) return `<h1>🃏 Fiches éclair</h1>${chips}
+    <div class="card deck-end"><div class="result-score">${d.ok.length}/${d.cards.length}</div><p>cartes que tu savais déjà.</p>
+      <div class="actions" style="justify-content:center">${d.ko.length ? `<button class="primary" data-deck-retry>🔁 Revoir les ${d.ko.length} à revoir</button>` : ""}<button data-flashtheme="${d.theme}">Nouveau paquet</button></div></div>`;
+  return `<h1>🃏 Fiches éclair</h1>${chips}
+    <div class="deck-progress"><span>Carte ${d.i + 1} / ${d.cards.length}</span><span>✅ ${d.ok.length} · 🔁 ${d.ko.length}</span></div>
+    <div class="progress"><div style="width:${pct(d.i, d.cards.length)}%"></div></div>
+    <div class="card deck-card">
+      <div class="muted deck-notion">${esc(NOTIONS[c.n].name)}</div>
+      <div class="deck-emoji">${esc(c.i || "❓")}</div>
+      <div class="deck-q">${esc(c.q || c.k)}</div>
+      ${d.shown ? `<div class="deck-a"><b>${esc(c.a || c.v)}</b>${c.x ? `<p>${esc(c.x)}</p>` : ""}<a href="#/cours/${c.n}/histoire">Revoir le cours →</a></div>
+        <div class="deck-actions"><button class="ko" data-deck="ko">🔁 À revoir</button><button class="ok" data-deck="ok">✅ Je savais</button></div>`
+      : `<div class="deck-actions"><button class="primary big" data-deck="show">Voir la réponse</button></div>`}
+    </div>
+    <p class="muted" style="text-align:center;font-size:.85rem">Réponds dans ta tête avant de retourner la carte.</p>`;
+}
+
+// ---------- Jeu des dates ----------
+// Trois modes : « avant ou après », « quelle année », « remets dans l'ordre ». Données : content/dates.json.
+const yr = (d) => Math.floor(d.y);
+const GAME_KEY = "examen-civique-jeu-dates";
+const readBest = () => { try { return JSON.parse(localStorage.getItem(GAME_KEY)) || {}; } catch { return {}; } };
+const saveBest = (k, v) => { const b = readBest(); if (!(b[k] >= v)) { b[k] = v; try { localStorage.setItem(GAME_KEY, JSON.stringify(b)); } catch {} } };
+let game = { mode: "vs", examOnly: false };
+const gamePool = () => DATES.filter((d) => !game.examOnly || d.exam);
+const pickDistinctYears = (n) => {
+  const out = [], seen = new Set();
+  for (const d of shuffle(gamePool())) if (!seen.has(yr(d))) { seen.add(yr(d)); out.push(d); if (out.length === n) break; }
+  return out;
+};
+function newRound() {
+  const g = game;
+  g.feedback = null;
+  if (g.mode === "vs") { g.pair = pickDistinctYears(2); }
+  else if (g.mode === "year") {
+    g.item = shuffle(gamePool())[0];
+    const y = yr(g.item), opts = new Set([y]);
+    const near = shuffle([-1, 1, -2, 2, -3, 3, -5, 5, -10, 10, -11, 11, -20, 20, -25, 25]);
+    for (const k of near) { if (opts.size === 4) break; if (y + k <= 2026) opts.add(y + k); }
+    g.opts = shuffle([...opts]);
+  } else { g.items = pickDistinctYears(5); g.picked = []; }
+}
+function startGame(mode) { game.mode = mode; game.score = 0; game.total = 0; game.streak = 0; newRound(); render(); }
+
+function viewDates() {
+  const g = game, best = readBest();
+  if (g.total === undefined) { g.score = 0; g.total = 0; g.streak = 0; newRound(); }
+  const tabs = [["vs", "⚖️ Avant ou après ?"], ["year", "🔢 Quelle année ?"], ["order", "🧩 Remets dans l'ordre"]];
+  const head = `<h1>🗓️ Jeu des dates</h1>
+    <p class="muted">${DATES.length} événements du programme, dont ${DATES.filter((d) => d.exam).length} ⭐ demandés dans la liste officielle.</p>
+    <div class="chips">${tabs.map(([m, l]) => `<button class="${g.mode === m ? "on" : ""}" data-game="${m}">${l}</button>`).join("")}</div>
+    <div class="guessbar"><label class="switch"><input type="checkbox" data-examonly ${g.examOnly ? "checked" : ""}> ⭐ Seulement les dates de l'examen</label>
+      <span class="muted">Score ${g.score}/${g.total}${g.mode === "vs" ? ` · série ${g.streak} · record ${best.vs || 0}` : ""}</span></div>`;
+  const star = (d) => (d.exam ? ' <span title="Demandé à l\'examen">⭐</span>' : "");
+  const fb = g.feedback ? `<div class="game-fb ${g.feedback.ok ? "ok" : "ko"}">${g.feedback.ok ? "✅ Bravo !" : "❌ Raté."} ${g.feedback.html}</div>
+      <div class="deck-actions"><button class="primary big" data-game-next>Suivant →</button></div>` : "";
+  let body = "";
+  if (g.mode === "vs") {
+    const [a, b] = g.pair;
+    body = `<p class="game-q">Lequel s'est passé <b>en premier</b> ?</p>
+      <div class="vs">${[a, b].map((d, k) => `<button class="vs-card ${g.feedback ? (d === g.feedback.first ? "right" : "wrong") : ""}" data-vs="${k}" ${g.feedback ? "disabled" : ""}>
+        <span class="vs-t">${esc(d.t)}${star(d)}</span>${g.feedback ? `<span class="vs-d">${esc(d.d)}</span>` : ""}</button>`).join('<div class="vs-or">ou</div>')}</div>`;
+  } else if (g.mode === "year") {
+    const d = g.item;
+    body = `<p class="game-q">En quelle année ?</p><div class="card game-event">${esc(d.t)}${star(d)}</div>
+      <div class="year-opts">${g.opts.map((y) => `<button class="${g.feedback ? (y === yr(d) ? "right" : y === g.feedback.chosen ? "wrong" : "") : ""}" data-year="${y}" ${g.feedback ? "disabled" : ""}>${y}</button>`).join("")}</div>`;
+  } else {
+    const done = g.picked.length === g.items.length;
+    body = `<p class="game-q">Touche les événements <b>du plus ancien au plus récent</b>.</p>
+      <div class="order">${g.items.map((d, k) => {
+        const pos = g.picked.indexOf(k);
+        const right = done && [...g.items].sort((x, y) => x.y - y.y)[pos] === d;
+        return `<button class="order-i ${pos >= 0 ? "picked" : ""} ${done ? (right ? "right" : "wrong") : ""}" data-order="${k}" ${pos >= 0 || done ? "disabled" : ""}>
+          <span class="order-n">${pos >= 0 ? pos + 1 : ""}</span><span>${esc(d.t)}${star(d)}${done ? `<span class="vs-d">${esc(d.d)}</span>` : ""}</span></button>`;
+      }).join("")}</div>
+      ${g.picked.length && !done ? '<div class="deck-actions"><button data-order-undo>↩︎ Annuler le dernier</button></div>' : ""}`;
+  }
+  return head + `<div class="game">${body}${fb}</div>`;
+}
+
+function gameExplain(list) {
+  return `<ul class="game-x">${list.map((d) => `<li><b>${esc(d.d)}</b> : ${esc(d.t)}${d.x ? ` <span class="muted">— ${esc(d.x)}</span>` : ""} <a href="#/cours/${d.n}/histoire">cours</a></li>`).join("")}</ul>`;
+}
+
+function gameClick(b) {
+  const g = game;
+  if (b.dataset.game) return startGame(b.dataset.game);
+  if (b.dataset.gameNext !== undefined) { newRound(); return render(); }
+  if (b.dataset.vs !== undefined) {
+    const [a, c] = g.pair, first = a.y < c.y ? a : c, ok = g.pair[+b.dataset.vs] === first;
+    g.total++; if (ok) { g.score++; g.streak++; saveBest("vs", g.streak); } else g.streak = 0;
+    g.feedback = { ok, first, html: gameExplain([...g.pair].sort((x, y) => x.y - y.y)) };
+  } else if (b.dataset.year) {
+    const chosen = +b.dataset.year, ok = chosen === yr(g.item);
+    g.total++; if (ok) g.score++;
+    g.feedback = { ok, chosen, html: gameExplain([g.item]) };
+  } else if (b.dataset.order !== undefined) {
+    g.picked.push(+b.dataset.order);
+    if (g.picked.length === g.items.length) {
+      const sorted = [...g.items].sort((x, y) => x.y - y.y);
+      const good = g.picked.filter((k, pos) => g.items[k] === sorted[pos]).length;
+      g.total++; if (good === g.items.length) g.score++;
+      g.feedback = { ok: good === g.items.length, html: `${good}/${g.items.length} bien placés.` + gameExplain(sorted) };
+    }
+  } else if (b.dataset.orderUndo !== undefined) g.picked.pop();
+  else return false;
+  render();
+  return true;
 }
 
 // ---------- Export / import de l'historique (pour passer d'un appareil à l'autre) ----------
@@ -387,6 +526,7 @@ function viewHome() {
       <div class="card mode"><h3>Examen blanc</h3><p>40 questions réparties comme l'examen officiel, chronométré, correction à la fin.</p><button class="primary" data-start="exam">Commencer</button></div>
       <div class="card mode"><h3>Révision intelligente</h3><p>20 questions : d'abord celles que vous ratez ou qu'il faut revoir, puis les nouvelles. Correction immédiate.</p><button class="primary" data-start="revision">Réviser</button></div>
       <div class="card mode"><h3>Cours racontés</h3><p>Comprendre chaque notion par des histoires, avec fiche et pièges, puis un QCM dessus. ${Object.keys(readLessons()).length}/${LESSONS.length} lus.</p><button class="primary" onclick="location.hash='#/cours'">Lire</button></div>
+      <div class="card mode"><h3>🗓️ Jeu des dates</h3><p>Avant ou après ? Quelle année ? Remets dans l'ordre. Pour fixer les dates sans effort.</p><button class="primary" onclick="location.hash='#/dates'">Jouer</button></div>
       <div class="card mode"><h3>Parcours complet</h3><p>20 questions jamais réussies (${POOL.filter((q) => st[q.id].box === 0).length} restantes), celles qui ont le plus de chances de tomber d'abord.</p><button class="primary" data-start="coverage">Continuer</button></div>
       <div class="card mode"><h3>Par thème</h3><p>12 questions d'un seul thème, avec explications.</p>
         <select id="theme">${Object.entries(THEMES).map(([k, t]) => `<option value="${k}">${t.name}</option>`).join("")}</select>
@@ -566,6 +706,7 @@ function render() {
   else if (h === "#/programme") $app.innerHTML = viewProgramme();
   else if (h === "#/cours") $app.innerHTML = viewCours();
   else if (h === "#/fiches") $app.innerHTML = viewFlash();
+  else if (h === "#/dates") $app.innerHTML = viewDates();
   else if (h.startsWith("#/cours/")) { const [n, tab] = h.slice(8).split("/"); $app.innerHTML = viewLesson(n, tab); window.scrollTo(0, 0); }
   else if (h.startsWith("#/fiche/")) $app.innerHTML = viewFiche(h.slice(8));
   else if (h.startsWith("#/resultat/")) $app.innerHTML = viewResult(h.slice(11));
@@ -582,10 +723,16 @@ $app.addEventListener("click", (e) => {
   if (b.dataset.start) return startSession(b.dataset.start, b.dataset.notion || document.getElementById("theme")?.value);
   if (b.dataset.export !== undefined) return exportHistory();
   if (b.dataset.markread) { markRead(b.dataset.markread); return render(); }
-  if (b.dataset.flip !== undefined) { b.classList.toggle("hidden"); return updateGuessCount(); }
-  if (b.dataset.revealAll !== undefined) { document.querySelectorAll(".flash.hidden").forEach((x) => x.classList.remove("hidden")); return updateGuessCount(); }
-  if (b.dataset.flashtheme !== undefined) { flashTheme = b.dataset.flashtheme; return render(); }
-  if (b.dataset.reshuffle !== undefined) { flashOrder = null; return render(); }
+  if (location.hash === "#/dates" && gameClick(b)) return;
+  if (b.dataset.flipbtn !== undefined) { b.closest(".qcard").classList.remove("hidden"); return updateGuessCount(); }
+  if (b.dataset.revealAll !== undefined) { document.querySelectorAll(".qcard.hidden").forEach((x) => x.classList.remove("hidden")); return updateGuessCount(); }
+  if (b.dataset.flashtheme !== undefined) { newDeck(b.dataset.flashtheme); return render(); }
+  if (b.dataset.deckRetry !== undefined) { newDeck(deck.theme, deck.ko); return render(); }
+  if (b.dataset.deck) {
+    if (b.dataset.deck === "show") deck.shown = true;
+    else { deck[b.dataset.deck].push(deck.cards[deck.i]); deck.i++; deck.shown = false; }
+    return render();
+  }
   if (!session) return;
   const it = session.items[session.index];
   if (b.dataset.choice !== undefined) { it.chosen = it.choices[+b.dataset.choice]; it.at = Date.now(); }
@@ -607,9 +754,14 @@ $app.addEventListener("click", (e) => {
 
 function updateGuessCount() {
   const el = document.getElementById("guess-count");
-  const all = document.querySelectorAll(".flash").length, hidden = document.querySelectorAll(".flash.hidden").length;
+  const all = document.querySelectorAll(".qcard").length, hidden = document.querySelectorAll(".qcard.hidden").length;
   if (el) el.textContent = `${all - hidden}/${all} révélées`;
 }
+// Un clic n'importe où sur une carte cachée la retourne.
+$app.addEventListener("click", (e) => {
+  const c = e.target.closest(".qcard.hidden");
+  if (c && !e.target.closest("a")) { c.classList.remove("hidden"); updateGuessCount(); }
+});
 // Sommaire du cours : défilement vers la section sans changer de page.
 $app.addEventListener("click", (e) => {
   const t = e.target.closest("[data-toc]");
@@ -618,6 +770,7 @@ $app.addEventListener("click", (e) => {
   document.getElementById("sec-" + t.dataset.toc)?.scrollIntoView({ behavior: "smooth", block: "start" });
 }, true);
 $app.addEventListener("change", (e) => {
+  if (e.target.matches("[data-examonly]")) { game.examOnly = e.target.checked; startGame(game.mode); return; }
   if (e.target.matches("[data-guess]")) { guessMode = e.target.checked; return render(); }
   if (e.target.matches("[data-import]") && e.target.files[0]) importHistory(e.target.files[0]);
 });

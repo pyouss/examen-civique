@@ -9,7 +9,8 @@ Sources :
 - content/official/answers.json   : 4 choix (a[0] = bonne réponse) et explication, rédigés pour l'entraînement ;
 - content/notions.py               : rattachement de chaque question à une notion de l'arrêté du 10/10/2025 ;
 - content/situations.json          : mises en situation rédigées pour l'entraînement ;
-- content/lessons/{P,I,D,H,S}.json : cours racontés et cartes de fiche, un par notion.
+- content/lessons/{P,I,D,H,S}.json : cours racontés et cartes de fiche, un par notion ;
+- content/dates.json                : événements datés pour le jeu des dates.
 """
 import json
 import re
@@ -78,11 +79,29 @@ for f in sorted((CONTENT / "lessons").glob("*.json")):
         for k in ("title", "sections", "cards"):
             if not x.get(k):
                 problems.append(f"cours {n} : champ {k} vide")
+        bad_cards = [k for k, c in enumerate(x.get("cards", []), 1) if not c.get("q") or not c.get("a")]
+        if bad_cards:
+            problems.append(f"cours {n} : cartes sans question ou sans réponse ({bad_cards})")
+        if any(not sec.get("key") for sec in x.get("sections", [])):
+            problems.append(f"cours {n} : une partie n'a pas de phrase « à retenir » (key)")
+        for sec in x.get("sections", []):
+            for m in sec.get("media", []):
+                if m.get("type") not in ("image", "timeline", "boxes", "table"):
+                    problems.append(f"cours {n} : média de type inconnu {m.get('type')!r}")
+                elif m["type"] == "image" and not (m.get("file") and m.get("caption") and m.get("credit")):
+                    problems.append(f"cours {n} : image sans fichier, légende ou crédit")
         missing = ids_by_notion.get(n, set()) - set(x.get("covers", []))
         if missing:
             problems.append(f"cours {n} : ne couvre pas {', '.join(sorted(missing))}")
-        lessons[n] = {k: x.get(k, []) for k in ("n", "title", "intro", "sections", "memo", "cards", "pieges", "covers")}
+        lessons[n] = {k: x.get(k, []) for k in ("n", "title", "intro", "goals", "sections", "memo", "cards", "pieges", "covers")}
 problems += [f"notion {n} sans cours" for n in ORDER if n not in lessons]
+
+# ---------- Jeu des dates ----------
+dates = load(CONTENT / "dates.json")
+for d in dates:
+    if not all(d.get(k) for k in ("y", "d", "t")) or d.get("n") not in NOTIONS:
+        problems.append(f"date {d.get('d')} : champs y, d, t ou notion manquants")
+dates.sort(key=lambda d: d["y"])
 
 if problems:
     sys.exit("Erreurs :\n- " + "\n- ".join(problems))
@@ -95,6 +114,9 @@ files = {
     "situations.js": js(["Généré par scripts/build.py — ne pas modifier à la main.",
                          "Mises en situation rédigées pour l'entraînement (le ministère ne les publie pas)."],
                         "SITUATIONS", situations),
+    "dates.js": js(["Généré par scripts/build.py — ne pas modifier à la main.",
+                    "Événements datés pour le jeu des dates (y : année décimale pour le tri, exam : date demandée dans la liste officielle)."],
+                   "DATES", dates),
     "lessons.js": js(["Généré par scripts/build.py — ne pas modifier à la main.",
                       "Cours racontés et cartes de fiche, un par notion du programme officiel."],
                      "LESSONS", [lessons[n] for n in ORDER]),
@@ -104,8 +126,8 @@ if "--check" in sys.argv:
     stale = [name for name, text in files.items() if (OUT / name).read_text(encoding="utf-8") != text]
     if stale:
         sys.exit("Fichiers générés pas à jour : " + ", ".join(stale) + " — lancez python scripts/build.py")
-    print(f"OK : {len(official)} questions officielles, {len(situations)} mises en situation, {len(lessons)} cours, fichiers à jour.")
+    print(f"OK : {len(official)} questions officielles, {len(situations)} mises en situation, {len(lessons)} cours, {len(dates)} dates, fichiers à jour.")
 else:
     for name, text in files.items():
         (OUT / name).write_text(text, encoding="utf-8", newline="\n")
-    print(f"{len(official)} questions officielles, {len(situations)} mises en situation, {len(lessons)} cours → public/content/")
+    print(f"{len(official)} questions officielles, {len(situations)} mises en situation, {len(lessons)} cours, {len(dates)} dates → public/content/")

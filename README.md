@@ -14,8 +14,9 @@ Application web pour préparer l'**examen civique**, mention **naturalisation** 
 | | |
 |---|---|
 | 📝 **Examen blanc** | 40 questions en 45 minutes, seuil à 32. Le tirage respecte le nombre de questions par notion fixé par l'arrêté (voir [Méthode](docs/methode.md)). |
-| 📖 **Cours racontés** | Un mini-cours par notion du programme, pour comprendre par des histoires plutôt que par cœur. |
-| 🃏 **Fiches éclair** | 165 cartes courtes avec un mode devinette (réponse cachée, on touche pour vérifier). |
+| 📖 **Cours racontés** | Un mini-cours par notion du programme, pour comprendre par des histoires plutôt que par cœur : photos et cartes (Wikimedia Commons), frises chronologiques, schémas et un « à retenir » par partie. |
+| 🃏 **Fiches éclair** | 196 cartes question → réponse → explication, une à la fois : « je savais » ou « à revoir », puis on reprend les ratées. |
+| 🗓️ **Jeu des dates** | 40 événements datés : avant ou après ?, quelle année ?, remets dans l'ordre. Option « dates demandées à l'examen ». |
 | 🔁 **Révision intelligente** | Boîtes de Leitner. Les questions ratées reviennent, et à échéance égale passent d'abord celles qui ont le plus de chances de tomber. |
 | 🧭 **Parcours complet** | Fait passer par toutes les questions jamais réussies, pour ne rien laisser de côté. |
 | 📊 **Programme et bilan** | Chance de tirage par question, couverture par notion, score attendu estimé, évolution des examens blancs. |
@@ -29,7 +30,9 @@ Les résultats restent dans le navigateur. On peut les exporter et les importer 
 | Questions de connaissance | 244 | **Liste officielle** du ministère de l'Intérieur (12/12/2025). Choix de réponses et explications rédigés pour l'entraînement. |
 | Mises en situation | 73 | Rédigées d'après le référentiel. Le ministère ne publie pas les vraies. |
 | Cours | 16 | Un par notion de l'arrêté du 10 octobre 2025. |
-| Cartes de fiche | 165 | Tirées des cours. |
+| Cartes de fiche | 196 | Tirées des cours. |
+| Images | 55 | Wikimedia Commons (domaine public ou licence libre), affichées depuis Commons avec auteur et licence. |
+| Dates | 40 | Événements du programme, dont 27 demandés dans la liste officielle. |
 
 > [!IMPORTANT]
 > Ce projet n'est pas officiel. Seuls les **intitulés** des questions de connaissance viennent du ministère, qui ne publie ni les choix de réponse ni les mises en situation. Tout le reste a été rédigé pour s'entraîner et relu, mais peut contenir des erreurs. En cas de doute, la référence reste [service-public.gouv.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F39426).
@@ -47,9 +50,11 @@ Les résultats restent dans le navigateur. On peut les exporter et les importer 
 │   ├── official/            Liste officielle (PDF + JSON) et réponses rédigées
 │   ├── notions.py           Rattachement de chaque question à une notion de l'arrêté
 │   ├── situations.json      Mises en situation
-│   └── lessons/             Cours et cartes, un fichier par thème
+│   ├── lessons/             Cours, médias et cartes, un fichier par thème
+│   └── dates.json           Événements du jeu des dates
 ├── scripts/
 │   ├── build.py             Valide content/ et génère public/content/
+│   ├── check_media.py       Vérifie que les images existent sur Commons (auteur, licence)
 │   └── serve.py             Serveur local (historique enregistré dans data/)
 └── docs/methode.md          Règles de l'examen, tirage, sources
 ```

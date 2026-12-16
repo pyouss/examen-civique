@@ -6,90 +6,251 @@
     "sections": [
       {
         "h": "Trois mots gravés dans la pierre",
-        "body": "Promène-toi dans n'importe quelle commune de France et lève les yeux : sur le **fronton des mairies et des écoles publiques**, tu liras trois mots, **« Liberté, Égalité, Fraternité »**. C'est la **devise de la République française**. Elle est née pendant la Révolution, est devenue officielle en 1848, et elle est aujourd'hui écrite dans l'article 2 de la Constitution de 1958. Depuis 2019, la loi impose même que la devise, le drapeau et les paroles de l'hymne soient affichés dans chaque salle de classe.\n\nMais que veulent dire ces mots ? La **Liberté**, ce n'est pas « faire n'importe quoi ». La Déclaration des droits de l'homme de 1789 la définit joliment : la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui. Retiens la formule de l'examen : une liberté, c'est **le droit de faire ce que l'on veut dans le respect de la loi et des droits des autres**.\n\nL'**Égalité**, c'est que **tous les citoyens sont égaux devant la loi, sans distinction** d'origine, de religion, de sexe. Un exemple très concret : lors d'un **entretien d'embauche**, l'employeur peut seulement te demander **tes compétences et ton expérience professionnelle**. Ta religion, ta situation familiale, ton projet d'enfant, tes origines : ce sont des questions interdites, car elles ouvriraient la porte à la discrimination.\n\nLa **Fraternité**, c'est la solidarité : on ne laisse personne sur le bord de la route. On y revient plus bas avec les impôts et la Sécurité sociale."
+        "body": "Promène-toi dans n'importe quelle commune et lève les yeux. Sur le **fronton des mairies et des écoles publiques**, tu liras trois mots : **« Liberté, Égalité, Fraternité »**. C'est la devise de la République française.\n\nNée pendant la Révolution, elle devient officielle en 1848. Elle est aujourd'hui inscrite à l'article 2 de la Constitution de 1958. Depuis 2019, la devise, le drapeau et les paroles de l'hymne sont affichés dans chaque salle de classe.\n\nLa Liberté, ce n'est pas « faire n'importe quoi ». La Déclaration des droits de l'homme de 1789 dit qu'elle consiste à pouvoir faire tout ce qui ne nuit pas à autrui. Formule de l'examen : **le droit de faire ce que l'on veut dans le respect de la loi et des droits des autres**.\n\nL'Égalité, c'est que **tous les citoyens sont égaux devant la loi, sans distinction** d'origine, de religion ou de sexe. Exemple concret : en entretien d'embauche, l'employeur peut seulement te demander **tes compétences et ton expérience professionnelle**.\n\nTa religion, ta situation familiale, ton projet d'enfant ou tes origines sont des questions interdites. Elles ouvriraient la porte à la discrimination.\n\nLa Fraternité, c'est la solidarité : on ne laisse personne sur le bord de la route. On y revient plus bas avec les impôts et la Sécurité sociale.",
+        "key": "La devise « Liberté, Égalité, Fraternité » est gravée au fronton des mairies et des écoles publiques.",
+        "media": [
+          {
+            "type": "boxes",
+            "title": "La devise en trois idées",
+            "items": [
+              {
+                "i": "🕊️",
+                "t": "Liberté",
+                "lines": [
+                  "Faire ce que l'on veut…",
+                  "…dans le respect de la loi",
+                  "et des droits des autres"
+                ]
+              },
+              {
+                "i": "⚖️",
+                "t": "Égalité",
+                "lines": [
+                  "Tous égaux devant la loi",
+                  "sans distinction d'origine,",
+                  "de religion ou de sexe"
+                ]
+              },
+              {
+                "i": "🤝",
+                "t": "Fraternité",
+                "lines": [
+                  "La solidarité entre tous",
+                  "Impôts, Sécurité sociale"
+                ]
+              }
+            ],
+            "note": "Gravée au **fronton des mairies et des écoles publiques**, inscrite à l'article 2 de la Constitution."
+          }
+        ]
       },
       {
         "h": "Marianne, la femme au bonnet rouge",
-        "body": "En 1792, la jeune République cherche un visage pour remplacer celui du roi. Elle choisit une femme, et le peuple lui donne un prénom très courant à l'époque : **Marianne** (de Marie-Anne). C'est le prénom qui **évoque un symbole de la République**, et c'est elle qui **représente la République française**.\n\nSur sa tête, elle porte un **bonnet phrygien**, le bonnet rouge des révolutionnaires. On l'associait aux esclaves affranchis de l'Antiquité romaine : c'est donc le bonnet de la liberté retrouvée.\n\nTu croises Marianne partout : en buste dans les mairies (des actrices célèbres comme Brigitte Bardot ou Catherine Deneuve lui ont prêté leurs traits), sur les pièces de 1, 2 et 5 centimes d'euro, et surtout **sur les timbres-poste**, où elle figure depuis 1944."
+        "body": "En 1792, la jeune République cherche un visage pour remplacer celui du roi. Elle choisit une femme, que le peuple appelle d'un prénom très courant à l'époque : **Marianne** (de Marie-Anne). C'est elle qui **représente la République française**.\n\nSur sa tête, elle porte un **bonnet phrygien**, le bonnet rouge des révolutionnaires. Dans l'Antiquité romaine, il coiffait les esclaves affranchis : c'est le bonnet de la liberté retrouvée.\n\nTu croises Marianne partout : en buste dans les mairies, parfois avec les traits d'actrices comme Brigitte Bardot ou Catherine Deneuve. Elle est aussi sur les pièces de 1, 2 et 5 centimes d'euro, et surtout **sur les timbres-poste**, depuis 1944.\n\n[[0]]",
+        "key": "Marianne, coiffée du bonnet phrygien, représente la République ; on la voit notamment sur les timbres-poste.",
+        "media": [
+          {
+            "type": "image",
+            "file": "Mairie Paris 4e - Buste Marianne (oct 2022).jpg",
+            "caption": "Un buste de **Marianne** coiffée du bonnet phrygien, comme on en voit dans les mairies (ancienne mairie du 4e arrondissement de Paris).",
+            "credit": "Sebleouf",
+            "license": "CC BY-SA 4.0",
+            "alt": "Buste de Marianne portant le bonnet phrygien, dans une mairie de Paris"
+          }
+        ]
       },
       {
         "h": "Le coq et le drapeau",
-        "body": "Pourquoi un coq ? À cause d'un jeu de mots latin : *gallus* veut dire à la fois « coq » et « Gaulois ». Les ennemis de la France s'en moquaient, les Français l'ont adopté avec fierté. Aujourd'hui, c'est **le coq qu'on voit sur les maillots de l'équipe de France de football** (et sur la grille du jardin de l'Élysée).\n\nLe drapeau, lui, est né en juillet 1789 : le bleu et le rouge, couleurs de Paris, encadrent le blanc, couleur du roi. Attention : le coq et Marianne sont des emblèmes très populaires, mais les **symboles officiels**, ceux inscrits dans la Constitution, sont **le drapeau tricolore, La Marseillaise et la devise « Liberté, Égalité, Fraternité »** (plus la fête nationale du 14 juillet).\n\nEt peut-on **brûler publiquement un drapeau français** ? **Non : l'outrage au drapeau est puni par la loi.** Le déchirer ou le brûler en public, ou diffuser la scène, est puni d'une amende (jusqu'à 1 500 €), et bien plus (jusqu'à 7 500 €) lors d'une cérémonie officielle."
+        "body": "Pourquoi un coq ? À cause d'un jeu de mots latin : gallus veut dire à la fois « coq » et « Gaulois ». Moqué par les ennemis de la France, il a été adopté avec fierté et orne aujourd'hui **le maillot de l'équipe de France de football**.\n\nLe drapeau, lui, est né en juillet 1789. Le bleu et le rouge, couleurs de Paris, encadrent le blanc, couleur du roi.\n\nAttention : le coq et Marianne sont des emblèmes très populaires, mais pas officiels. Les **symboles officiels**, inscrits dans la Constitution, sont **le drapeau tricolore, La Marseillaise et la devise « Liberté, Égalité, Fraternité »**. La fête nationale du 14 juillet s'y ajoute, fixée par une loi de 1880.\n\n[[0]]\n\nPeut-on brûler publiquement un drapeau français ? **Non : l'outrage au drapeau est puni par la loi.** Le déchirer ou le brûler en public, ou diffuser la scène, coûte jusqu'à 1 500 € d'amende, et jusqu'à 7 500 € lors d'une cérémonie officielle.",
+        "key": "Les symboles officiels sont le drapeau, La Marseillaise et la devise ; outrager le drapeau est puni.",
+        "media": [
+          {
+            "type": "table",
+            "title": "Officiel ou populaire ?",
+            "head": [
+              "Symbole",
+              "Statut"
+            ],
+            "rows": [
+              [
+                "🇫🇷 Drapeau tricolore",
+                "**Officiel** (Constitution, art. 2)"
+              ],
+              [
+                "🎵 La Marseillaise",
+                "**Officiel** : hymne national (Constitution, art. 2)"
+              ],
+              [
+                "✍️ « Liberté, Égalité, Fraternité »",
+                "**Officiel** : devise (Constitution, art. 2)"
+              ],
+              [
+                "🎆 14 juillet",
+                "Fête nationale, fixée par une loi de 1880"
+              ],
+              [
+                "👩 Marianne",
+                "Emblème populaire, pas officiel"
+              ],
+              [
+                "🐓 Le coq",
+                "Emblème populaire, pas officiel (maillot des Bleus)"
+              ]
+            ]
+          }
+        ]
       },
       {
         "h": "La Marseillaise et le 14 juillet : un chant et une fête nés de la Révolution",
-        "body": "Avril 1792. La France vient de déclarer la guerre à l'Autriche. À Strasbourg, le maire demande un chant pour les soldats. Un jeune officier, Rouget de Lisle, l'écrit en une nuit : c'est le « Chant de guerre pour l'armée du Rhin ». Surprise : il prend le nom de **Marseillaise** parce que ce sont des volontaires venus de Marseille qui le chantent en entrant dans Paris, l'été 1792.\n\nTu dois connaître le début par cœur : **« Allons enfants de la patrie, le jour de gloire est arrivé ! »**. Elle est devenue hymne national en 1795, et la Constitution de 1958 la confirme.\n\nQuand on fait la fête le 14 juillet, on célèbre en réalité deux événements. D'abord **la prise de la Bastille, le 14 juillet 1789** : le peuple de Paris s'empare de cette prison-forteresse, symbole du pouvoir absolu du roi. Ensuite **la fête de la Fédération, le 14 juillet 1790** : un an plus tard, sur le Champ-de-Mars, des délégués de toute la France jurent fidélité à la Nation, dans une grande fête de réconciliation.\n\nEn 1880, quand les députés choisissent la date de la fête nationale, ils trouvent dans ce double anniversaire un compromis parfait : la révolution pour les uns, l'unité et la paix pour les autres."
+        "body": "Avril 1792 : la France vient de déclarer la guerre à l'Autriche. À Strasbourg, le maire demande un chant pour les soldats. Un jeune officier, Rouget de Lisle, l'écrit en une nuit : c'est le « Chant de guerre pour l'armée du Rhin ».\n\n[[0]]\n\nIl prend le nom de **Marseillaise** parce que des volontaires venus de Marseille le chantent en entrant dans Paris, à l'été 1792. Il devient hymne national en 1795, et la Constitution de 1958 le confirme.\n\n**Le savais-tu ?** Mise de côté sous Napoléon puis interdite sous la Restauration, La Marseillaise n'est redevenue l'hymne national qu'en 1879, sous la IIIe République.\n\nTu dois connaître le début par cœur : **« Allons enfants de la patrie, le jour de gloire est arrivé ! »**\n\nLe 14 juillet, on célèbre en réalité deux événements. D'abord **la prise de la Bastille, le 14 juillet 1789** : le peuple de Paris s'empare de cette prison-forteresse, symbole du pouvoir absolu du roi.\n\n[[1]]\n\nEnsuite **la fête de la Fédération, le 14 juillet 1790**. Sur le Champ-de-Mars, des délégués de toute la France jurent fidélité à la Nation, dans une grande fête de réconciliation.\n\nEn 1880, les députés choisissent cette date pour la fête nationale. Ce double anniversaire est un compromis parfait : la révolution pour les uns, l'unité et la paix pour les autres.\n\n[[2]]",
+        "key": "La Marseillaise date de 1792 ; le 14 juillet fête la prise de la Bastille (1789) et la Fédération (1790).",
+        "media": [
+          {
+            "type": "image",
+            "file": "Pils - Rouget de Lisle chantant la Marseillaise.jpg",
+            "caption": "Isidore Pils imagine en 1849 **Rouget de Lisle** chantant pour la première fois son chant, à Strasbourg, en 1792.",
+            "credit": "Isidore Pils",
+            "license": "Domaine public",
+            "alt": "Tableau : un officier en uniforme chante dans un salon devant des auditeurs émus",
+            "wide": true
+          },
+          {
+            "type": "image",
+            "file": "Prise de la Bastille.jpg",
+            "caption": "**La prise de la Bastille, le 14 juillet 1789**, peinte par Jean-Pierre Houël : la forteresse du pouvoir royal tombe aux mains du peuple de Paris.",
+            "credit": "Jean-Pierre Houël",
+            "license": "Domaine public",
+            "alt": "Aquarelle : la forteresse de la Bastille dans la fumée, entourée par la foule armée",
+            "wide": true
+          },
+          {
+            "type": "timeline",
+            "title": "Un chant et une fête nés de la Révolution",
+            "items": [
+              {
+                "d": "1789",
+                "t": "**14 juillet** : prise de la Bastille"
+              },
+              {
+                "d": "1790",
+                "t": "**14 juillet** : fête de la Fédération",
+                "x": "au Champ-de-Mars, à Paris"
+              },
+              {
+                "d": "1792",
+                "t": "Rouget de Lisle écrit le chant à Strasbourg",
+                "x": "il devient « La Marseillaise »"
+              },
+              {
+                "d": "1795",
+                "t": "La Marseillaise devient hymne national"
+              },
+              {
+                "d": "1880",
+                "t": "Le 14 juillet devient la fête nationale"
+              },
+              {
+                "d": "1958",
+                "t": "La Constitution confirme l'hymne"
+              }
+            ]
+          }
+        ]
       },
       {
         "h": "Des libertés pour vivre ensemble",
-        "body": "**La liberté d'association est une liberté fondamentale garantie par la loi du 1er juillet 1901**, portée par Pierre Waldeck-Rousseau. Concrètement, c'est **le droit de créer une association, d'y adhérer ou d'en sortir librement**. Club de foot, chorale, association de parents : plus d'un million d'associations existent aujourd'hui.\n\nLa **liberté d'expression**, proclamée dès 1789, vaut aussi **sur les réseaux sociaux** : elle y est **garantie mais encadrée par la loi**. On peut critiquer, débattre, se moquer, mais **l'injure, la diffamation et l'appel à la haine sont punis**, que ce soit sur un trottoir ou sur internet.\n\nEnfin, la liberté de conscience : **une personne peut changer librement de religion en France**, ou n'en avoir aucune. **C'est un droit garanti par la liberté de conscience.**"
+        "body": "**La liberté d'association est une liberté fondamentale garantie par la loi du 1er juillet 1901**, portée par Pierre Waldeck-Rousseau. Concrètement, c'est **le droit de créer une association, d'y adhérer ou d'en sortir librement**.\n\nClub de foot, chorale, association de parents : plus d'un million d'associations existent aujourd'hui.\n\nLa liberté d'expression, proclamée dès 1789, vaut aussi sur les réseaux sociaux. Elle y est **garantie mais encadrée par la loi**.\n\nOn peut critiquer, débattre, se moquer. Mais l'injure, la diffamation et l'appel à la haine sont punis, sur un trottoir comme sur internet.\n\nEnfin, la liberté de conscience : une personne peut **changer librement de religion** en France, ou n'en avoir aucune. C'est un droit garanti par la liberté de conscience.",
+        "key": "Les libertés d'association (loi de 1901), d'expression et de conscience sont garanties, dans le cadre de la loi."
       },
       {
         "h": "La Fraternité, ça se finance",
-        "body": "La solidarité a un coût, partagé par tous. **Les impôts financent les services publics comme l'école, la police ou les routes**. Et **déclarer ses revenus aux services fiscaux est une obligation légale**, chaque année, même si tu ne paies pas d'impôt sur le revenu.\n\nLe plus beau chapitre de la fraternité s'écrit à la Libération. En 1944, la Résistance rêve d'un pays où plus personne ne tombe dans la misère à cause d'une maladie ou de la vieillesse. Pierre Laroque et le ministre Ambroise Croizat mettent ce rêve en œuvre : **la Sécurité sociale est créée en 1945**. Depuis, chacun cotise selon ses moyens et reçoit selon ses besoins."
+        "body": "La solidarité a un coût, partagé par tous. **Les impôts financent les services publics comme l'école, la police ou les routes.**\n\n**Déclarer ses revenus aux services fiscaux est une obligation légale.** Il faut le faire chaque année, même si on ne paie pas d'impôt sur le revenu.\n\nLe plus beau chapitre de la fraternité s'écrit à la Libération. En 1944, la Résistance rêve d'un pays où plus personne ne tombe dans la misère à cause de la maladie ou de la vieillesse.\n\nPierre Laroque et le ministre Ambroise Croizat réalisent ce rêve : **la Sécurité sociale est créée en 1945**. Depuis, chacun cotise selon ses moyens et reçoit selon ses besoins.",
+        "key": "Déclarer ses revenus est obligatoire, les impôts financent les services publics, et la Sécurité sociale date de 1945."
       }
     ],
     "cards": [
       {
-        "i": "🇫🇷",
-        "k": "Symboles officiels",
-        "v": "Drapeau tricolore, Marseillaise, devise Liberté, Égalité, Fraternité"
+        "i": "🎵",
+        "q": "Complétez les paroles de La Marseillaise : « Allons enfants de la patrie… » ?",
+        "a": "Le jour de gloire est arrivé !",
+        "x": "C'est le premier couplet de l'hymne national, écrit par Rouget de Lisle à Strasbourg en 1792."
       },
       {
         "i": "🏛️",
-        "k": "Où voir la devise ?",
-        "v": "Au fronton des mairies et des écoles publiques"
+        "q": "Où peut-on voir la devise « Liberté, Égalité, Fraternité » ?",
+        "a": "Au fronton des mairies et des écoles publiques",
+        "x": "Ce sont les bâtiments où la République accueille tous les citoyens, sans distinction."
+      },
+      {
+        "i": "🇫🇷",
+        "q": "Quels sont les symboles officiels de la République française ?",
+        "a": "Le drapeau tricolore, La Marseillaise, la devise",
+        "x": "Ils sont inscrits dans la Constitution ; Marianne et le coq sont des emblèmes populaires, mais pas officiels."
       },
       {
         "i": "👩",
-        "k": "Marianne",
-        "v": "Symbole de la République, bonnet phrygien, sur les timbres"
+        "q": "Quel prénom désigne la femme qui représente la République française ?",
+        "a": "Marianne",
+        "x": "Son buste est dans toutes les mairies et son visage figure sur les timbres-poste depuis 1944."
+      },
+      {
+        "i": "🔴",
+        "q": "Que porte Marianne sur la tête ?",
+        "a": "Un bonnet phrygien",
+        "x": "Ce bonnet rouge des révolutionnaires rappelle les esclaves affranchis de Rome : c'est le symbole de la liberté."
       },
       {
         "i": "🐓",
-        "k": "Le coq",
-        "v": "Sur le maillot de l'équipe de France de football"
-      },
-      {
-        "i": "🎵",
-        "k": "Allons enfants de la patrie...",
-        "v": "Le jour de gloire est arrivé ! (Rouget de Lisle, 1792)"
+        "q": "Quel symbole voit-on sur le maillot de l'équipe de France de football ?",
+        "a": "Le coq",
+        "x": "En latin, gallus veut dire à la fois « coq » et « Gaulois »."
       },
       {
         "i": "🎆",
-        "k": "Fête nationale",
-        "v": "14 juillet : Bastille (1789) et fête de la Fédération (1790)"
+        "q": "Que commémore la fête nationale du 14 juillet ?",
+        "a": "La Bastille (1789) et la Fédération (1790)",
+        "x": "Les députés ont choisi ce double anniversaire en 1880 : la révolution d'un côté, la réconciliation de l'autre."
       },
       {
         "i": "🔥",
-        "k": "Brûler le drapeau",
-        "v": "Interdit : outrage au drapeau, puni par la loi"
+        "q": "Peut-on brûler publiquement un drapeau français ?",
+        "a": "Non, l'outrage au drapeau est puni",
+        "x": "Brûler ou déchirer le drapeau en public est puni d'une amende, plus lourde lors d'une cérémonie officielle."
       },
       {
         "i": "🗽",
-        "k": "Liberté et Égalité",
-        "v": "Libre dans le respect de la loi ; tous égaux devant elle"
+        "q": "Qu'est-ce qu'une liberté, au sens de la République ?",
+        "a": "Agir librement, en respectant la loi et autrui",
+        "x": "La Déclaration de 1789 dit que la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui."
+      },
+      {
+        "i": "💼",
+        "q": "Lors d'un entretien d'embauche, que peut-on demander au candidat ?",
+        "a": "Ses compétences et son expérience professionnelle",
+        "x": "Religion, situation familiale, projet d'enfant ou origines sont des questions interdites, car elles mènent à la discrimination."
       },
       {
         "i": "🤝",
-        "k": "Association",
-        "v": "Loi du 1er juillet 1901 : créer, adhérer, quitter librement"
+        "q": "Quelle loi garantit la liberté d'association en France ?",
+        "a": "La loi du 1er juillet 1901",
+        "x": "Elle donne le droit de créer une association, d'y adhérer ou d'en sortir librement."
       },
       {
-        "i": "💶",
-        "k": "Impôts et Sécu",
-        "v": "Déclarer est obligatoire ; impôts financent services publics ; Sécu 1945"
+        "i": "🏥",
+        "q": "En quelle année la Sécurité sociale a-t-elle été créée en France ?",
+        "a": "En 1945",
+        "x": "Elle est née à la Libération, sur le programme de la Résistance, avec Pierre Laroque et Ambroise Croizat."
       }
     ],
     "memo": [
-      "Fronton = mairies + écoles publiques : là où la République accueille tout le monde.",
-      "On hisse le DRAPEAU, on chante LA MARSEILLAISE, on lit la DEVISE : les 3 officiels.",
-      "14 juillet = 89 + 90 : la Bastille (la colère) puis la Fédération (la fête)."
+      "La devise est gravée au fronton des mairies et des écoles publiques, là où la République accueille tout le monde.",
+      "Les trois symboles officiels : on hisse le drapeau, on chante La Marseillaise, on lit la devise.",
+      "Le 14 juillet réunit deux dates : la prise de la Bastille en 1789, puis la fête de la Fédération en 1790."
     ],
     "pieges": [
-      "Marianne ≠ coq : Marianne représente la République, le coq orne le maillot des Bleus.",
-      "1901 ≠ 1905 : associations en 1901, laïcité en 1905 ; Sécu en 1945.",
-      "Liberté ≠ tout faire : toujours dans le respect de la loi et d'autrui."
+      "Ne confonds pas Marianne et le coq : Marianne représente la République, le coq orne le maillot des Bleus.",
+      "Ne mélange pas les dates : associations en 1901, laïcité en 1905, Sécurité sociale en 1945.",
+      "La liberté ne permet pas de tout faire : elle s'exerce dans le respect de la loi et des droits des autres."
     ],
     "covers": [
       "OP01",
@@ -113,6 +274,12 @@
       "OP19",
       "OP20",
       "OP21"
+    ],
+    "goals": [
+      "Ce que veulent dire Liberté, Égalité et Fraternité dans ta vie",
+      "Pourquoi Marianne porte un bonnet phrygien",
+      "Quels sont les symboles officiels de la République (et lesquels ne le sont pas)",
+      "Pourquoi le 14 juillet est la fête nationale"
     ]
   },
   {
@@ -122,82 +289,202 @@
     "sections": [
       {
         "h": "Une France coupée en deux",
-        "body": "Remonte à 1801. Napoléon signe avec le pape le Concordat : l'État paie les prêtres, les pasteurs, puis les rabbins, et nomme les évêques. Religion et pouvoir sont étroitement mêlés.\n\nÀ la fin du XIXe siècle, la France se déchire autour de l'affaire Dreyfus (1894-1906). Un capitaine juif est condamné à tort pour trahison. Une partie du pays se déchaîne contre lui parce qu'il est juif : c'est l'**antisémitisme**, le mot qui désigne précisément **la haine ou les préjugés contre les Juifs**. Émile Zola publie « J'accuse... ! » en 1898, et Dreyfus finit par être innocenté. Cette crise convainc beaucoup de républicains qu'il faut séparer clairement la religion et l'État pour que plus personne ne soit jugé d'après sa foi."
+        "body": "Remontons à 1801. Napoléon signe avec le pape le Concordat : l'État paie les prêtres, les pasteurs, puis les rabbins, et nomme les évêques. Religion et pouvoir sont étroitement mêlés.\n\nÀ la fin du XIXe siècle, l'affaire Dreyfus (1894-1906) déchire la France. Un capitaine juif est condamné à tort pour trahison. Une partie du pays se déchaîne contre lui parce qu'il est juif.\n\n[[0]]\n\nCette haine a un nom : l'**antisémitisme**, qui désigne précisément **la haine ou les préjugés contre les Juifs**. Émile Zola publie « J'accuse… ! » en 1898, et Dreyfus finit par être innocenté.\n\n[[1]]\n\nLa crise convainc beaucoup de républicains qu'il faut séparer clairement la religion et l'État. Ainsi, plus personne ne sera jugé d'après sa foi.",
+        "key": "L'affaire Dreyfus, marquée par l'antisémitisme, convainc la République de séparer la religion et l'État.",
+        "media": [
+          {
+            "type": "image",
+            "file": "Degradation alfred dreyfus.jpg",
+            "caption": "Janvier 1895 : le capitaine **Alfred Dreyfus**, condamné à tort, est dégradé dans la cour de l'École militaire (*Le Petit Journal*).",
+            "credit": "Henri Meyer",
+            "license": "Domaine public",
+            "alt": "Gravure en couleurs : un officier fait arracher les insignes de l'uniforme de Dreyfus devant les troupes"
+          },
+          {
+            "type": "image",
+            "file": "J accuse.jpg",
+            "caption": "« J'accuse… ! » : la lettre d'**Émile Zola** au président de la République fait la une de *L'Aurore* le 13 janvier 1898.",
+            "credit": "Émile Zola",
+            "license": "Domaine public",
+            "alt": "Une du journal L'Aurore avec le titre J'accuse en très grandes lettres"
+          }
+        ]
       },
       {
         "h": "La loi du 9 décembre 1905",
-        "body": "Le député Aristide Briand, aidé de Jean Jaurès, porte un texte d'apaisement. **La loi de séparation des Églises et de l'État est votée en 1905** et promulguée **le 9 décembre 1905**. C'est **le texte fondateur de la laïcité**.\n\nSes deux premiers articles tiennent en deux phrases à connaître : **la République assure la liberté de conscience**, et **elle ne reconnaît, ne salarie ni ne subventionne aucun culte**. Fini le Concordat : les prêtres ne sont plus fonctionnaires.\n\nMais la loi a prévu une exception très humaine. Une personne hospitalisée, un détenu ou un soldat ne peut pas aller librement à l'église, à la mosquée ou à la synagogue. Pour garantir sa liberté de culte, **l'État peut financer des aumôneries dans les hôpitaux, les prisons ou l'armée**. (Petite curiosité : en Alsace-Moselle, allemande en 1905, l'ancien régime concordataire s'applique encore.)\n\nEn souvenir, **la laïcité est célébrée officiellement chaque 9 décembre**, notamment dans les écoles."
+        "body": "Le député Aristide Briand, aidé de Jean Jaurès, porte un texte d'apaisement. **La loi de séparation des Églises et de l'État est votée en 1905** et promulguée le 9 décembre 1905. C'est **le texte fondateur de la laïcité**.\n\n[[0]]\n\nSes deux premiers articles sont à connaître : **la République assure la liberté de conscience, et ne reconnaît, ne salarie ni ne subventionne aucun culte**. Fini le Concordat : les prêtres ne sont plus fonctionnaires.\n\n[[1]]\n\nMais la loi prévoit une exception très humaine. Une personne hospitalisée, un détenu ou un soldat ne peut pas aller librement à l'église, à la mosquée ou à la synagogue.\n\nPour garantir sa liberté de culte, **l'État peut financer des aumôneries dans les hôpitaux, les prisons ou l'armée**. Petite curiosité : en Alsace-Moselle, allemande en 1905, l'ancien régime concordataire s'applique encore.\n\n[[2]]\n\nEn souvenir, **la laïcité est célébrée officiellement chaque 9 décembre**, notamment dans les écoles.",
+        "key": "La loi du 9 décembre 1905 sépare les Églises et l'État : liberté de conscience, aucun culte salarié.",
+        "media": [
+          {
+            "type": "timeline",
+            "title": "Le chemin vers la laïcité",
+            "items": [
+              {
+                "d": "1801",
+                "t": "Concordat entre Napoléon et le pape",
+                "x": "l'État paie le clergé"
+              },
+              {
+                "d": "1882",
+                "t": "Lois Ferry : école gratuite, obligatoire et laïque"
+              },
+              {
+                "d": "1894",
+                "t": "Début de l'affaire Dreyfus"
+              },
+              {
+                "d": "1898",
+                "t": "Zola publie « J'accuse… ! »"
+              },
+              {
+                "d": "1905",
+                "t": "**9 décembre** : loi de séparation des Églises et de l'État"
+              },
+              {
+                "d": "2004",
+                "t": "Loi sur les signes religieux à l'école"
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "file": "First page of the 1905 French law on the separation of Church and State.png",
+            "caption": "La première page de la **loi du 9 décembre 1905**, texte fondateur de la laïcité : la République ne reconnaît, ne salarie ni ne subventionne aucun culte.",
+            "credit": "Journal officiel de la République française",
+            "license": "Domaine public",
+            "alt": "Première page imprimée de la loi de 1905 concernant la séparation des Églises et de l'État"
+          },
+          {
+            "type": "image",
+            "file": "Carte Alsace Moselle 2020.png",
+            "caption": "L'**Alsace-Moselle** (Bas-Rhin, Haut-Rhin, Moselle), allemande en 1905, garde encore aujourd'hui le régime du Concordat.",
+            "credit": "Niko67000",
+            "license": "CC BY-SA 4.0",
+            "alt": "Carte de France mettant en évidence l'Alsace et la Moselle, au nord-est",
+            "map": true
+          }
+        ]
       },
       {
         "h": "Liberté pour toi, neutralité pour l'État",
-        "body": "Qu'est-ce que la laïcité, au fond ? C'est **le principe de séparation des religions et de l'État, qui garantit la liberté de conscience**. Elle garantit deux choses : **la liberté de croire ou de ne pas croire, et la neutralité de l'État**.\n\nCroire ou ne pas croire : une personne qui **déclare ne croire en aucun dieu est athée**. Elle a exactement les mêmes droits qu'un croyant.\n\nLa neutralité, c'est le devoir de l'État. Ce sont **les agents des services publics qui doivent respecter et veiller à la neutralité religieuse** : le guichetier, l'enseignant, le policier ne montrent pas leur religion pendant leur travail. Les usagers, eux, restent libres. À la mairie, tout le monde est accueilli de la même façon : **un usager peut par exemple s'inscrire sur les listes électorales**, quelle que soit sa religion."
+        "body": "Qu'est-ce que la laïcité, au fond ? C'est **le principe de séparation des religions et de l'État, qui garantit la liberté de conscience**. Elle garantit deux choses : **la liberté de croire ou de ne pas croire, et la neutralité de l'État**.\n\n[[0]]\n\nUne personne qui déclare ne croire en aucun dieu est **athée**. Elle a exactement les mêmes droits qu'un croyant.\n\n**Le savais-tu ?** Le mot « laïc » vient du grec *laos*, le peuple : au départ, il désignait simplement un chrétien qui n'était pas prêtre.\n\nLa neutralité, c'est le devoir de l'État. **Les agents des services publics doivent respecter et veiller à la neutralité religieuse** : le guichetier, l'enseignant ou le policier ne montrent pas leur religion pendant leur travail.\n\nLes usagers, eux, restent libres. À la mairie, tout le monde est accueilli de la même façon : un usager peut par exemple **s'inscrire sur les listes électorales**, quelle que soit sa religion.",
+        "key": "La laïcité garantit la liberté de croire ou non ; les agents publics sont neutres, les usagers restent libres.",
+        "media": [
+          {
+            "type": "boxes",
+            "title": "La laïcité, deux garanties",
+            "items": [
+              {
+                "i": "🧠",
+                "t": "Liberté de conscience",
+                "lines": [
+                  "Croire ou ne pas croire",
+                  "Changer de religion",
+                  "Croyant et athée : mêmes droits"
+                ]
+              },
+              {
+                "i": "🏛️",
+                "t": "Neutralité de l'État",
+                "lines": [
+                  "Aucune religion favorisée",
+                  "Aucun culte salarié",
+                  "Agents publics neutres"
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "h": "L'école publique, sanctuaire de la neutralité",
-        "body": "**L'école publique est l'institution qui doit rester neutre en matière de religion** : depuis les lois de Jules Ferry (1882), elle est gratuite, obligatoire et laïque. On y apprend à penser librement, sans pression religieuse.\n\nEn 2004, après des années de débats sur les foulards, une loi interdit aux élèves des écoles, collèges et lycées publics les signes religieux « ostensibles », c'est-à-dire bien visibles (grand foulard, kippa, grande croix). En revanche, **un signe discret, comme une petite médaille ou une petite croix, reste autorisé**.\n\nEn 2013, une **charte de la laïcité** est affichée dans toutes les écoles publiques. Elle sert à **rappeler aux élèves les règles de la laïcité et le respect de chacun** : personne ne doit être moqué ou mis à l'écart pour ses croyances ou son absence de croyance."
+        "body": "**L'école publique est l'institution qui doit rester neutre en matière de religion.** Depuis les lois de Jules Ferry (1882), elle est gratuite, obligatoire et laïque. On y apprend à penser librement, sans pression religieuse.\n\nEn 2004, après des années de débats sur les foulards, une loi tranche. Dans les écoles, collèges et lycées publics, les élèves ne peuvent pas porter de signes religieux « ostensibles », c'est-à-dire bien visibles : grand foulard, kippa, grande croix.\n\nEn revanche, **un signe discret, comme une petite médaille ou une petite croix, reste autorisé**.\n\nEn 2013, une **charte de la laïcité** est affichée dans toutes les écoles publiques. Elle sert à **rappeler aux élèves les règles de la laïcité et le respect de chacun**. Personne ne doit être moqué ou mis à l'écart pour ses croyances, ou son absence de croyance.",
+        "key": "À l'école publique, un signe religieux discret est permis, un signe ostensible interdit (loi de 2004)."
       }
     ],
     "cards": [
       {
         "i": "📜",
-        "k": "Loi de laïcité",
-        "v": "9 décembre 1905 : séparation des Églises et de l'État"
+        "q": "En quelle année la loi de séparation des Églises et de l'État a-t-elle été votée ?",
+        "a": "En 1905",
+        "x": "Promulguée le 9 décembre 1905 et portée par Aristide Briand, c'est le texte fondateur de la laïcité."
+      },
+      {
+        "i": "🗓️",
+        "q": "Quel jour célèbre-t-on officiellement la laïcité en France ?",
+        "a": "Le 9 décembre",
+        "x": "C'est l'anniversaire de la loi de 1905, célébré notamment dans les écoles."
       },
       {
         "i": "🚫",
-        "k": "Ce que dit 1905",
-        "v": "Liberté de conscience ; ne reconnaît, ne salarie, ne subventionne aucun culte"
+        "q": "Selon la loi de 1905, la République paie-t-elle ou subventionne-t-elle un culte ?",
+        "a": "Non, aucun culte",
+        "x": "Elle assure la liberté de conscience mais ne reconnaît, ne salarie ni ne subventionne aucune religion."
       },
       {
         "i": "⛪",
-        "k": "Aumôneries",
-        "v": "Financées par l'État : hôpitaux, prisons, armée"
+        "q": "Quelles dépenses religieuses l'État a-t-il le droit de financer ?",
+        "a": "Des aumôneries : hôpitaux, prisons, armée",
+        "x": "Malades, détenus et soldats ne peuvent pas sortir librement : l'aumônerie garantit leur liberté de culte."
       },
       {
         "i": "⚖️",
-        "k": "Laïcité garantit",
-        "v": "Croire, ne pas croire, changer de religion ; État neutre"
-      },
-      {
-        "i": "🎂",
-        "k": "Journée de la laïcité",
-        "v": "Le 9 décembre"
+        "q": "Que garantit le principe de laïcité ?",
+        "a": "La liberté de croire ou non, l'État neutre",
+        "x": "La laïcité sépare les religions et l'État : chacun choisit ses convictions, l'État n'en favorise aucune."
       },
       {
         "i": "💼",
-        "k": "Qui doit être neutre ?",
-        "v": "Les agents des services publics, et l'école publique"
-      },
-      {
-        "i": "✝️",
-        "k": "Élève du public + signe religieux",
-        "v": "Discret oui (petite croix, médaille) ; ostensible non (loi 2004)"
+        "q": "Qui doit respecter la neutralité religieuse dans les services publics ?",
+        "a": "Les agents des services publics",
+        "x": "Guichetiers, enseignants ou policiers ne montrent pas leur religion en service ; les usagers, eux, restent libres."
       },
       {
         "i": "🏫",
-        "k": "Charte de la laïcité (2013)",
-        "v": "Rappelle aux élèves les règles de laïcité et le respect"
+        "q": "Quelle institution française doit rester neutre en matière de religion ?",
+        "a": "L'école publique",
+        "x": "Depuis les lois de Jules Ferry (1882), l'école publique est gratuite, obligatoire et laïque."
+      },
+      {
+        "i": "✝️",
+        "q": "Un élève d'une école publique peut-il porter une petite croix ou une petite médaille ?",
+        "a": "Oui, un signe discret est autorisé",
+        "x": "La loi de 2004 interdit seulement aux élèves du public les signes religieux ostensibles, c'est-à-dire bien visibles."
+      },
+      {
+        "i": "📋",
+        "q": "À quoi sert la charte de la laïcité affichée dans les écoles ?",
+        "a": "Rappeler les règles de laïcité et le respect",
+        "x": "Affichée depuis 2013, elle rappelle que personne ne doit être moqué pour ses croyances ou son absence de croyance."
       },
       {
         "i": "🔤",
-        "k": "Athée / antisémitisme",
-        "v": "Athée : ne croit en aucun dieu ; antisémitisme : haine des Juifs"
+        "q": "Comment appelle-t-on une personne qui ne croit en aucun dieu ?",
+        "a": "Une personne athée",
+        "x": "Elle a les mêmes droits qu'un croyant ; l'agnostique, lui, doute sans trancher."
+      },
+      {
+        "i": "✡️",
+        "q": "Quel mot désigne la haine ou les préjugés contre les Juifs ?",
+        "a": "L'antisémitisme",
+        "x": "L'affaire Dreyfus, à la fin du XIXe siècle, a révélé la violence de l'antisémitisme en France."
       },
       {
         "i": "🗳️",
-        "k": "Usager à la mairie",
-        "v": "Peut s'inscrire sur les listes électorales"
+        "q": "Que peut faire un usager à la mairie, quelle que soit sa religion ?",
+        "a": "S'inscrire sur les listes électorales",
+        "x": "Le service public accueille tous les usagers de la même façon, sans tenir compte de leurs croyances."
       }
     ],
     "memo": [
-      "1901 + 4 = 1905 : après les associations, la séparation ; fêtée chaque 9 décembre.",
-      "Trois NE : ne reconnaît, ne salarie, ne subventionne. Un OUI : la liberté de conscience.",
-      "Aumônerie = là où on ne peut pas sortir : hôpital, prison, armée."
+      "La loi de 1905 arrive quatre ans après celle de 1901 sur les associations, et on la fête chaque 9 décembre.",
+      "La loi de 1905 dit trois « non » (ne reconnaît, ne salarie, ne subventionne aucun culte) et un « oui » : la liberté de conscience.",
+      "Les aumôneries existent là où l'on ne peut pas sortir librement : à l'hôpital, en prison et à l'armée."
     ],
     "pieges": [
-      "1905 ≠ 2004 : séparation Églises-État en 1905, signes religieux à l'école en 2004.",
-      "Discret ≠ ostensible : petite croix permise, grand signe interdit aux élèves du public.",
-      "Athée ≠ agnostique : l'athée ne croit en aucun dieu, l'agnostique doute."
+      "Ne confonds pas 1905 et 2004 : la séparation des Églises et de l'État date de 1905, la loi sur les signes religieux à l'école de 2004.",
+      "Un signe discret (petite croix, médaille) est permis aux élèves du public ; un signe ostensible, bien visible, est interdit.",
+      "Athée et agnostique ne sont pas synonymes : l'athée ne croit en aucun dieu, l'agnostique doute."
     ],
     "covers": [
       "OP22",
@@ -214,6 +501,12 @@
       "OP33",
       "OP34",
       "OP35"
+    ],
+    "goals": [
+      "Comment l'affaire Dreyfus a poussé la France vers la laïcité",
+      "Ce que dit la loi du 9 décembre 1905",
+      "Pourquoi l'agent public est neutre alors que l'usager reste libre",
+      "Quels signes religieux sont permis à l'école publique"
     ]
   },
   {
@@ -222,91 +515,262 @@
     "intro": "À la mairie, à l'école, au travail, dans la rue ou en famille : les mises en situation te demandent juste d'appliquer quelques règles simples. Apprends-les à travers des petites scènes, et tu sauras répondre même à une question que tu n'as jamais vue.",
     "sections": [
       {
-        "h": "Services publics et école : qui doit être neutre ?",
-        "body": "Scène 1 : tu vas à la **préfecture** avec une croix, une kippa ou un foulard. Aucun problème : **les usagers du service public peuvent manifester leur religion**. Scène 2 : derrière le guichet de la **mairie**, l'agent d'accueil porte un signe religieux visible. Là, **non : les agents publics doivent être neutres pendant leur service**. Pourquoi cette différence ? Parce que l'agent incarne l'État, et l'État ne doit favoriser aucune religion. Toi, tu es un citoyen libre.\n\nMême logique pour les élus : ton amie conseillère municipale ne peut pas **organiser une prière dans la salle du conseil pendant la séance**, car **la mairie est un lieu de la République, neutre**.\n\nLa liberté de l'usager a cependant une limite : le bon fonctionnement du service. À l'**hôpital public**, un patient qui exige d'être examiné uniquement par un médecin de son sexe **ne peut pas imposer ce choix si cela perturbe l'organisation du service public** (par exemple aux urgences, avec le médecin de garde). Et à la **cantine** de l'école publique, **la commune n'est pas obligée de servir des repas conformes à une religion : proposer ou non des menus de substitution est son choix** (le Conseil d'État l'a confirmé en 2020).\n\n**Règle simple : agent public = neutre ; usager = libre, dans la limite de l'ordre public et du bon fonctionnement du service.**\n\nÀ l'école publique, les élèves sont un cas particulier : ce sont des enfants en train de se former, qu'on protège des pressions. Depuis la loi de 2004, un lycéen qui veut venir avec **une grande croix bien visible** ne le peut pas : **les signes religieux ostensibles sont interdits aux élèves des écoles publiques**. Et une collégienne en **sortie scolaire au musée** n'y échappe pas non plus : **la loi de 2004 s'applique aussi pendant les sorties scolaires**, car c'est toujours le temps scolaire.\n\nLes cours ne se choisissent pas « à la carte ». Un parent ne peut pas **dispenser sa fille de natation pour un motif religieux** : **les enseignements obligatoires s'imposent à tous les élèves** (la Cour européenne des droits de l'homme a validé ce principe en 2017). Et un élève ne peut pas refuser le cours sur l'évolution des espèces : **aucun élève ne peut contester un enseignement au nom de ses convictions religieuses**, comme le rappelle la charte de la laïcité à l'école."
+        "h": "Services publics : l'agent est neutre, l'usager est libre",
+        "body": "Scène 1 : tu vas à la préfecture avec une croix, une kippa ou un foulard. Aucun problème : **les usagers du service public peuvent manifester leur religion**.\n\nScène 2 : à la mairie, l'agent d'accueil porte un signe religieux visible. Là, c'est non : **les agents publics doivent être neutres pendant leur service**. L'agent incarne l'État, qui ne doit favoriser aucune religion.\n\n[[0]]\n\nMême logique pour les élus. Une conseillère municipale ne peut pas organiser une prière dans la salle du conseil pendant la séance, car **la mairie est un lieu de la République, neutre**.\n\nLa liberté de l'usager a une limite : le bon fonctionnement du service. À l'hôpital public, un patient ne peut pas imposer un médecin de son sexe si cela perturbe l'organisation du service, par exemple aux urgences.\n\nÀ la cantine de l'école publique, **la commune n'est pas obligée de servir des repas conformes à une religion**. Proposer ou non des menus de substitution est son choix, comme l'a confirmé le Conseil d'État en 2020.\n\nRègle simple : **agent public = neutre ; usager = libre**, dans la limite de l'ordre public et du bon fonctionnement du service.",
+        "key": "L'agent public doit être neutre ; l'usager peut afficher sa religion, tant qu'il ne perturbe pas le service.",
+        "media": [
+          {
+            "type": "boxes",
+            "title": "La règle d'or des services publics",
+            "items": [
+              {
+                "i": "👮",
+                "t": "Agent public",
+                "lines": [
+                  "**Neutre** pendant son service",
+                  "Pas de signe religieux visible",
+                  "Il incarne l'État"
+                ]
+              },
+              {
+                "i": "🙋",
+                "t": "Usager",
+                "lines": [
+                  "**Libre** de montrer sa religion",
+                  "Croix, kippa, foulard : oui",
+                  "Même accueil pour tous"
+                ]
+              },
+              {
+                "i": "🚧",
+                "t": "Limite pour l'usager",
+                "lines": [
+                  "Ordre public",
+                  "Bon fonctionnement du service",
+                  "ex. : urgences de l'hôpital"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "h": "École publique : les règles des élèves",
+        "body": "À l'école publique, les élèves sont un cas à part : ce sont des enfants en formation, qu'on protège des pressions. Depuis la loi de 2004, **les signes religieux ostensibles sont interdits aux élèves**, par exemple une grande croix bien visible.\n\nCette règle vaut aussi pour une collégienne en sortie scolaire au musée : **la loi de 2004 s'applique pendant les sorties scolaires**. C'est toujours le temps scolaire.\n\n[[0]]\n\nLes cours ne se choisissent pas « à la carte ». Un parent ne peut pas dispenser sa fille de natation pour un motif religieux : **les enseignements obligatoires s'imposent à tous les élèves**. La Cour européenne des droits de l'homme a validé ce principe en 2017.\n\nDe même, un élève ne peut pas refuser le cours sur l'évolution des espèces. **Aucun élève ne peut contester un enseignement au nom de ses convictions religieuses**, comme le rappelle la charte de la laïcité à l'école.",
+        "key": "À l'école publique, pas de signe religieux ostensible, même en sortie scolaire, et tous les cours sont obligatoires.",
+        "media": [
+          {
+            "type": "table",
+            "title": "Signe religieux visible : qui peut ?",
+            "head": [
+              "Qui ?",
+              "Où ?",
+              "Signe visible ?"
+            ],
+            "rows": [
+              [
+                "Usager",
+                "Mairie, préfecture",
+                "✅ Oui"
+              ],
+              [
+                "Agent public",
+                "Pendant son service",
+                "❌ Non (neutralité)"
+              ],
+              [
+                "Élève",
+                "École, collège, lycée publics",
+                "❌ Non (loi de 2004) ; discret : ✅"
+              ],
+              [
+                "Élève",
+                "Sortie scolaire",
+                "❌ Non : c'est le temps scolaire"
+              ],
+              [
+                "Salarié du privé",
+                "Entreprise",
+                "✅ En principe, sauf restriction justifiée et proportionnée"
+              ]
+            ]
+          }
+        ]
       },
       {
         "h": "Au travail : égalité et respect de chacun",
-        "body": "Dans une **entreprise privée**, les salariés ne sont pas des agents publics : ils peuvent en principe porter un signe religieux. Mais il existe des limites. Si un collègue **distribue des tracts religieux et insiste chaque jour pour convertir les autres**, l'employeur peut **l'interdire : le prosélytisme qui fait pression sur les collègues ou perturbe le travail n'est pas admis**. Et dans une usine agroalimentaire, le règlement peut interdire tout couvre-chef sur la chaîne, y compris religieux : **c'est légal si la restriction est justifiée par l'hygiène ou la sécurité et proportionnée**.\n\nL'égalité femmes-hommes, elle, ne se discute pas. Il y a soixante ans à peine, jusqu'en 1965, une femme mariée ne pouvait même pas travailler sans l'accord de son mari ! Aujourd'hui, si un collègue refuse d'être dirigé par une femme, c'est **contraire à l'égalité femmes-hommes : une femme peut diriger une équipe comme un homme**. Et si une salariée découvre qu'un homme au même poste, avec la même ancienneté, gagne plus qu'elle : **c'est interdit, à travail égal, salaire égal** (principe inscrit dans la loi depuis 1972)."
+        "body": "Dans une entreprise privée, les salariés ne sont pas des agents publics : ils peuvent en principe porter un signe religieux. Mais il existe des limites.\n\nUn collègue distribue des tracts religieux et insiste chaque jour pour convertir les autres ? L'employeur peut l'interdire : **le prosélytisme qui fait pression sur les collègues ou perturbe le travail n'est pas admis**.\n\nDans une usine agroalimentaire, le règlement peut interdire tout couvre-chef sur la chaîne, même religieux. **C'est légal si la restriction est justifiée par l'hygiène ou la sécurité, et proportionnée.**\n\nL'égalité femmes-hommes, elle, ne se discute pas. Jusqu'en 1965, une femme mariée ne pouvait même pas travailler sans l'accord de son mari !\n\nAujourd'hui, refuser d'être dirigé par une femme est **contraire à l'égalité femmes-hommes : une femme peut diriger une équipe comme un homme**.\n\nUne salariée découvre qu'un homme au même poste, avec la même ancienneté, gagne plus qu'elle ? **C'est interdit : à travail égal, salaire égal**, un principe inscrit dans la loi depuis 1972.",
+        "key": "En entreprise, une restriction religieuse doit être justifiée ; l'égalité femmes-hommes s'impose, salaire compris."
       },
       {
         "h": "Croire, douter, critiquer, s'associer",
-        "body": "Ton cousin adulte quitte la religion familiale et ses parents crient au scandale ? **Il en a le droit, au nom de la liberté de conscience.**\n\nUn journal satirique publie une caricature qui se moque d'une religion ? Pense à Charlie Hebdo. En France, **le blasphème n'est pas une infraction** depuis la Révolution : on peut critiquer ou moquer une religion, car ce sont des idées. Ce qui est puni, c'est de s'attaquer aux personnes : **seuls l'injure ou l'appel à la haine contre les croyants sont punis**.\n\nTa voisine publie un texte qui critique durement le gouvernement, sans insulter ni menacer ? **Elle ne risque rien : critiquer le gouvernement fait partie de la liberté d'opinion et d'expression.**\n\nTu veux créer avec tes voisins une association pour les fêtes de quartier ? Grâce à la loi de 1901, **elle se crée librement ; la déclarer en préfecture lui donne une existence juridique** (pour ouvrir un compte en banque, demander une subvention...)."
+        "body": "Ton cousin adulte quitte la religion familiale et ses parents crient au scandale ? **Il en a le droit, au nom de la liberté de conscience.**\n\nUn journal satirique, comme Charlie Hebdo, publie une caricature qui se moque d'une religion ? En France, **le blasphème n'est pas une infraction** depuis la Révolution. On peut critiquer ou moquer une religion, car ce sont des idées.\n\nCe qui est puni, c'est de s'attaquer aux personnes : **seuls l'injure ou l'appel à la haine contre les croyants sont punis**.\n\nTa voisine publie un texte qui critique durement le gouvernement, sans insulter ni menacer ? Elle ne risque rien : **critiquer le gouvernement fait partie de la liberté d'opinion et d'expression**.\n\nTu veux créer avec tes voisins une association pour les fêtes de quartier ? Grâce à la loi de 1901, elle se crée librement. La déclarer en préfecture lui donne une existence juridique, pour ouvrir un compte en banque ou demander une subvention.",
+        "key": "On peut changer de religion et critiquer religions ou gouvernement ; seules l'injure et la haine sont punies."
       },
       {
         "h": "Mariage et famille : le consentement avant tout",
-        "body": "Le mariage républicain repose sur une idée : deux adultes libres qui disent « oui ». Un ami veut marier sa fille de 16 ans contre son gré ? **C'est interdit : le mariage exige le libre consentement et l'âge de 18 ans** (depuis 2006, pour les femmes comme pour les hommes).\n\nTon fils veut épouser un homme ? **Oui, le mariage entre personnes de même sexe est légal depuis 2013** (loi du 17 mai 2013 ; le premier mariage a été célébré à Montpellier le 29 mai). Ta fille de 24 ans veut épouser un homme d'une autre religion ? Le maire **ne peut pas refuser : chacun choisit librement son conjoint, quelle que soit sa religion**. Un homme déjà marié veut épouser une deuxième femme ? **Non, la polygamie est interdite en France**, même si son pays d'origine l'autorise.\n\nEnfin, le couple n'est pas une prison. Ton beau-frère garde sous clé le passeport et le titre de séjour de sa femme ? **C'est interdit : elle est libre d'aller et venir, et la confiscation de ses papiers peut être punie comme un vol**, même entre époux."
+        "body": "Le mariage républicain repose sur une idée simple : deux adultes libres qui disent « oui ».\n\nUn ami veut marier sa fille de 16 ans contre son gré ? **C'est interdit : le mariage exige le libre consentement et l'âge de 18 ans**, pour les femmes comme pour les hommes depuis 2006.\n\nTon fils veut épouser un homme ? Oui : **le mariage entre personnes de même sexe est légal depuis 2013** (loi du 17 mai 2013). Le premier a été célébré à Montpellier le 29 mai.\n\nTa fille de 24 ans veut épouser un homme d'une autre religion ? Le maire ne peut pas refuser : chacun choisit librement son conjoint, quelle que soit sa religion.\n\nUn homme déjà marié veut épouser une deuxième femme ? Non : **la polygamie est interdite en France**, même si son pays d'origine l'autorise.\n\n[[0]]\n\nEnfin, le couple n'est pas une prison. Garder sous clé le passeport et le titre de séjour de sa femme est interdit : elle est libre d'aller et venir. **La confiscation de ses papiers peut être punie comme un vol**, même entre époux.",
+        "key": "Le mariage exige 18 ans, un libre consentement et un seul conjoint ; il est ouvert aux couples de même sexe.",
+        "media": [
+          {
+            "type": "timeline",
+            "title": "Égalité et liberté dans le couple et au travail",
+            "items": [
+              {
+                "d": "1965",
+                "t": "Une femme mariée peut travailler sans l'accord de son mari"
+              },
+              {
+                "d": "1972",
+                "t": "« À travail égal, salaire égal » inscrit dans la loi"
+              },
+              {
+                "d": "2006",
+                "t": "Âge du mariage : 18 ans pour les femmes comme pour les hommes"
+              },
+              {
+                "d": "2013",
+                "t": "Mariage ouvert aux couples de même sexe",
+                "x": "loi du 17 mai 2013"
+              }
+            ]
+          }
+        ]
       },
       {
         "h": "Face aux discriminations et à la haine : porter plainte",
-        "body": "Le principe de base vient de 1789 : la loi doit être la même pour tous. Le fils du maire se gare sur une place handicapé et se croit intouchable ? **Il peut être verbalisé : la loi est la même pour tous.**\n\nDans la rue, quelqu'un t'insulte à cause de ton origine ? Tu peux **porter plainte : l'injure raciste est un délit**. Un videur laisse entrer tes amis mais te refuse à cause de ta couleur de peau ? **C'est une discrimination interdite : refuser un service pour ce motif est un délit** (jusqu'à 3 ans de prison et 45 000 € d'amende).\n\nQuand la haine vise une identité, la loi frappe plus fort. Des tags antisémites sur la porte d'un voisin juif : **il peut porter plainte, le caractère antisémite aggrave la peine**. Deux femmes insultées et bousculées parce qu'elles se tiennent la main : **ce sont des infractions homophobes, punies plus sévèrement**. Et au voisin qui pense qu'un homosexuel ne devrait pas avoir les mêmes droits, tu peux répondre : **les discriminations liées à l'orientation sexuelle sont interdites et punies**."
+        "body": "Le principe vient de 1789 : la loi doit être la même pour tous. Le fils du maire se gare sur une place handicapé et se croit intouchable ? **Il peut être verbalisé : la loi est la même pour tous.**\n\nDans la rue, quelqu'un t'insulte à cause de ton origine ? Tu peux porter plainte : **l'injure raciste est un délit**.\n\nUn videur laisse entrer tes amis mais te refuse à cause de ta couleur de peau ? **C'est une discrimination interdite** : refuser un service pour ce motif est un délit, puni jusqu'à 3 ans de prison et 45 000 € d'amende.\n\nQuand la haine vise une identité, la loi frappe plus fort. Des tags antisémites sur la porte d'un voisin juif ? Il peut porter plainte, et **le caractère antisémite aggrave la peine**.\n\nDeux femmes insultées et bousculées parce qu'elles se tiennent la main ? Ce sont des infractions homophobes, punies plus sévèrement. Et les discriminations liées à l'orientation sexuelle sont interdites et punies.",
+        "key": "La loi est la même pour tous ; le racisme, l'antisémitisme et l'homophobie sont punis, et plus sévèrement."
       },
       {
         "h": "Symboles, langue et vie civique",
-        "body": "Le 11 Novembre, à la cérémonie de la mairie, quelqu'un arrache le drapeau et le piétine : **c'est un outrage au drapeau, puni d'une amende**. Ton collègue arrivé récemment demande pourquoi il ne travaille pas le 14 juillet : **c'est la fête nationale, qui rappelle la prise de la Bastille et la fête de la Fédération**. À ton mariage à la mairie, le buste de femme au bonnet phrygien, c'est **Marianne, symbole de la République**. Et à la cérémonie d'accueil dans la citoyenneté, quand tout le monde se lève, c'est **La Marseillaise, l'hymne national**.\n\nLa CAF t'écrit en français et un ami dit que tu peux exiger ta langue maternelle ? **Non : la langue de la République et de l'administration est le français** (article 2 de la Constitution). Petite histoire : c'est François Ier qui, en 1539 à Villers-Cotterêts, a imposé le français dans les actes officiels.\n\nUn voisin sans enfants refuse de payer pour l'école publique ? Réponds-lui avec la Déclaration de 1789 : **chacun contribue aux dépenses communes selon ses moyens**. Une collègue de 25 ans s'étonne des cotisations « vieillesse » ? Elles servent **à payer les pensions des retraités actuels : c'est le système de retraite par répartition**. Elle aura à son tour sa retraite payée par les jeunes de demain.\n\nEnfin, ton fils français vient d'avoir 16 ans : il doit **se faire recenser à la mairie, puis participer à la Journée défense et citoyenneté** (JDC). Ce recensement lui sera demandé pour passer le permis ou le bac, et l'inscrit automatiquement sur les listes électorales à 18 ans."
+        "body": "Le 11 Novembre, à la cérémonie de la mairie, quelqu'un arrache le drapeau et le piétine ? **C'est un outrage au drapeau, puni d'une amende.**\n\nTon collègue arrivé récemment demande pourquoi il ne travaille pas le 14 juillet ? C'est la fête nationale, qui rappelle la prise de la Bastille et la fête de la Fédération.\n\nÀ ton mariage, le buste de femme au bonnet phrygien, c'est Marianne, symbole de la République. Et à la cérémonie d'accueil dans la citoyenneté, quand tout le monde se lève, c'est La Marseillaise, l'hymne national.\n\nLa CAF t'écrit en français et un ami dit que tu peux exiger ta langue maternelle ? Non : **la langue de la République et de l'administration est le français** (article 2 de la Constitution).\n\nPetite histoire : c'est François Ier qui, en 1539 à Villers-Cotterêts, a imposé le français dans les actes officiels.\n\n[[0]]\n\nUn voisin sans enfants refuse de payer pour l'école publique ? Réponds-lui avec la Déclaration de 1789 : chacun contribue aux dépenses communes selon ses moyens.\n\nUne collègue de 25 ans s'étonne des cotisations « vieillesse » ? Elles servent à payer les pensions des retraités actuels : c'est **la retraite par répartition**. Sa propre retraite sera payée par les jeunes de demain.\n\nTon fils français vient d'avoir 16 ans ? Il doit **se faire recenser à la mairie, puis participer à la Journée défense et citoyenneté** (JDC). Ce recensement lui sera demandé pour le permis ou le bac, et l'inscrit automatiquement sur les listes électorales à 18 ans.\n\n[[1]]",
+        "key": "Le français est la langue de l'administration ; à 16 ans, un jeune Français se fait recenser à la mairie.",
+        "media": [
+          {
+            "type": "image",
+            "file": "Ordonnance de Villers Cotterets August 1539.jpg",
+            "caption": "L'**ordonnance de Villers-Cotterêts** (août 1539) : François Ier impose le français dans les actes officiels.",
+            "credit": "François Ier (Archives nationales)",
+            "license": "Domaine public",
+            "alt": "Page manuscrite ancienne de l'ordonnance royale de 1539"
+          },
+          {
+            "type": "boxes",
+            "title": "Le parcours citoyen d'un jeune Français",
+            "flow": true,
+            "items": [
+              {
+                "i": "📋",
+                "t": "16 ans",
+                "lines": [
+                  "Recensement à la mairie"
+                ]
+              },
+              {
+                "i": "🎖️",
+                "t": "JDC",
+                "lines": [
+                  "Journée défense et citoyenneté"
+                ]
+              },
+              {
+                "i": "🗳️",
+                "t": "18 ans",
+                "lines": [
+                  "Inscription automatique",
+                  "sur les listes électorales"
+                ]
+              }
+            ],
+            "note": "Le recensement est demandé pour passer le permis ou le bac."
+          }
+        ]
       }
     ],
     "cards": [
       {
-        "i": "💼",
-        "k": "Agent ou élu + religion en service",
-        "v": "Interdit : neutralité, ni signe ni prière au conseil municipal"
+        "i": "🏛️",
+        "q": "Une employée de mairie peut-elle porter un voile pendant son service ?",
+        "a": "Non",
+        "x": "Les agents publics, titulaires ou contractuels, doivent rester neutres : aucun signe religieux visible pendant le service."
       },
       {
         "i": "🧕",
-        "k": "Usager + signe religieux",
-        "v": "Autorisé ; mais pas d'exigence qui perturbe le service (médecin)"
+        "q": "Peut-on aller à la préfecture en portant un foulard, une kippa ou une croix ?",
+        "a": "Oui",
+        "x": "La neutralité s'impose aux agents, pas aux usagers, qui restent libres de montrer leur religion."
+      },
+      {
+        "i": "🏥",
+        "q": "À l'hôpital public, un patient peut-il exiger un médecin de son sexe pour raison religieuse ?",
+        "a": "Non, si cela perturbe le service",
+        "x": "Un usager ne peut pas imposer une adaptation qui désorganise le service public, par exemple aux urgences."
+      },
+      {
+        "i": "🍽️",
+        "q": "La cantine d'une école publique doit-elle servir des repas conformes à la religion d'un enfant ?",
+        "a": "Non, c'est le choix de la commune",
+        "x": "Proposer ou non des menus de substitution relève de la commune, comme l'a confirmé le Conseil d'État en 2020."
       },
       {
         "i": "🎒",
-        "k": "Élève du public + religion",
-        "v": "Signe ostensible interdit (sorties aussi), cours obligatoires, cantine adaptée non due"
+        "q": "Une collégienne du public peut-elle porter un signe religieux ostensible pendant une sortie scolaire ?",
+        "a": "Non",
+        "x": "La loi de 2004 s'applique pendant tout le temps scolaire, sorties au musée comprises."
+      },
+      {
+        "i": "🏊",
+        "q": "Un parent peut-il dispenser sa fille des cours de natation pour un motif religieux ?",
+        "a": "Non",
+        "x": "Les enseignements obligatoires s'imposent à tous les élèves : on ne conteste pas un cours au nom de sa religion."
       },
       {
         "i": "🏭",
-        "k": "Entreprise privée + religion",
-        "v": "Restrictions permises si justifiées : hygiène, sécurité, prosélytisme pressant"
-      },
-      {
-        "i": "💍",
-        "k": "Mariage",
-        "v": "18 ans, libre consentement, un seul conjoint, même sexe (2013)"
-      },
-      {
-        "i": "⚖️",
-        "k": "Femme cheffe, salaire inégal, passe-droit",
-        "v": "Interdit : égalité, à travail égal salaire égal, loi pour tous"
-      },
-      {
-        "i": "🚫",
-        "k": "Insulte ou refus pour origine, orientation",
-        "v": "Délit, porter plainte ; racisme, antisémitisme, homophobie aggravent la peine"
-      },
-      {
-        "i": "🗣️",
-        "k": "Critiquer gouvernement, religion, changer de foi",
-        "v": "Libre : pas de blasphème ; insulte, menace, haine punies"
-      },
-      {
-        "i": "🎂",
-        "k": "Jeune Français de 16 ans",
-        "v": "Recensement à la mairie, puis Journée défense et citoyenneté (JDC)"
+        "q": "Une usine agroalimentaire privée peut-elle interdire tout couvre-chef, même religieux, sur la chaîne ?",
+        "a": "Oui, si c'est justifié et proportionné",
+        "x": "En entreprise privée, une restriction religieuse est légale si l'hygiène ou la sécurité l'exige vraiment."
       },
       {
         "i": "💶",
-        "k": "Impôts, cotisations retraite",
-        "v": "Chacun selon ses moyens ; répartition : paie les retraités actuels"
+        "q": "Une salariée est moins payée qu'un collègue masculin au même poste : est-ce légal ?",
+        "a": "Non, à travail égal, salaire égal",
+        "x": "L'égalité de salaire entre femmes et hommes est inscrite dans la loi depuis 1972."
+      },
+      {
+        "i": "💍",
+        "q": "Peut-on marier en France une jeune fille de 16 ans contre son gré ?",
+        "a": "Non, c'est interdit",
+        "x": "Le mariage exige 18 ans et le libre consentement des deux époux ; le mariage forcé est puni."
+      },
+      {
+        "i": "🏳️‍🌈",
+        "q": "Deux hommes peuvent-ils se marier à la mairie en France ?",
+        "a": "Oui, depuis 2013",
+        "x": "La loi du 17 mai 2013 a ouvert le mariage aux couples de même sexe."
+      },
+      {
+        "i": "🖊️",
+        "q": "Peut-on faire condamner un journal pour une caricature qui se moque d'une religion ?",
+        "a": "Non, le blasphème n'est pas une infraction",
+        "x": "On peut moquer des idées ; seuls l'injure ou l'appel à la haine contre les croyants sont punis."
+      },
+      {
+        "i": "🎂",
+        "q": "Un jeune Français vient d'avoir 16 ans : quelle démarche doit-il faire ?",
+        "a": "Se faire recenser à la mairie",
+        "x": "Le recensement mène à la Journée défense et citoyenneté (JDC) et à l'inscription électorale automatique à 18 ans."
       }
     ],
     "memo": [
-      "Guichet neutre, file d'attente libre : l'agent se tait, l'usager peut croire.",
-      "Mariage : 18 ans, un OUI libre, UN conjoint ; confisquer ses papiers est puni.",
-      "Se moquer d'une idée : permis. Insulter des personnes : puni. La haine alourdit la peine."
+      "Derrière le guichet, l'agent reste neutre ; dans la file d'attente, l'usager peut afficher sa religion.",
+      "Pour se marier, il faut avoir 18 ans, dire oui librement et n'avoir qu'un seul conjoint ; confisquer les papiers de son époux est puni.",
+      "Se moquer d'une idée est permis, insulter des personnes est puni, et la haine (racisme, antisémitisme, homophobie) alourdit la peine."
     ],
     "pieges": [
-      "Agent ≠ usager : l'agent est neutre, l'usager peut afficher sa religion.",
-      "Entreprise privée ≠ service public : restrictions seulement si justifiées et proportionnées.",
-      "Mairie ≠ préfecture : recensement à 16 ans à la mairie, puis JDC."
+      "Ne confonds pas agent et usager : l'agent doit être neutre, l'usager peut montrer sa religion.",
+      "Une entreprise privée n'est pas un service public : elle ne peut restreindre les signes religieux que pour une raison justifiée et proportionnée.",
+      "À 16 ans, le recensement se fait à la mairie, pas à la préfecture ; il est suivi de la Journée défense et citoyenneté."
     ],
     "covers": [
       "PS01",
@@ -345,6 +809,12 @@
       "PS34",
       "PS35",
       "PS36"
+    ],
+    "goals": [
+      "Qui doit être neutre et qui reste libre dans un service public",
+      "Les règles des élèves à l'école publique, même en sortie scolaire",
+      "Ce que la loi protège au travail, dans le couple et face à la haine",
+      "Les réflexes civiques : langue française, recensement, symboles"
     ]
   }
 ]

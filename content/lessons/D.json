@@ -6,38 +6,189 @@
     "sections": [
       {
         "h": "Août 1789 : la naissance d'un texte fondateur",
-        "body": "Le 14 juillet 1789, la Bastille tombe. Quelques semaines plus tard, le **26 août 1789**, les députés de l'Assemblée nationale adoptent la **Déclaration des droits de l'homme et du citoyen (DDHC)**. Leur idée est révolutionnaire : avant, les droits dépendaient de ta naissance (noblesse, clergé ou tiers état). Désormais, ils appartiennent à chaque être humain.\n\nL'article 1er claque comme un slogan : **« Les hommes naissent et demeurent libres et égaux en droits »**. C'est pour ça que la DDHC est considérée comme **le texte fondateur qui établit les droits et les devoirs de chaque citoyen**, et c'est **le texte qui affirme que tous les hommes naissent libres et égaux en droits**. Ce n'est pas un vieux document de musée : depuis 1971, le Conseil constitutionnel la fait respecter, car elle fait partie du « bloc de constitutionnalité ».\n\nCe qu'on appelle les **droits fondamentaux**, ce sont justement **les droits essentiels reconnus à toute personne, comme la liberté, l'égalité et la dignité**. Ils protègent tout le monde, Français ou étranger."
+        "body": "Le 14 juillet 1789, la Bastille tombe. Quelques semaines plus tard, le **26 août 1789**, les députés de l'Assemblée nationale adoptent la **Déclaration des droits de l'homme et du citoyen (DDHC)**.\n\n[[0]]\n\nLeur idée est révolutionnaire. Avant, tes droits dépendaient de ta naissance : noblesse, clergé ou tiers état. Désormais, ils appartiennent à chaque être humain.\n\nL'article 1er sonne comme un slogan : **« Les hommes naissent et demeurent libres et égaux en droits »**. La DDHC est donc le texte fondateur qui établit les droits et les devoirs de chaque citoyen.\n\nCe n'est pas un vieux document de musée. Depuis 1971, le Conseil constitutionnel la fait respecter, car elle fait partie du « bloc de constitutionnalité ».\n\n[[1]]\n\nLes **droits fondamentaux**, ce sont les droits essentiels reconnus à toute personne : la liberté, l'égalité, la dignité. Ils protègent tout le monde, Français ou étranger.",
+        "key": "La DDHC du 26 août 1789 est le texte fondateur : les hommes naissent libres et égaux en droits.",
+        "media": [
+          {
+            "type": "image",
+            "file": "Declaration of the Rights of Man and of the Citizen in 1789.jpg",
+            "caption": "Le tableau de Le Barbier présente la **DDHC du 26 août 1789** comme des tables de la loi gravées dans la pierre, sous l'œil de la Raison.",
+            "credit": "Jean-Jacques-François Le Barbier",
+            "license": "Domaine public",
+            "alt": "Tableau de la Déclaration des droits de l'homme et du citoyen, texte gravé sur deux tables de pierre surmontées d'un œil dans un triangle"
+          },
+          {
+            "type": "timeline",
+            "title": "Les grands textes qui protègent tes droits",
+            "items": [
+              {
+                "d": "1789",
+                "t": "**DDHC** (26 août)",
+                "x": "Les hommes naissent libres et égaux en droits"
+              },
+              {
+                "d": "1881",
+                "t": "Loi sur la liberté de la presse (29 juillet)"
+              },
+              {
+                "d": "1905",
+                "t": "Loi de séparation des Églises et de l'État",
+                "x": "Liberté de croire ou non"
+              },
+              {
+                "d": "1946",
+                "t": "Préambule de la Constitution",
+                "x": "Droit de grève"
+              },
+              {
+                "d": "1958",
+                "t": "Constitution de la Ve République",
+                "x": "République indivisible, laïque, démocratique et sociale"
+              },
+              {
+                "d": "1971",
+                "t": "Le Conseil constitutionnel fait respecter la DDHC",
+                "x": "« Bloc de constitutionnalité »"
+              },
+              {
+                "d": "2004",
+                "t": "Charte de l'environnement",
+                "x": "Intégrée à la Constitution en 2005"
+              }
+            ]
+          }
+        ]
       },
       {
         "h": "La liberté s'arrête où commence celle des autres",
-        "body": "Les révolutionnaires savaient que la liberté totale, c'est la loi du plus fort. Alors l'**article 4** de la DDHC précise : **« la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui »**. Autrement dit : **tu es libre d'agir tant que tu ne causes pas de tort aux autres**.\n\nC'est pour cette raison que l'État peut parfois restreindre un droit. Mais pas n'importe comment : il le fait **au nom de l'ordre public et de la protection des droits des autres**, et seulement par la loi. Exemple : tu peux manifester, mais pas bloquer une ambulance ; tu peux parler librement, mais pas appeler à frapper quelqu'un.\n\nMême logique pour la **liberté d'expression** (article 11 de la DDHC) : c'est **le droit d'exprimer librement tes opinions, dans les limites fixées par la loi**. Et pour sa grande sœur, la **liberté de la presse**, consacrée par la célèbre loi du 29 juillet 1881 : elle garantit **le droit de publier et d'informer librement, dans les limites fixées par la loi** (pas de diffamation, pas d'appel à la haine)."
+        "body": "Les révolutionnaires le savaient : la liberté totale, c'est la loi du plus fort. L'**article 4** de la DDHC précise donc que « la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui ».\n\nAutrement dit : **tu es libre d'agir tant que tu ne causes pas de tort aux autres**.\n\nVoilà pourquoi l'État peut parfois restreindre un droit. Il le fait **au nom de l'ordre public et de la protection des droits des autres**, et seulement par la loi.\n\nExemple : tu peux manifester, mais pas bloquer une ambulance. Tu peux parler librement, mais pas appeler à frapper quelqu'un.\n\nMême logique pour la liberté d'expression (article 11 de la DDHC). C'est le droit d'exprimer librement tes opinions, **dans les limites fixées par la loi**.\n\nSa grande sœur, la liberté de la presse, est consacrée par la célèbre loi du 29 juillet 1881. Elle garantit le droit de publier et d'informer librement, dans les limites fixées par la loi : pas de diffamation, pas d'appel à la haine.",
+        "key": "Tu es libre tant que tu ne nuis pas aux autres, et c'est la loi qui fixe les limites.",
+        "media": [
+          {
+            "type": "table",
+            "title": "Une liberté, une limite fixée par la loi",
+            "head": [
+              "Liberté",
+              "Texte",
+              "Limite"
+            ],
+            "rows": [
+              [
+                "Agir librement",
+                "Art. 4 DDHC",
+                "Ne pas nuire à autrui"
+              ],
+              [
+                "Expression",
+                "Art. 11 DDHC",
+                "Pas d'injure, de diffamation ni d'appel à la haine"
+              ],
+              [
+                "Presse",
+                "Loi du 29 juillet 1881",
+                "Pas de diffamation ni d'appel à la haine"
+              ],
+              [
+                "Manifester",
+                "Déclaration préalable",
+                "Sans violence ni casse"
+              ],
+              [
+                "Religion",
+                "Loi de 1905",
+                "Respect de l'ordre public"
+              ],
+              [
+                "Grève",
+                "Préambule de 1946",
+                "Revendications professionnelles, dans le cadre des lois"
+              ]
+            ]
+          }
+        ]
       },
       {
         "h": "Personne ne peut t'enfermer sans raison",
-        "body": "Sous l'Ancien Régime, le roi pouvait signer une « lettre de cachet » : un ordre d'enfermer quelqu'un, sans procès ni explication. Voltaire en a fait les frais : il a été embastillé deux fois. En réaction, l'article 2 de la DDHC proclame un droit appelé **la sûreté** : c'est **le droit qui protège une personne contre une arrestation arbitraire**. On ne peut être arrêté que dans les cas prévus par la loi (article 7), et l'article 66 de la Constitution confie à l'autorité judiciaire la garde de cette liberté.\n\nConcrètement aujourd'hui : **suite à une interpellation par la police, tu peux garder le silence et demander l'assistance d'un avocat**. Ces droits doivent t'être notifiés, notamment si tu es placé en garde à vue."
+        "body": "Sous l'Ancien Régime, le roi pouvait signer une « lettre de cachet ». C'était un ordre d'enfermer quelqu'un, sans procès ni explication. Voltaire en a fait les frais : il a été embastillé deux fois.\n\n[[0]]\n\n**Le savais-tu ?** En 1717, Voltaire passe près d'un an à la Bastille pour des vers moqueurs visant le Régent. Il y termine sa pièce Œdipe et, à sa sortie, adopte le nom de plume « Voltaire ».\n\nEn réaction, l'article 2 de la DDHC proclame un droit appelé **la sûreté**. C'est **le droit qui protège une personne contre une arrestation arbitraire**.\n\nOn ne peut être arrêté que dans les cas prévus par la loi (article 7 de la DDHC). L'article 66 de la Constitution confie à l'autorité judiciaire la garde de cette liberté.\n\nConcrètement aujourd'hui, **après une interpellation par la police, tu peux garder le silence et demander l'assistance d'un avocat**. Ces droits doivent t'être notifiés, notamment si tu es placé en garde à vue.",
+        "key": "La sûreté protège contre l'arrestation arbitraire ; interpellé, tu peux te taire et demander un avocat.",
+        "media": [
+          {
+            "type": "image",
+            "file": "Prise de la Bastille.jpg",
+            "caption": "La **prise de la Bastille**, le 14 juillet 1789 : cette prison du roi, où l'on enfermait sur lettre de cachet, symbolisait l'arbitraire.",
+            "credit": "Jean-Pierre Houël",
+            "license": "Domaine public",
+            "alt": "Aquarelle montrant la forteresse de la Bastille assiégée et enfumée, avec la foule au premier plan",
+            "wide": true
+          }
+        ]
       },
       {
         "h": "Croire ou non, bouger, faire grève",
-        "body": "La France est-elle un pays de croyants ? Question piège : **tous les citoyens français n'ont pas une religion**. **Chacun est libre d'avoir une religion ou de ne pas en avoir**, et d'en changer. La loi de 1905 sépare les Églises et l'État, et l'État ne demande jamais ta religion.\n\nLa **liberté de circulation** te permet de **te déplacer librement et de choisir ton lieu de résidence** : pas besoin d'autorisation pour déménager de Lille à Marseille.\n\nEt le **droit de grève** ? Il est inscrit dans le Préambule de la Constitution de 1946. Il sert à **permettre aux salariés de défendre leurs revendications professionnelles** (salaires, conditions de travail) en arrêtant collectivement le travail, sans risquer d'être licenciés pour ça."
+        "body": "La France est-elle un pays de croyants ? Question piège : **tous les citoyens français n'ont pas une religion**. Chacun est libre d'avoir une religion ou de ne pas en avoir, et d'en changer.\n\nLa loi de 1905 sépare les Églises et l'État. L'État ne te demande jamais ta religion.\n\nLa **liberté de circulation** te permet de te déplacer librement et de choisir ton lieu de résidence. Pas besoin d'autorisation pour déménager de Lille à Marseille.\n\nLe droit de grève est inscrit dans le Préambule de la Constitution de 1946. Il permet aux salariés de **défendre leurs revendications professionnelles** (salaires, conditions de travail).\n\nLes salariés arrêtent alors collectivement le travail. Ils ne risquent pas d'être licenciés pour ça.",
+        "key": "Tu es libre de croire ou non et de circuler ; la grève sert à défendre des revendications professionnelles."
       },
       {
         "h": "La dignité : la limite que personne ne franchit",
-        "body": "Certains droits ne se négocient jamais, comme la **dignité humaine**. Imagine une jeune femme arrivée en France, à qui un « employeur » prend le passeport « pour le garder en sécurité », puis qu'il fait travailler jour et nuit sans la payer. **Faire travailler une personne sans salaire en lui confisquant ses papiers** est une **atteinte à la dignité humaine** : c'est de la traite ou du travail forcé, lourdement puni."
+        "body": "Certains droits ne se négocient jamais, comme la **dignité humaine**.\n\nImagine une jeune femme arrivée en France. Un « employeur » lui prend son passeport « pour le garder en sécurité ». Puis il la fait travailler jour et nuit sans la payer.\n\n**Faire travailler une personne sans salaire en lui confisquant ses papiers** est une **atteinte à la dignité humaine**. C'est de la traite ou du travail forcé, lourdement puni.",
+        "key": "Confisquer les papiers de quelqu'un et le faire travailler sans salaire est une atteinte à la dignité humaine."
       },
       {
         "h": "La République et ses citoyens",
-        "body": "Tous ces droits s'inscrivent dans un cadre, posé par l'**article 1er de la Constitution** de 1958 : **« La France est une République indivisible, laïque, démocratique et sociale »** (retiens les 4 adjectifs).\n\nEt quand tu deviendras Français, tu seras **citoyen** : être citoyen d'un État, c'est **avoir sa nationalité, avec des droits (voter) et des devoirs (respecter les lois)**. Droits et devoirs vont ensemble : c'est tout l'esprit du « et du citoyen » dans le titre de 1789."
+        "body": "Tous ces droits s'inscrivent dans un cadre posé par l'article 1er de la Constitution de 1958 : **« La France est une République indivisible, laïque, démocratique et sociale »**. Retiens bien les 4 adjectifs.\n\n[[0]]\n\nQuand tu deviendras Français, tu seras **citoyen**. Être citoyen d'un État, c'est avoir sa nationalité, **avec des droits (voter) et des devoirs (respecter les lois)**.\n\nDroits et devoirs vont ensemble. C'est tout l'esprit du « et du citoyen » dans le titre de 1789.",
+        "key": "La République est indivisible, laïque, démocratique et sociale ; être citoyen, c'est avoir la nationalité, des droits et des devoirs.",
+        "media": [
+          {
+            "type": "boxes",
+            "title": "Article 1er de la Constitution : 4 adjectifs",
+            "flow": false,
+            "items": [
+              {
+                "i": "🧩",
+                "t": "Indivisible",
+                "lines": [
+                  "Un seul peuple",
+                  "Une même loi sur tout le territoire"
+                ]
+              },
+              {
+                "i": "⚖️",
+                "t": "Laïque",
+                "lines": [
+                  "L'État est neutre",
+                  "Libre de croire ou non (1905)"
+                ]
+              },
+              {
+                "i": "🗳️",
+                "t": "Démocratique",
+                "lines": [
+                  "Le pouvoir vient du peuple",
+                  "Il s'exprime par le vote"
+                ]
+              },
+              {
+                "i": "🤝",
+                "t": "Sociale",
+                "lines": [
+                  "Solidarité",
+                  "Protection des plus fragiles"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "memo": [
-      "26 août 89 : la DDHC arrive six semaines après la Bastille.",
-      "Constitution I-L-D-S, « Il Lit Des Sociologues » : indivisible, laïque, démocratique, sociale.",
-      "Article 4 = 4 murs : libre dedans, sans casser le mur du voisin."
+      "Le 26 août 1789, la DDHC est adoptée, six semaines après la prise de la Bastille.",
+      "Pour l'article 1er de la Constitution, retiens I-L-D-S, « Il Lit Des Sociologues » : indivisible, laïque, démocratique, sociale.",
+      "Article 4, comme 4 murs : tu es libre chez toi, tant que tu ne casses pas le mur du voisin."
     ],
     "pieges": [
-      "Sûreté ≠ sécurité : contre l'arrestation arbitraire, c'est la sûreté.",
-      "Article 1 DDHC ≠ article 1 Constitution : libres et égaux vs République indivisible.",
-      "Liberté ≠ absolue : toujours « dans les limites fixées par la loi »."
+      "Ne confonds pas sûreté et sécurité : le droit qui protège contre l'arrestation arbitraire s'appelle la sûreté.",
+      "L'article 1er de la DDHC dit « libres et égaux en droits » ; l'article 1er de la Constitution décrit la République (indivisible, laïque…).",
+      "Aucune liberté n'est absolue : la bonne réponse contient souvent « dans les limites fixées par la loi »."
     ],
     "covers": [
       "OD01",
@@ -60,54 +211,82 @@
     "cards": [
       {
         "i": "📜",
-        "k": "DDHC",
-        "v": "26 août 1789, texte fondateur des droits et devoirs"
+        "q": "Quel texte, adopté le 26 août 1789, affirme que les hommes naissent libres et égaux en droits ?",
+        "a": "La Déclaration des droits de l'homme (DDHC)",
+        "x": "C'est le texte fondateur des droits et devoirs de chaque citoyen, adopté six semaines après la prise de la Bastille."
       },
       {
-        "i": "🕊️",
-        "k": "Article 1 de la DDHC",
-        "v": "Les hommes naissent et demeurent libres et égaux en droits"
+        "i": "🚆",
+        "q": "Que permet la liberté de circulation ?",
+        "a": "Se déplacer et choisir où habiter",
+        "x": "Tu n'as besoin d'aucune autorisation pour voyager en France ou déménager dans une autre ville."
       },
       {
         "i": "🧱",
-        "k": "Article 4 de la DDHC",
-        "v": "Libre tant qu'on ne nuit pas à autrui"
+        "q": "Que signifie « la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui » ?",
+        "a": "Libre tant qu'on ne nuit pas aux autres",
+        "x": "C'est l'article 4 de la DDHC : ta liberté s'arrête là où tu causerais du tort à quelqu'un."
       },
       {
         "i": "🇫🇷",
-        "k": "Article 1 de la Constitution",
-        "v": "République indivisible, laïque, démocratique et sociale"
+        "q": "Selon l'article 1er de la Constitution, comment est la République française ?",
+        "a": "Indivisible, laïque, démocratique et sociale",
+        "x": "Le texte dit : « La France est une République indivisible, laïque, démocratique et sociale. » Astuce : I-L-D-S."
       },
       {
         "i": "🔒",
-        "k": "Contre l'arrestation arbitraire",
-        "v": "Le droit à la sûreté"
-      },
-      {
-        "i": "🗣️",
-        "k": "Liberté d'expression et de presse",
-        "v": "Libres, dans les limites fixées par la loi"
-      },
-      {
-        "i": "⚖️",
-        "k": "Pourquoi l'État restreint un droit",
-        "v": "Ordre public et protection des droits des autres"
+        "q": "Quel droit protège une personne contre une arrestation arbitraire ?",
+        "a": "Le droit à la sûreté",
+        "x": "Il est proclamé par l'article 2 de la DDHC, en réaction aux lettres de cachet du roi."
       },
       {
         "i": "👮",
-        "k": "Interpellé par la police",
-        "v": "Je peux me taire et demander un avocat"
+        "q": "Après une interpellation par la police, que peux-tu faire ?",
+        "a": "Garder le silence et demander un avocat",
+        "x": "Ces droits doivent t'être notifiés, notamment si tu es placé en garde à vue."
+      },
+      {
+        "i": "⚖️",
+        "q": "Au nom de quoi l'État peut-il restreindre un droit ?",
+        "a": "L'ordre public et les droits des autres",
+        "x": "La restriction doit être prévue par la loi : tu peux manifester, mais pas bloquer une ambulance."
+      },
+      {
+        "i": "🗣️",
+        "q": "Qu'est-ce que la liberté d'expression ?",
+        "a": "Exprimer ses opinions, dans les limites légales",
+        "x": "La loi interdit par exemple l'injure, la diffamation et l'incitation à la haine."
+      },
+      {
+        "i": "📰",
+        "q": "Que garantit la liberté de la presse ?",
+        "a": "Publier et informer librement, selon la loi",
+        "x": "Elle repose sur la loi du 29 juillet 1881, qui punit aussi la diffamation et l'appel à la haine."
+      },
+      {
+        "i": "🙏",
+        "q": "Tous les citoyens français ont-ils une religion ?",
+        "a": "Non, chacun est libre de croire ou non",
+        "x": "La loi de 1905 sépare les Églises et l'État, qui ne demande jamais ta religion."
       },
       {
         "i": "✊",
-        "k": "Droit de grève",
-        "v": "Défendre ses revendications professionnelles"
+        "q": "À quoi sert le droit de grève ?",
+        "a": "Défendre des revendications professionnelles",
+        "x": "Inscrit dans le Préambule de 1946, il permet d'arrêter collectivement le travail sans être licencié pour ça."
       },
       {
         "i": "🛂",
-        "k": "Papiers confisqués, travail sans salaire",
-        "v": "Atteinte à la dignité humaine"
+        "q": "Un employeur confisque les papiers d'une femme et la fait travailler sans salaire : qu'est-ce que c'est ?",
+        "a": "Une atteinte à la dignité humaine",
+        "x": "C'est de la traite ou du travail forcé, des infractions lourdement punies en France."
       }
+    ],
+    "goals": [
+      "Pourquoi la Déclaration de 1789 compte encore aujourd'hui",
+      "Où s'arrête ta liberté, et qui fixe ses limites",
+      "Ce qui te protège contre une arrestation arbitraire",
+      "Les 4 adjectifs de la République à connaître par cœur"
     ]
   },
   {
@@ -117,42 +296,139 @@
     "sections": [
       {
         "h": "Le devoir numéro un : respecter la loi",
-        "body": "Si tu ne dois retenir qu'un devoir, c'est celui-là : **l'un des devoirs principaux d'un citoyen français est de respecter les lois**. La loi est la même pour tous, et elle classe les infractions en trois étages, du moins grave au plus grave : la contravention (ex. stationnement gênant), le délit (ex. vol), et **le crime, l'infraction la plus grave** (meurtre, viol), jugé par la cour d'assises.\n\nSur la route aussi : **le non-respect du code de la route est une infraction sanctionnée (amende, retrait de points, voire prison)**. Et **conduire une moto sans permis est un délit puni par la loi** (jusqu'à 2 ans de prison et 15 000 € d'amende), pas une simple contravention.\n\nAutre règle de vie commune : depuis la loi Évin (1991) et le décret de 2006, on ne fume plus dans les lieux fermés et couverts accueillant du public (bureaux, gares, restaurants, bars…). **Le seul endroit de la liste où l'on est autorisé à fumer, c'est chez soi, à son domicile**.\n\nEt la France est monogame : **être marié à plusieurs personnes en même temps n'est pas légal, la polygamie est interdite en France** (c'est même un délit, et un motif de refus de naturalisation)."
+        "body": "Si tu ne dois retenir qu'un devoir, c'est celui-là : l'un des devoirs principaux d'un citoyen français est de **respecter les lois**. La loi est la même pour tous.\n\nElle classe les infractions en trois étages, du moins grave au plus grave :\n\n[[0]]\n\n- la contravention (ex. stationnement gênant) ;\n- le délit (ex. vol) ;\n- **le crime, l'infraction la plus grave** (meurtre, viol), jugé par la cour d'assises.\n\nSur la route aussi, le non-respect du code de la route est une infraction. Elle est sanctionnée par une amende, un retrait de points, voire la prison.\n\n**Conduire une moto sans permis est un délit** puni par la loi, pas une simple contravention. La peine peut aller jusqu'à 2 ans de prison et 15 000 € d'amende.\n\nAutre règle de vie commune : depuis la loi Évin (1991) et un décret de 2006, on ne fume plus dans les lieux fermés et couverts accueillant du public. Bureaux, gares, restaurants, bars : c'est non.\n\nDans la liste de l'examen, **le seul endroit où l'on peut fumer, c'est chez soi, à son domicile**.\n\nEnfin, la France est monogame. **Être marié à plusieurs personnes en même temps n'est pas légal** : la polygamie est un délit, et un motif de refus de naturalisation.",
+        "key": "Respecter les lois est le devoir principal du citoyen ; le crime est l'infraction la plus grave.",
+        "media": [
+          {
+            "type": "boxes",
+            "title": "Trois étages d'infractions, trois tribunaux",
+            "flow": true,
+            "items": [
+              {
+                "i": "🅿️",
+                "t": "Contravention",
+                "lines": [
+                  "Tribunal de police",
+                  "Ex. : stationnement gênant",
+                  "Amende"
+                ]
+              },
+              {
+                "i": "🚨",
+                "t": "Délit",
+                "lines": [
+                  "Tribunal correctionnel",
+                  "Ex. : vol, conduite sans permis",
+                  "Amende et prison possibles"
+                ]
+              },
+              {
+                "i": "⚖️",
+                "t": "Crime",
+                "lines": [
+                  "Cour d'assises (ou cour criminelle départementale)",
+                  "Ex. : meurtre, viol",
+                  "Infraction la plus grave"
+                ]
+              }
+            ],
+            "note": "Du moins grave au plus grave."
+          }
+        ]
       },
       {
         "h": "Payer et partager : le devoir de solidarité",
-        "body": "Depuis la DDHC (article 13), chacun contribue aux dépenses communes selon ses moyens. Le **devoir de solidarité**, c'est **contribuer aux charges communes et aider les personnes en difficulté** : impôts, cotisations sociales qui financent hôpitaux, retraites, chômage.\n\nPiège classique : « je gagne peu, je ne déclare rien ». Faux ! **Il est obligatoire de déclarer ses impôts chaque année, même si l'on n'est pas imposable**. Même avec le prélèvement à la source (depuis 2019), la déclaration annuelle reste obligatoire ; elle sert aussi à prouver tes revenus pour les aides sociales.\n\nLa solidarité, c'est aussi l'urgence : **il est obligatoire de porter secours à une personne en danger, si on peut le faire sans risque pour soi ou pour les autres**. Ne rien faire, c'est le délit de « non-assistance à personne en danger » (jusqu'à 5 ans de prison). Porter secours peut simplement vouloir dire appeler le 15, le 18 ou le 112."
+        "body": "Depuis la DDHC (article 13), chacun contribue aux dépenses communes selon ses moyens. Le **devoir de solidarité**, c'est contribuer aux charges communes et aider les personnes en difficulté.\n\nConcrètement, tes impôts et tes cotisations sociales financent les hôpitaux, les retraites et le chômage.\n\nPiège classique : « je gagne peu, je ne déclare rien ». Faux ! **Il est obligatoire de déclarer ses impôts chaque année, même si l'on n'est pas imposable**.\n\nLe prélèvement à la source existe depuis 2019, mais la déclaration annuelle reste obligatoire. Elle sert aussi à prouver tes revenus pour les aides sociales.\n\nLa solidarité, c'est aussi l'urgence. **Il est obligatoire de porter secours à une personne en danger, si on peut le faire sans risque** pour soi ou pour les autres.\n\nNe rien faire, c'est le délit de « non-assistance à personne en danger » (jusqu'à 5 ans de prison). Porter secours peut simplement vouloir dire appeler le 15, le 18 ou le 112.",
+        "key": "Solidarité : payer impôts et cotisations, déclarer ses revenus chaque année, porter secours sans se mettre en danger."
       },
       {
         "h": "Un jour, une lettre : tu es juré",
-        "body": "Depuis la Révolution, en France, les crimes sont jugés avec des citoyens ordinaires : les jurés, tirés au sort sur les listes électorales (il faut avoir au moins 23 ans). **Être juré d'assises est un devoir civique obligatoire**. Si tu reçois la convocation, tu dois **te présenter obligatoirement au tribunal, sauf motif grave reconnu** (maladie grave, par exemple). Refuser sans raison valable peut coûter une amende allant jusqu'à 3 750 €."
+        "body": "Depuis la Révolution, en France, les crimes sont jugés avec des citoyens ordinaires : les jurés. Ils sont tirés au sort sur les listes électorales, à partir de 23 ans.\n\n[[0]]\n\n**Être juré d'assises est un devoir civique obligatoire**. Si tu reçois la convocation, tu dois **te présenter au tribunal, sauf motif grave reconnu** (une maladie grave, par exemple).\n\nRefuser sans raison valable peut coûter une amende allant jusqu'à 3 750 €.",
+        "key": "Convoqué comme juré d'assises, tu dois y aller, sauf motif grave reconnu.",
+        "media": [
+          {
+            "type": "image",
+            "file": "Palais Thiac, Salle d'audience de la cour d'assises.jpg",
+            "caption": "La salle de la **cour d'assises** du palais de justice de Bordeaux : c'est là que des citoyens tirés au sort jugent les crimes aux côtés des magistrats.",
+            "credit": "Tiraden",
+            "license": "CC BY-SA 4.0",
+            "alt": "Salle d'audience boisée d'une cour d'assises, avec l'estrade des juges et les bancs"
+          }
+        ]
       },
       {
         "h": "Les âges qui comptent",
-        "body": "Depuis la loi du 5 juillet 1974 voulue par Valéry Giscard d'Estaing, **la majorité civile en France est à 18 ans** (avant, c'était 21 ans) : on peut voter, signer un contrat, se marier sans autorisation.\n\nLa protection de la jeunesse fixe aussi des âges : **la vente d'alcool est interdite aux moins de 18 ans** (depuis la loi de 2009 ; avant, la limite était 16 ans pour certaines boissons).\n\nEt à l'ère d'Internet, une loi du 7 juillet 2023 a fixé une **majorité numérique à 15 ans** : en dessous, l'inscription sur un réseau social demande l'accord d'un parent. Ça va avec la **citoyenneté numérique** : **utiliser Internet de manière responsable, en respectant la loi et les autres** (pas de harcèlement, pas de fausses accusations)."
+        "body": "La loi du 5 juillet 1974, voulue par Valéry Giscard d'Estaing, fixe **la majorité civile à 18 ans** (avant, c'était 21 ans). À 18 ans, on peut voter, signer un contrat et se marier sans autorisation.\n\nPour protéger la jeunesse, **la vente d'alcool est interdite aux moins de 18 ans**. C'est la règle depuis une loi de 2009 ; avant, la limite était 16 ans pour certaines boissons.\n\nÀ l'ère d'Internet, une loi du 7 juillet 2023 a fixé une **majorité numérique à 15 ans**. En dessous, l'inscription sur un réseau social demande l'accord d'un parent.\n\nCela va avec la **citoyenneté numérique** : utiliser Internet de manière responsable, en respectant la loi et les autres. Donc pas de harcèlement, pas de fausses accusations.",
+        "key": "18 ans pour la majorité civile et l'achat d'alcool, 15 ans pour la majorité numérique.",
+        "media": [
+          {
+            "type": "table",
+            "title": "Les âges à retenir",
+            "head": [
+              "Âge",
+              "Ce qui change",
+              "Depuis"
+            ],
+            "rows": [
+              [
+                "15 ans",
+                "Majorité numérique : réseau social sans accord parental",
+                "Loi du 7 juillet 2023"
+              ],
+              [
+                "18 ans",
+                "Majorité civile : voter, signer un contrat, se marier",
+                "Loi du 5 juillet 1974"
+              ],
+              [
+                "18 ans",
+                "Achat d'alcool autorisé",
+                "Loi de 2009"
+              ],
+              [
+                "23 ans",
+                "Peut être tiré au sort comme juré d'assises",
+                "—"
+              ]
+            ]
+          }
+        ]
       },
       {
         "h": "Parler librement… mais pas tout dire",
-        "body": "La liberté d'expression a des limites posées notamment par la loi de 1881 : **on peut limiter la liberté d'expression pour sanctionner l'injure, la diffamation ou l'incitation à la haine**. Critiquer une idée, oui ; traiter quelqu'un de voleur sans preuve ou appeler à la haine contre un groupe, non."
+        "body": "La liberté d'expression a des limites, posées notamment par la loi de 1881. **On peut la limiter pour sanctionner l'injure, la diffamation ou l'incitation à la haine**.\n\nCritiquer une idée, oui. Traiter quelqu'un de voleur sans preuve ou appeler à la haine contre un groupe, non.",
+        "key": "On peut limiter la liberté d'expression pour sanctionner l'injure, la diffamation ou l'incitation à la haine."
       },
       {
         "h": "Quand le juge retire des droits",
-        "body": "Certaines condamnations entraînent une peine particulière : la **privation des droits civils et politiques** (jusqu'à 5 ans pour un délit, 10 ans pour un crime). Logique : **la fraude électorale** fait partie des délits qui peuvent conduire un juge à prononcer cette privation. Celui qui a triché avec le vote perd le droit de voter.\n\nSi une personne est privée de ses droits civils et politiques pendant 5 ans, alors **pendant 5 ans, elle ne peut pas voter ni se présenter à une élection** (ni être jurée)."
+        "body": "Certaines condamnations entraînent une peine particulière : la **privation des droits civils et politiques**. Elle dure jusqu'à 5 ans pour un délit, et 10 ans pour un crime.\n\n**La fraude électorale** fait partie des délits qui peuvent y conduire. C'est logique : celui qui a triché avec le vote perd le droit de voter.\n\nUne personne privée de ces droits pendant 5 ans **ne peut ni voter ni se présenter à une élection** pendant ces 5 ans. Elle ne peut pas non plus être jurée.",
+        "key": "La fraude électorale peut priver de ses droits civiques : on ne peut alors ni voter ni être candidat."
       },
       {
         "h": "Une identité… et une mémoire",
-        "body": "**Pour obtenir une carte d'identité, il faut être de nationalité française** : c'est le document des Français (un étranger, lui, a un titre de séjour). Le jour où tu seras naturalisé, tu pourras la demander.\n\nEnfin, être citoyen, c'est porter l'histoire du pays. Le **devoir de mémoire**, c'est **se souvenir des événements tragiques du passé et honorer leurs victimes** : la Shoah, les guerres mondiales, l'esclavage. Les cérémonies du 11 novembre et du 8 mai en font partie."
+        "body": "**Pour obtenir une carte d'identité, il faut être de nationalité française**. C'est le document des Français ; un étranger, lui, a un titre de séjour. Le jour où tu seras naturalisé, tu pourras la demander.\n\nÊtre citoyen, c'est aussi porter l'histoire du pays. Le **devoir de mémoire**, c'est se souvenir des événements tragiques du passé et honorer leurs victimes.\n\nOn pense à la Shoah, aux guerres mondiales, à l'esclavage. Les cérémonies du 11 novembre et du 8 mai en font partie.\n\n[[0]]\n\n**Le savais-tu ?** La flamme de la tombe du Soldat inconnu est ravivée chaque soir, sans interruption depuis le 11 novembre 1923, même pendant l'Occupation.",
+        "key": "La carte d'identité est réservée aux Français ; le devoir de mémoire honore les victimes du passé.",
+        "media": [
+          {
+            "type": "image",
+            "file": "Tombe du Soldat inconnu.jpg",
+            "caption": "La **tombe du Soldat inconnu**, sous l'Arc de triomphe à Paris : chaque 11 novembre, la Nation y honore les morts de la Grande Guerre.",
+            "credit": "AlfvanBeem",
+            "license": "CC0",
+            "alt": "Dalle de la tombe du Soldat inconnu fleurie, avec la flamme, sous l'Arc de triomphe"
+          }
+        ]
       }
     ],
     "memo": [
-      "15 / 18 / 23 : réseaux sociaux, majorité et alcool, juré d'assises.",
-      "C-D-C, « Ça Dérape Complètement » : contravention < délit < crime.",
-      "Pas imposable ≠ pas déclarable : on déclare toujours ses revenus."
+      "Trois âges à retenir : 15 ans pour les réseaux sociaux, 18 ans pour la majorité et l'alcool, 23 ans pour être juré.",
+      "Du moins grave au plus grave : contravention, délit, crime. Astuce C-D-C : « Ça Dérape Complètement ».",
+      "Ne pas être imposable ne dispense pas de déclarer : on déclare ses revenus chaque année."
     ],
     "pieges": [
-      "Majorité numérique ≠ civile : 15 ans pour les réseaux, 18 ans sinon.",
-      "Délit ≠ contravention : conduire sans permis est un délit.",
-      "Juré obligatoire ≠ volontaire : seul un motif grave reconnu dispense."
+      "Ne confonds pas la majorité numérique (15 ans, pour les réseaux sociaux) et la majorité civile (18 ans).",
+      "Conduire sans permis n'est pas une simple contravention : c'est un délit.",
+      "Être juré n'est pas volontaire : c'est obligatoire, et seul un motif grave reconnu permet d'être dispensé."
     ],
     "covers": [
       "OD17",
@@ -178,55 +454,83 @@
     ],
     "cards": [
       {
-        "i": "🎂",
-        "k": "Majorités et alcool",
-        "v": "Civile 18 ans, numérique 15 ans, alcool interdit avant 18 ans"
+        "i": "🪪",
+        "q": "Quelle condition faut-il remplir pour obtenir une carte d'identité française ?",
+        "a": "Être de nationalité française",
+        "x": "Un étranger a un titre de séjour ; après la naturalisation, on peut demander sa carte d'identité."
       },
       {
         "i": "🪜",
-        "k": "Gravité des infractions",
-        "v": "Contravention < délit < crime (le plus grave)"
+        "q": "Quelle est l'infraction la plus grave en droit français ?",
+        "a": "Le crime",
+        "x": "Du moins grave au plus grave : contravention, délit, crime. Le crime est jugé par la cour d'assises."
       },
       {
         "i": "🏍️",
-        "k": "Moto sans permis",
-        "v": "Un délit puni par la loi"
+        "q": "En France, conduire une moto sans permis est-il une simple contravention ?",
+        "a": "Non, c'est un délit puni par la loi",
+        "x": "La peine peut aller jusqu'à 2 ans de prison et 15 000 € d'amende."
       },
       {
         "i": "🧾",
-        "k": "Déclarer ses revenus",
-        "v": "Chaque année, même si on n'est pas imposable"
-      },
-      {
-        "i": "🏛️",
-        "k": "Convoqué comme juré d'assises",
-        "v": "Obligatoire : j'y vais, sauf motif grave reconnu"
+        "q": "Doit-on déclarer ses revenus chaque année si l'on n'est pas imposable ?",
+        "a": "Oui, c'est obligatoire chaque année",
+        "x": "Même avec le prélèvement à la source, la déclaration reste obligatoire et sert aussi pour les aides sociales."
       },
       {
         "i": "🆘",
-        "k": "Personne en danger",
-        "v": "Porter secours, si c'est sans risque pour soi ou autrui"
+        "q": "Est-il obligatoire de porter secours à une personne en danger ?",
+        "a": "Oui, si c'est sans risque pour soi",
+        "x": "Ne rien faire est le délit de non-assistance ; appeler le 15, le 18 ou le 112 peut suffire."
       },
       {
-        "i": "🗳️",
-        "k": "Fraude électorale",
-        "v": "Privation des droits civiques : ni voter ni être élu"
+        "i": "🏛️",
+        "q": "Tu es tiré au sort pour être juré d'assises : peux-tu refuser ?",
+        "a": "Non, sauf motif grave reconnu",
+        "x": "Être juré est un devoir civique obligatoire ; un refus injustifié coûte jusqu'à 3 750 € d'amende."
+      },
+      {
+        "i": "🎂",
+        "q": "Quel est l'âge de la majorité civile en France ?",
+        "a": "18 ans",
+        "x": "Depuis la loi de 1974 (avant, c'était 21 ans) : on peut voter, signer un contrat, se marier."
+      },
+      {
+        "i": "📱",
+        "q": "À quel âge est fixée la majorité numérique en France ?",
+        "a": "15 ans",
+        "x": "Avant 15 ans, s'inscrire sur un réseau social demande l'accord d'un parent (loi de 2023)."
+      },
+      {
+        "i": "🍷",
+        "q": "En France, la vente d'alcool est interdite aux personnes de moins de quel âge ?",
+        "a": "18 ans",
+        "x": "Depuis une loi de 2009, la vente d'alcool est interdite à tous les mineurs."
       },
       {
         "i": "🚬",
-        "k": "Où peut-on fumer ?",
-        "v": "Chez soi, à son domicile"
+        "q": "Où est-on autorisé à fumer : au bureau, à la gare, au restaurant ou chez soi ?",
+        "a": "Chez soi, à son domicile",
+        "x": "Fumer est interdit dans les lieux fermés accueillant du public (loi Évin, décret de 2006)."
       },
       {
         "i": "💍",
-        "k": "Marié à plusieurs personnes",
-        "v": "Interdit : la polygamie est illégale en France"
+        "q": "Est-il légal d'être marié à plusieurs personnes en même temps en France ?",
+        "a": "Non, la polygamie est interdite",
+        "x": "C'est un délit en France, et un motif de refus de naturalisation."
       },
       {
-        "i": "🤝",
-        "k": "Solidarité et mémoire",
-        "v": "Contribuer et aider ; se souvenir et honorer les victimes"
+        "i": "🗳️",
+        "q": "Quel délit peut conduire un juge à priver quelqu'un de ses droits civils et politiques ?",
+        "a": "La fraude électorale",
+        "x": "Privé de ces droits, on ne peut ni voter ni se présenter à une élection pendant la durée fixée."
       }
+    ],
+    "goals": [
+      "Les trois niveaux d'infractions et le tribunal de chacun",
+      "Pourquoi déclarer ses revenus même sans payer d'impôt",
+      "Ce qui arrive quand tu es tiré au sort comme juré",
+      "Les âges clés : 15, 18 et 23 ans"
     ]
   },
   {
@@ -236,42 +540,179 @@
     "sections": [
       {
         "h": "La règle d'or et les numéros d'urgence",
-        "body": "Retiens d'abord une règle de décision : **face à une injustice, tu ne te fais jamais justice toi-même : tu alertes, tu signales, tu portes plainte**. Et quand il y a un danger immédiat, tu appelles. Les numéros :\n\n- **17** : police secours. Tu entends ton voisin frapper sa femme et elle crie à l'aide ? **J'appelle le 17**, tout de suite.\n- **15** (SAMU), **18** (pompiers), **112** (numéro d'urgence européen). Témoin d'un accident de la route avec un blessé ? **Alerter les secours (15, 18 ou 112) et protéger la zone** (feux de détresse, gilet, triangle) pour éviter un sur-accident. C'est le réflexe des secouristes : Protéger, Alerter, Secourir.\n- **119** : enfance en danger. Un enfant de ton immeuble pleure, crie et porte régulièrement des marques de coups ? **J'appelle le 119 (enfance en danger)**. Ce numéro gratuit, ouvert jour et nuit, n'apparaît pas sur les factures.\n- **3919** : violences faites aux femmes. Une amie te dit que son mari ne la frappe pas mais l'insulte, la menace, lit ses messages et l'empêche de voir sa famille ? **Ce sont des violences psychologiques, punies par la loi : elle peut appeler le 3919 et porter plainte**. Le contrôle et l'isolement sont des violences, même sans coups."
+        "body": "Retiens d'abord une règle de décision : **face à une injustice, tu ne te fais jamais justice toi-même**. Tu alertes, tu signales, tu portes plainte.\n\nQuand il y a un danger immédiat, tu appelles. Voici les numéros :\n\n[[0]]\n\nTu entends ton voisin frapper sa femme et elle crie à l'aide ? **J'appelle le 17**, tout de suite.\n\nTémoin d'un accident de la route avec un blessé ? Tu **alertes les secours (15, 18 ou 112) et tu protèges la zone** (feux de détresse, gilet, triangle) pour éviter un sur-accident. C'est le réflexe des secouristes : Protéger, Alerter, Secourir.\n\n[[1]]\n\n**Le savais-tu ?** Le 112 a été adopté par les pays européens en 1991 : le même numéro gratuit fonctionne aujourd'hui dans tous les pays de l'Union européenne.\n\nUn enfant de ton immeuble pleure, crie et porte régulièrement des marques de coups ? **J'appelle le 119** (enfance en danger). Ce numéro est gratuit, ouvert jour et nuit, et n'apparaît pas sur les factures.\n\nUne amie te dit que son mari ne la frappe pas, mais qu'il l'insulte, la menace, lit ses messages et l'empêche de voir sa famille ? Ce sont des **violences psychologiques, punies par la loi**.\n\nElle peut appeler le 3919 et porter plainte. Le contrôle et l'isolement sont des violences, même sans coups.",
+        "key": "Ne te fais jamais justice toi-même : 17 police, 15 SAMU, 18 pompiers, 112 Europe, 119 enfants, 3919 femmes.",
+        "media": [
+          {
+            "type": "table",
+            "title": "Les numéros d'urgence (gratuits, 24 h/24)",
+            "head": [
+              "Numéro",
+              "Pour qui ?",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "**15**",
+                "SAMU : urgence médicale",
+                "Malaise, blessé grave"
+              ],
+              [
+                "**17**",
+                "Police secours",
+                "Un voisin frappe sa femme"
+              ],
+              [
+                "**18**",
+                "Pompiers",
+                "Incendie, accident"
+              ],
+              [
+                "**112**",
+                "Numéro d'urgence européen",
+                "Partout dans l'Union européenne"
+              ],
+              [
+                "**119**",
+                "Enfance en danger",
+                "Enfant battu ou maltraité"
+              ],
+              [
+                "**3919**",
+                "Violences faites aux femmes",
+                "Violences conjugales, même sans coups"
+              ]
+            ]
+          },
+          {
+            "type": "boxes",
+            "title": "Face à un accident : le réflexe P-A-S",
+            "flow": true,
+            "items": [
+              {
+                "i": "🦺",
+                "t": "Protéger",
+                "lines": [
+                  "Feux de détresse, gilet, triangle",
+                  "Éviter le sur-accident"
+                ]
+              },
+              {
+                "i": "📞",
+                "t": "Alerter",
+                "lines": [
+                  "15, 18 ou 112"
+                ]
+              },
+              {
+                "i": "🩹",
+                "t": "Secourir",
+                "lines": [
+                  "Sans te mettre en danger"
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "h": "Au travail : tes protections",
-        "body": "Les prud'hommes existent depuis 1806 : Napoléon les a créés à Lyon pour régler les conflits entre fabricants et ouvriers de la soie. Aujourd'hui encore, si **ton employeur te paie moins que le SMIC pour un temps plein**, tu peux **contacter l'inspection du travail ou saisir le conseil de prud'hommes**.\n\nUn ami te propose de bosser « au noir », sans contrat ni déclaration ? **C'est du travail dissimulé, illégal, et tu n'as aucune protection sociale** : rien en cas d'accident, pas de droits à la retraite ni au chômage.\n\nTes collègues font grève pour une hausse de salaire et le patron menace de licencier tous les grévistes ? Il **n'en a pas le droit : faire grève est un droit garanti par la Constitution** (Préambule de 1946).\n\nUn employeur refuse une candidate parce qu'elle est **enceinte** ? **C'est une discrimination interdite et punie**.\n\nEt deux formes de harcèlement à distinguer :\n- Propos et gestes à connotation sexuelle répétés d'un chef envers une collègue : **c'est du harcèlement sexuel, puni par la loi : elle peut alerter l'employeur et porter plainte**.\n- Un chef qui t'humilie devant les collègues et te donne des tâches impossibles, au point d'abîmer ta santé : **c'est du harcèlement moral, puni par la loi** (depuis 2002)."
+        "body": "Les prud'hommes existent depuis 1806. Napoléon les a créés à Lyon pour régler les conflits entre fabricants et ouvriers de la soie.\n\nAujourd'hui encore, si ton employeur te paie moins que le SMIC pour un temps plein, tu peux **contacter l'inspection du travail ou saisir le conseil de prud'hommes**.\n\n[[0]]\n\nUn ami te propose de travailler « au noir », sans contrat ni déclaration ? C'est du **travail dissimulé**, illégal. Tu n'as alors aucune protection sociale : rien en cas d'accident, pas de droits à la retraite ni au chômage.\n\nTes collègues font grève pour une hausse de salaire et le patron menace de licencier tous les grévistes ? Il n'en a pas le droit : **faire grève est un droit garanti par la Constitution** (Préambule de 1946).\n\nUn employeur refuse une candidate parce qu'elle est enceinte ? C'est une **discrimination interdite et punie**.\n\nDeux formes de harcèlement à distinguer, toutes deux punies par la loi :\n\n- Harcèlement sexuel : un chef tient envers une collègue des propos et gestes à connotation sexuelle répétés. Elle peut alerter l'employeur et porter plainte.\n- Harcèlement moral (puni depuis 2002) : un chef t'humilie devant les collègues et te donne des tâches impossibles, au point d'abîmer ta santé.",
+        "key": "Au travail, le SMIC, la déclaration, la grève et l'égalité sont protégés ; le harcèlement sexuel ou moral est puni.",
+        "media": [
+          {
+            "type": "image",
+            "file": "Rennes - conseil de Prud'hommes 20230521.jpg",
+            "caption": "Le conseil de prud'hommes de Rennes : on y règle les **conflits entre salariés et employeurs**, par exemple un salaire inférieur au SMIC.",
+            "credit": "Pymouss",
+            "license": "CC BY-SA 4.0",
+            "alt": "Façade du conseil de prud'hommes de Rennes, à l'angle d'une rue"
+          }
+        ]
       },
       {
         "h": "Discrimination, vie privée, réputation",
-        "body": "Un propriétaire refuse de te louer un appartement **à cause de ton nom étranger** ? **Tu peux saisir le Défenseur des droits ou porter plainte : c'est une discrimination**. Le Défenseur des droits est une autorité indépendante et gratuite, créée en 2011.\n\nTon voisin **filme l'intérieur de ton appartement** par la fenêtre et diffuse la vidéo ? **C'est une atteinte à la vie privée, punie par le Code pénal**.\n\nTu es furieux et veux écrire sur un réseau social que ton voisin est un voleur, sans aucune preuve ? Tu risques **des poursuites pour diffamation** (accuser quelqu'un d'un fait qui porte atteinte à son honneur).\n\nUn homme de l'immeuble vient d'être arrêté et les voisins veulent le dire « coupable » en ligne ? Stop : **il est présumé innocent tant qu'un tribunal ne l'a pas déclaré coupable** (article 9 de la DDHC).\n\nSur Internet, la foule ne protège pas. Si des dizaines de personnes publient **chacune un seul message moqueur** contre une collègue, l'argument « un seul message ne peut pas être puni » est faux : **ce cyberharcèlement collectif est puni** (loi de 2018 sur le harcèlement « en meute »). De même, si ton fils de 12 ans est insulté et humilié chaque jour au collège, sache que **le harcèlement scolaire est un délit** (loi de 2022)."
+        "body": "Un propriétaire refuse de te louer un appartement à cause de ton nom étranger ? C'est une discrimination : tu peux **saisir le Défenseur des droits ou porter plainte**.\n\nLe Défenseur des droits est une autorité indépendante et gratuite, créée en 2011.\n\nTon voisin filme l'intérieur de ton appartement par la fenêtre et diffuse la vidéo ? C'est une **atteinte à la vie privée**, punie par le Code pénal.\n\nTu es furieux et veux écrire sur un réseau social que ton voisin est un voleur, sans aucune preuve ? Tu risques des poursuites pour **diffamation** : c'est accuser quelqu'un d'un fait qui porte atteinte à son honneur.\n\nUn homme de l'immeuble vient d'être arrêté et les voisins veulent le dire « coupable » en ligne ? Stop : il est **présumé innocent** tant qu'un tribunal ne l'a pas déclaré coupable (article 9 de la DDHC).\n\nSur Internet, la foule ne protège pas. Si des dizaines de personnes publient chacune un seul message moqueur contre une collègue, ce **cyberharcèlement collectif est puni** (loi de 2018 sur le harcèlement « en meute »).\n\nL'argument « un seul message ne peut pas être puni » est donc faux.\n\nDe même, si ton fils de 12 ans est insulté et humilié chaque jour au collège, sache que le harcèlement scolaire est un délit (loi de 2022).",
+        "key": "Discrimination, atteinte à la vie privée, diffamation et harcèlement, même en ligne ou en groupe, sont punis."
       },
       {
         "h": "La famille : protéger les enfants",
-        "body": "Ton beau-frère trouve normal de gifler ses enfants « pour les éduquer » ? Depuis la loi du 10 juillet 2019, **c'est interdit : l'autorité parentale s'exerce sans violences physiques ou psychologiques**.\n\nUne famille prévoit de faire **exciser** sa fille de 8 ans pendant les vacances dans son pays d'origine, où ce n'est pas interdit ? La loi française est claire : **c'est un crime puni en France, même si l'excision est faite à l'étranger** (dès lors que l'enfant vit en France). On peut alerter le 119.\n\nTu veux partir 3 mois à l'étranger pendant l'année scolaire avec ton enfant de 8 ans, sans solution d'instruction ? **Non : l'instruction est obligatoire (de 3 à 16 ans) et les absences injustifiées sont signalées**."
+        "body": "Ton beau-frère trouve normal de gifler ses enfants « pour les éduquer » ? Depuis la loi du 10 juillet 2019, c'est interdit : **l'autorité parentale s'exerce sans violences physiques ou psychologiques**.\n\nUne famille prévoit de faire exciser sa fille de 8 ans pendant les vacances, dans son pays d'origine où ce n'est pas interdit ? La loi française est claire.\n\nL'excision est **un crime puni en France, même si elle est faite à l'étranger**, dès lors que l'enfant vit en France. On peut alerter le 119.\n\nTu veux partir 3 mois à l'étranger pendant l'année scolaire avec ton enfant de 8 ans, sans solution d'instruction ? Non : **l'instruction est obligatoire (de 3 à 16 ans)** et les absences injustifiées sont signalées.",
+        "key": "Ni gifles ni excision, même à l'étranger ; l'instruction des enfants est obligatoire de 3 à 16 ans."
       },
       {
         "h": "Citoyen : voter, juger, manifester",
-        "body": "Tu deviens Français et tu veux voter ? Vérifie **que tu es bien inscrit sur les listes électorales de ta commune** (les nouveaux naturalisés sont en principe inscrits d'office, mais une vérification en ligne sur service-public.fr évite les mauvaises surprises).\n\nLe jour du vote, tu seras en déplacement pour le travail ? **Donne procuration à un autre électeur**. Et si ton conjoint veut entrer avec toi dans l'isoloir pour « vérifier » ? **Non : le vote est personnel et secret**. L'isoloir existe en France depuis 1913, justement pour qu'on ne puisse ni acheter ni contrôler ton vote.\n\nTu reçois une convocation pour être juré d'assises ? **Je m'y rends : c'est une obligation civique pour les citoyens tirés au sort**.\n\nUne association veut organiser une manifestation dans la rue ? Elle doit **déclarer la manifestation à l'avance en mairie ou en préfecture** (au moins 3 jours francs avant). Et pendant une manifestation déclarée, si un participant casse la vitrine d'un magasin, il risque **des poursuites pénales pour dégradation** : le droit de manifester ne couvre jamais la casse."
+        "body": "Tu deviens Français et tu veux voter ? Vérifie que tu es bien **inscrit sur les listes électorales de ta commune**. Les nouveaux naturalisés sont en principe inscrits d'office, mais une vérification en ligne sur service-public.fr évite les mauvaises surprises.\n\nLe jour du vote, tu seras en déplacement pour le travail ? **Donne procuration à un autre électeur**.\n\nTon conjoint veut entrer avec toi dans l'isoloir pour « vérifier » ? Non : **le vote est personnel et secret**. L'isoloir existe en France depuis 1913, justement pour qu'on ne puisse ni acheter ni contrôler ton vote.\n\n[[0]]\n\nTu reçois une convocation pour être juré d'assises ? Tu t'y rends : c'est une obligation civique pour les citoyens tirés au sort.\n\nUne association veut organiser une manifestation dans la rue ? Elle doit la **déclarer à l'avance en mairie ou en préfecture**, au moins 3 jours francs avant.\n\nPendant une manifestation déclarée, un participant casse la vitrine d'un magasin ? Il risque des poursuites pénales pour dégradation : le droit de manifester ne couvre jamais la casse.",
+        "key": "Vérifie ton inscription, vote seul ou par procuration, va au jury d'assises, déclare une manifestation à l'avance.",
+        "media": [
+          {
+            "type": "image",
+            "file": "Bureau de vote de Saint-Lô - Premier tour des élections présidentielles 2022.jpg",
+            "caption": "Un bureau de vote en 2022 : la table des bulletins, les **isoloirs** et l'urne transparente. Dans l'isoloir, tu es seul : le vote est personnel et secret.",
+            "credit": "Xfigpower",
+            "license": "CC BY-SA 3.0",
+            "alt": "Bureau de vote avec des isoloirs à rideaux, une table de bulletins et une urne transparente"
+          }
+        ]
       },
       {
         "h": "Police et justice : ce qu'il faut savoir",
-        "body": "Ton frère est placé en garde à vue ? Il a le droit d'**être assisté par un avocat** (et aussi de se taire, de faire prévenir un proche, de voir un médecin).\n\nTon ami français est contrôlé dans la rue sans aucun papier ? Porter sa carte d'identité n'est pas obligatoire en France, mais **il doit justifier de son identité par tout moyen (témoin, autre document…), sinon il peut être retenu jusqu'à 4 heures pour vérification**.\n\nLes trois étages des infractions, avec leur tribunal :\n- **contravention** → tribunal de police. Voiture garée sur un passage piéton ? **C'est une contravention**. Le tapage nocturne aussi.\n- **délit** → **tribunal correctionnel**. Un homme qui vole un téléphone dans un magasin sera jugé par **le tribunal correctionnel, car le vol est un délit**.\n- **crime** → cour d'assises (ou cour criminelle départementale)."
+        "body": "Ton frère est placé en garde à vue ? Il a le droit d'**être assisté par un avocat**. Il peut aussi se taire, faire prévenir un proche et voir un médecin.\n\n[[0]]\n\nTon ami français est contrôlé dans la rue sans aucun papier ? Porter sa carte d'identité n'est pas obligatoire en France.\n\nMais **il doit justifier de son identité par tout moyen** (témoin, autre document…). Sinon, il peut être retenu **jusqu'à 4 heures** pour vérification.\n\nLes trois étages des infractions, chacun avec son tribunal :\n\n- Contravention → tribunal de police. Exemples : une voiture garée sur un passage piéton, le tapage nocturne.\n- Délit → tribunal correctionnel. Exemple : **voler un téléphone dans un magasin est un délit**.\n- Crime → cour d'assises (ou cour criminelle départementale).",
+        "key": "Garde à vue : droit à un avocat. Sans papiers : 4 heures maximum. Vol : un délit.",
+        "media": [
+          {
+            "type": "boxes",
+            "title": "En garde à vue, tu as le droit de…",
+            "flow": false,
+            "items": [
+              {
+                "i": "⚖️",
+                "t": "Avocat",
+                "lines": [
+                  "Être assisté par un avocat"
+                ]
+              },
+              {
+                "i": "🤐",
+                "t": "Silence",
+                "lines": [
+                  "Garder le silence"
+                ]
+              },
+              {
+                "i": "📞",
+                "t": "Proche",
+                "lines": [
+                  "Faire prévenir un proche"
+                ]
+              },
+              {
+                "i": "🩺",
+                "t": "Médecin",
+                "lines": [
+                  "Être examiné par un médecin"
+                ]
+              }
+            ],
+            "note": "Ces droits doivent t'être notifiés dès le début de la garde à vue."
+          }
+        ]
       },
       {
         "h": "La vie de tous les jours : impôts, route, voisinage",
-        "body": "Tu as travaillé quelques mois avec un petit salaire et tu penses ne pas être imposable ? **Tu dois déclarer tes revenus : c'est obligatoire même si tu n'es pas imposable**.\n\nTon voisin touche le RSA, a retrouvé un emploi et ne le déclare pas à la CAF ? Il risque **de rembourser l'aide et d'être sanctionné pour fraude**.\n\nTu viens d'acheter une voiture d'occasion et veux rouler quelques jours avant de l'assurer ? **Non : l'assurance est obligatoire pour circuler** (au minimum la responsabilité civile, depuis 1958).\n\nTu hésites à reprendre le volant après un repas, avec ton permis depuis 10 ans ? Le taux maximal est **0,5 g d'alcool par litre de sang** (0,2 g pour les jeunes conducteurs en permis probatoire).\n\nUn collègue affirme que le cannabis est légal pour un usage personnel ? **Non : l'usage de stupéfiants est un délit** en France (amende forfaitaire de 200 €, voire plus).\n\nChaque samedi, ton voisin met la musique à fond jusqu'à 3 h du matin ? **Parle-lui d'abord, puis appelle la police si ça continue : le tapage nocturne est puni d'une amende**.\n\nTu veux te débarrasser d'un vieux matelas en le laissant sur le trottoir ? **C'est un dépôt sauvage, puni d'une amende** : il faut l'apporter en déchetterie ou demander le ramassage des encombrants.\n\nTu trouves un portefeuille avec des papiers d'identité ? **Je le dépose au commissariat, à la gendarmerie ou au service des objets trouvés**."
+        "body": "Tu as travaillé quelques mois avec un petit salaire et tu penses ne pas être imposable ? **Tu dois déclarer tes revenus : c'est obligatoire même si tu n'es pas imposable**.\n\nTon voisin touche le RSA, a retrouvé un emploi et ne le déclare pas à la CAF ? Il risque de rembourser l'aide et d'être sanctionné pour fraude.\n\nTu viens d'acheter une voiture d'occasion et veux rouler quelques jours avant de l'assurer ? Non : **l'assurance est obligatoire pour circuler**. Il faut au minimum la responsabilité civile, obligatoire depuis 1958.\n\nTu hésites à reprendre le volant après un repas, avec ton permis depuis 10 ans ? Le taux maximal est **0,5 g d'alcool par litre de sang**. Pour un jeune conducteur en permis probatoire, c'est 0,2 g.\n\nUn collègue affirme que le cannabis est légal pour un usage personnel ? Non : **l'usage de stupéfiants est un délit** en France. Il est puni d'une amende forfaitaire de 200 €, voire plus.\n\nChaque samedi, ton voisin met la musique à fond jusqu'à 3 h du matin ? Parle-lui d'abord, puis appelle la police si ça continue : le tapage nocturne est puni d'une amende.\n\nTu veux te débarrasser d'un vieux matelas en le laissant sur le trottoir ? C'est un dépôt sauvage, puni d'une amende. Il faut l'apporter en déchetterie ou demander le ramassage des encombrants.\n\nTu trouves un portefeuille avec des papiers d'identité ? Dépose-le au commissariat, à la gendarmerie ou au service des objets trouvés.",
+        "key": "Déclare tes revenus, assure ta voiture, respecte 0,5 g/L ; drogue, tapage et dépôt sauvage sont punis."
       }
     ],
     "memo": [
-      "Je ne me fais pas justice : j'alerte, je signale, je porte plainte.",
-      "119 le plus court pour les petits, 3919 le plus long pour les adultes.",
-      "Alcool au volant : 0,5 g/L confirmé, 0,2 g/L jeune permis."
+      "Je ne me fais jamais justice moi-même : j'alerte, je signale ou je porte plainte.",
+      "Le 119, numéro le plus court, protège les petits ; le 3919, numéro le plus long, aide les femmes victimes de violences.",
+      "Au volant, le taux maximal d'alcool est de 0,5 g par litre de sang, et de 0,2 g pour un jeune permis."
     ],
     "pieges": [
-      "17 ≠ 119 ≠ 3919 : police, enfant en danger, femmes victimes.",
-      "Vol ≠ stationnement : vol = délit (correctionnel), passage piéton = contravention.",
-      "Contrôle d'identité ≠ garde à vue : 4 heures max, pas 24 h."
+      "Ne mélange pas les numéros : 17 pour la police, 119 pour un enfant en danger, 3919 pour les femmes victimes.",
+      "Un vol est un délit jugé au tribunal correctionnel ; se garer sur un passage piéton n'est qu'une contravention.",
+      "Un contrôle d'identité n'est pas une garde à vue : la retenue dure 4 heures maximum, pas 24 heures."
     ],
     "covers": [
       "DS01",
@@ -314,55 +755,83 @@
     ],
     "cards": [
       {
-        "i": "🏠",
-        "k": "Refusé pour son nom ou grossesse",
-        "v": "Discrimination : Défenseur des droits ou plainte"
-      },
-      {
         "i": "🚓",
-        "k": "Voisin qui frappe sa femme",
-        "v": "J'appelle le 17"
+        "q": "Tu entends ton voisin frapper sa femme et elle crie à l'aide : que fais-tu ?",
+        "a": "J'appelle le 17 (police)",
+        "x": "Danger immédiat : on alerte la police tout de suite, sans attendre qu'elle porte plainte elle-même."
       },
       {
         "i": "🧒",
-        "k": "Enfant battu chez le voisin",
-        "v": "J'appelle le 119"
+        "q": "Un enfant de ton immeuble pleure souvent et porte des marques de coups : que fais-tu ?",
+        "a": "J'appelle le 119 (enfance en danger)",
+        "x": "Le 119 est gratuit, ouvert jour et nuit, et n'apparaît pas sur les factures de téléphone."
       },
       {
         "i": "💬",
-        "k": "Conjoint qui insulte, menace, isole",
-        "v": "Violences psychologiques : 3919 et plainte"
+        "q": "Une amie dit que son mari l'insulte, la menace et l'isole, sans la frapper : est-ce puni ?",
+        "a": "Oui, violences psychologiques : 3919 et plainte",
+        "x": "Contrôler, menacer et isoler quelqu'un sont des violences punies par la loi, même sans aucun coup."
       },
       {
         "i": "🚑",
-        "k": "Accident avec un blessé",
-        "v": "J'alerte (15, 18 ou 112) et je protège la zone"
+        "q": "Tu es témoin d'un accident de la route avec un blessé : que dois-tu faire ?",
+        "a": "Alerter les secours et protéger la zone",
+        "x": "Appelle le 15, le 18 ou le 112 ; feux de détresse et triangle évitent un sur-accident."
+      },
+      {
+        "i": "🏠",
+        "q": "Un propriétaire refuse de te louer un appartement à cause de ton nom étranger : que peux-tu faire ?",
+        "a": "Saisir le Défenseur des droits ou porter plainte",
+        "x": "Refuser un logement à cause de l'origine est une discrimination punie par le Code pénal."
       },
       {
         "i": "💶",
-        "k": "Payé sous le SMIC",
-        "v": "Inspection du travail ou conseil de prud'hommes"
+        "q": "Ton employeur te paie moins que le SMIC pour un temps plein : à qui t'adresser ?",
+        "a": "Inspection du travail ou conseil de prud'hommes",
+        "x": "Le SMIC est un minimum légal ; les prud'hommes jugent les litiges entre salarié et employeur."
+      },
+      {
+        "i": "✊",
+        "q": "Tes collègues font grève et le patron menace de licencier les grévistes : en a-t-il le droit ?",
+        "a": "Non, la grève est un droit constitutionnel",
+        "x": "Le droit de grève est garanti par le Préambule de la Constitution de 1946."
       },
       {
         "i": "😣",
-        "k": "Chef qui harcèle (sexuel ou moral)",
-        "v": "Puni par la loi : j'alerte et je porte plainte"
+        "q": "Depuis des mois, ton chef t'humilie devant tes collègues et ta santé se dégrade : que dit la loi ?",
+        "a": "C'est du harcèlement moral, puni",
+        "x": "Le harcèlement moral au travail est un délit : tu peux alerter l'employeur et porter plainte."
       },
       {
-        "i": "🆔",
-        "k": "Contrôlé sans papiers",
-        "v": "Justifier son identité, sinon retenue 4 heures max"
+        "i": "📱",
+        "q": "Un homme a volé un téléphone dans un magasin : quel tribunal va le juger ?",
+        "a": "Le tribunal correctionnel",
+        "x": "Le vol est un délit, et les délits sont jugés par le tribunal correctionnel."
       },
       {
         "i": "🚫",
-        "k": "Gifles ou excision « culturelles »",
-        "v": "Interdit et puni, même faite à l'étranger"
+        "q": "Une famille veut faire exciser sa fille pendant les vacances, dans un pays où c'est permis : que dit la loi ?",
+        "a": "C'est un crime puni en France",
+        "x": "La loi française s'applique même si l'excision est faite à l'étranger, dès lors que l'enfant vit en France."
       },
       {
         "i": "🗳️",
-        "k": "Absent ou accompagné pour voter",
-        "v": "Procuration ; dans l'isoloir, toujours seul : vote secret"
+        "q": "Le jour d'une élection, tu seras en déplacement pour ton travail : comment voter ?",
+        "a": "Je donne procuration à un autre électeur",
+        "x": "La procuration permet à un électeur de confiance de voter à ta place ; le vote reste personnel et secret."
+      },
+      {
+        "i": "🆔",
+        "q": "Ton ami français est contrôlé dans la rue sans aucun papier : que se passe-t-il ?",
+        "a": "Il justifie son identité, sinon 4 heures max",
+        "x": "Porter sa carte n'est pas obligatoire, mais sans preuve d'identité il peut être retenu jusqu'à 4 heures."
       }
+    ],
+    "goals": [
+      "Quel numéro d'urgence appeler, et dans quel cas",
+      "Vers qui te tourner si ton employeur ne respecte pas la loi",
+      "Comment réagir face à une discrimination ou au harcèlement en ligne",
+      "Tes droits en garde à vue et lors d'un contrôle d'identité"
     ]
   }
 ]

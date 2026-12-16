@@ -6,100 +6,299 @@
     "sections": [
       {
         "h": "👑 Les rois, Reims et la Révolution",
-        "body": "Pendant plus de mille ans, la France est un royaume. Et pour qu'un roi soit vraiment roi, il doit être sacré dans une ville bien précise : **Reims**. Pourquoi là ? Parce que c'est à Reims, vers l'an 500, que Clovis, roi des Francs, s'est fait baptiser. Ses successeurs ont voulu marcher dans ses pas : pendant des siècles, les rois de France sont **couronnés à Reims**, dans la cathédrale. Jeanne d'Arc elle-même y a conduit Charles VII en 1429 pour qu'il soit sacré.\n\nLe dernier grand symbole du pouvoir royal, c'est Louis XIV et son château de Versailles. Mais un siècle plus tard, le royaume est endetté, le peuple a faim, et les idées des Lumières circulent. En **1789**, tout bascule : c'est le **début de la Révolution française**. Le **14 juillet 1789**, les Parisiens prennent d'assaut la **Bastille**, une forteresse-prison qui symbolisait l'arbitraire du roi. Cette date est devenue notre **fête nationale** (depuis 1880) : chaque 14 juillet, le défilé militaire sur les Champs-Élysées et les feux d'artifice rappellent ce jour où le peuple a dit stop.\n\nLa Révolution va loin : la monarchie est abolie en 1792 et le roi **Louis XVI** est **guillotiné** le 21 janvier 1793, place de la Concorde. C'est aussi pendant ces années que naît une figure féminine coiffée d'un bonnet phrygien : **Marianne**, l'allégorie de la **République française**. Aujourd'hui, son buste trône dans chaque mairie et son visage est sur les timbres et les pièces."
+        "body": "Pendant plus de mille ans, la France est un royaume. Pour être vraiment roi, il faut être sacré dans une ville précise : **Reims**.\n\n[[0]]\n\nPourquoi Reims ? Parce que Clovis, roi des Francs, s'y est fait baptiser vers l'an 500. Pendant des siècles, ses successeurs sont donc couronnés dans la cathédrale de Reims.\n\nJeanne d'Arc elle-même y conduit Charles VII en 1429 pour qu'il soit sacré. Plus tard, Louis XIV et son château de Versailles deviennent le grand symbole du pouvoir royal.\n\nUn siècle après, le royaume est endetté, le peuple a faim et les idées des Lumières circulent. En **1789**, tout bascule : c'est le début de la Révolution française.\n\nLe 14 juillet 1789, les Parisiens prennent la Bastille, une forteresse-prison qui symbolisait l'arbitraire du roi. Ce jour est devenu notre **fête nationale** (depuis 1880).\n\n[[1]]\n\n**Le savais-tu ?** Le jour de sa prise, la Bastille ne gardait que sept prisonniers ! Mais elle symbolisait l'arbitraire royal : on pouvait y être enfermé sans procès, sur simple ordre du roi. Elle fut ensuite démolie pierre par pierre.\n\nChaque 14 juillet, le défilé militaire sur les Champs-Élysées et les feux d'artifice rappellent ce jour où le peuple a dit stop.\n\nLa Révolution va loin. La monarchie est abolie en 1792, et le roi **Louis XVI** est guillotiné le 21 janvier 1793, place de la Concorde.\n\nÀ la même époque naît une figure féminine coiffée d'un bonnet phrygien : **Marianne**, l'allégorie de la République française. Son buste trône dans chaque mairie, son visage orne les timbres et les pièces.",
+        "key": "Les rois étaient sacrés à Reims, la Révolution commence en 1789 et Marianne incarne la République.",
+        "media": [
+          {
+            "type": "timeline",
+            "title": "15 siècles d'histoire de France en un coup d'œil",
+            "items": [
+              {
+                "d": "Vers 500",
+                "t": "Baptême de Clovis à Reims",
+                "x": "les rois y seront sacrés"
+              },
+              {
+                "d": "1789",
+                "t": "Prise de la Bastille (14 juillet)",
+                "x": "début de la Révolution"
+              },
+              {
+                "d": "1792",
+                "t": "Abolition de la monarchie"
+              },
+              {
+                "d": "1804",
+                "t": "Napoléon Ier empereur, **Code civil**"
+              },
+              {
+                "d": "1848",
+                "t": "Abolition définitive de l'esclavage",
+                "x": "Victor Schœlcher"
+              },
+              {
+                "d": "1881",
+                "t": "École publique gratuite",
+                "x": "Jules Ferry"
+              },
+              {
+                "d": "1914-1918",
+                "t": "Première Guerre mondiale"
+              },
+              {
+                "d": "1939-1945",
+                "t": "Seconde Guerre mondiale",
+                "x": "appel du 18 juin 1940"
+              },
+              {
+                "d": "1944",
+                "t": "Droit de vote des femmes, libération de Paris (25 août)"
+              },
+              {
+                "d": "1958",
+                "t": "Ve République, de Gaulle président"
+              },
+              {
+                "d": "1962",
+                "t": "Président élu au suffrage universel direct",
+                "x": "et indépendance de l'Algérie"
+              },
+              {
+                "d": "1981",
+                "t": "Abolition de la peine de mort",
+                "x": "Mitterrand, Badinter"
+              },
+              {
+                "d": "1992",
+                "t": "Traité de Maastricht : naissance de l'Union européenne"
+              },
+              {
+                "d": "2002",
+                "t": "L'euro dans nos poches"
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "file": "Anonymous - Prise de la Bastille.jpg",
+            "caption": "Le **14 juillet 1789**, les Parisiens prennent d'assaut la Bastille : ce jour deviendra notre fête nationale.",
+            "credit": "Peintre anonyme",
+            "license": "Domaine public",
+            "alt": "Tableau montrant l'assaut de la forteresse de la Bastille, avec fumée et foule armée",
+            "wide": true
+          }
+        ]
       },
       {
         "h": "🦅 Napoléon : l'empereur qui a écrit nos règles",
-        "body": "Après la tempête révolutionnaire, un jeune général corse prend le pouvoir : Napoléon Bonaparte. En **1804**, il **devient empereur** sous le nom de **Napoléon Ier** ; lors de son sacre à Notre-Dame de Paris, il prend la couronne des mains du pape et se la pose lui-même sur la tête, une scène immortalisée par le peintre David.\n\nLa même année 1804, il fait adopter un texte qui nous concerne encore tous : le **Code civil** (aussi appelé « Code Napoléon »). Mariage, propriété, contrats, héritage : il rassemble en un seul livre les règles de la vie privée, les mêmes pour tous les Français. Napoléon disait à la fin de sa vie que sa vraie gloire n'était pas ses batailles, mais ce Code civil « qui vivra éternellement ». Plus de deux siècles après, il est toujours en vigueur (modernisé bien sûr)."
+        "body": "Après la tempête révolutionnaire, un jeune général corse prend le pouvoir : Napoléon Bonaparte. En **1804**, il devient empereur sous le nom de **Napoléon Ier**.\n\nLors de son sacre à Notre-Dame de Paris, il prend la couronne des mains du pape et se la pose lui-même sur la tête. Le peintre David a immortalisé la scène.\n\n[[0]]\n\nLa même année 1804, il fait adopter le **Code civil**, aussi appelé « Code Napoléon ». Mariage, propriété, contrats, héritage : il réunit en un seul livre les règles de la vie privée, les mêmes pour tous les Français.\n\nÀ la fin de sa vie, Napoléon disait que sa vraie gloire n'était pas ses batailles, mais ce Code civil « qui vivra éternellement ». Modernisé, il est toujours en vigueur plus de deux siècles après.",
+        "key": "Napoléon Ier devient empereur en 1804 et fait adopter la même année le Code civil.",
+        "media": [
+          {
+            "type": "image",
+            "file": "Jacques-Louis David - The Coronation of Napoleon (1805-1807).jpg",
+            "caption": "« Le Sacre de Napoléon » de **David** : en 1804, à Notre-Dame, l'empereur couronne ici Joséphine après s'être couronné lui-même.",
+            "credit": "Jacques-Louis David",
+            "license": "Domaine public",
+            "alt": "Immense tableau de la cérémonie du sacre dans la cathédrale Notre-Dame, Napoléon tenant une couronne",
+            "wide": true
+          }
+        ]
       },
       {
         "h": "⛓️ Esclavage, école, colonies : le long XIXe siècle",
-        "body": "Il y a une page sombre : la traite négrière. Au XVIIIe siècle, des navires partaient de France vers l'Afrique, y achetaient des captifs, les transportaient aux Antilles, puis revenaient chargés de sucre. Le **principal port français** de ce commerce triangulaire était **Nantes** (devant Bordeaux, La Rochelle et Le Havre). Aujourd'hui, Nantes a construit un mémorial de l'abolition de l'esclavage sur ses quais.\n\nL'esclavage est aboli une première fois en 1794, puis rétabli par Napoléon en 1802. L'abolition définitive arrive en **1848** : c'est le combat de **Victor Schœlcher**, qui fait signer le décret du 27 avril 1848. Depuis, **l'esclavage est aboli en France**. Schœlcher repose au Panthéon.\n\nLe XIXe siècle, c'est aussi l'école. Jules Ferry, ministre de l'Instruction publique, fait voter les lois qui portent son nom : l'**école publique devient gratuite en 1881**, puis obligatoire et laïque en 1882. L'idée : un citoyen qui vote doit savoir lire.\n\nC'est aussi l'époque de la colonisation. L'**Algérie** est conquise à partir de 1830 et devient une **colonie française** pendant 132 ans, jusqu'à son indépendance en 1962 après une guerre douloureuse. La France avait aussi des colonies en Afrique de l'Ouest, à Madagascar, en Indochine..."
+        "body": "Il y a une page sombre : la traite négrière. Au XVIIIe siècle, des navires partaient de France vers l'Afrique, y achetaient des captifs, les emmenaient aux Antilles, puis revenaient chargés de sucre.\n\nLe principal port français de ce commerce triangulaire était **Nantes**, devant Bordeaux, La Rochelle et Le Havre. Aujourd'hui, Nantes a bâti sur ses quais un mémorial de l'abolition de l'esclavage.\n\nL'esclavage est aboli une première fois en 1794, puis rétabli par Napoléon en 1802. L'abolition définitive arrive en **1848**, grâce au combat de **Victor Schœlcher** (décret du 27 avril 1848).\n\n[[0]]\n\nDepuis, l'esclavage est aboli en France. Schœlcher repose au Panthéon.\n\nLe XIXe siècle, c'est aussi l'école. Le ministre Jules Ferry rend l'école publique gratuite en **1881**, puis obligatoire et laïque en 1882. L'idée : un citoyen qui vote doit savoir lire.\n\n[[1]]\n\nC'est enfin l'époque de la colonisation. L'**Algérie**, conquise à partir de 1830, reste une colonie française pendant 132 ans, jusqu'à son indépendance en 1962 après une guerre douloureuse.\n\nLa France avait aussi des colonies en Afrique de l'Ouest, à Madagascar et en Indochine.",
+        "key": "Nantes était le grand port négrier, Schœlcher abolit l'esclavage en 1848 et l'école devient gratuite en 1881.",
+        "media": [
+          {
+            "type": "image",
+            "file": "Victor Schœlcher - Galerie contemporaine - Étienne Carjat (cropped).jpg",
+            "caption": "**Victor Schœlcher**, l'homme du décret du 27 avril 1848 qui abolit définitivement l'esclavage.",
+            "credit": "Étienne Carjat",
+            "license": "Domaine public",
+            "alt": "Portrait photographique de Victor Schœlcher, homme âgé à favoris blancs"
+          },
+          {
+            "type": "image",
+            "file": "Jules Ferry - photo Franck.jpg",
+            "caption": "**Jules Ferry** : grâce à ses lois, l'école publique devient gratuite (1881), puis obligatoire et laïque (1882).",
+            "credit": "Franck",
+            "license": "Domaine public",
+            "alt": "Portrait photographique de Jules Ferry, homme à favoris"
+          }
+        ]
       },
       {
         "h": "🎖️ Deux guerres mondiales",
-        "body": "La **Première Guerre mondiale** dure de **1914 à 1918**. Quatre ans de tranchées, Verdun, des millions de morts. Le **11 novembre 1918**, à 11 heures, l'**armistice** est signé dans un wagon à Rethondes, en forêt de Compiègne : les combats cessent. Le **11 novembre** est depuis un **jour férié** : on se souvient des « poilus » devant les monuments aux morts de chaque village.\n\nVingt ans plus tard, c'est la **Seconde Guerre mondiale**, de **1939 à 1945**. En juin 1940, la France est battue et le maréchal Pétain demande l'armistice. Mais le **18 juin 1940**, un général presque inconnu, **Charles de Gaulle**, parle à la radio de Londres (la BBC) : « La flamme de la résistance française ne doit pas s'éteindre ». C'est l'**appel du 18 juin**. En France, des hommes et des femmes entrent dans la Résistance. Le plus célèbre : **Jean Moulin**, envoyé par de Gaulle pour unifier les mouvements de résistance ; arrêté en 1943, torturé, il meurt sans parler. Ses cendres sont au Panthéon.\n\nLa guerre, c'est aussi la **Shoah** : le **génocide des Juifs d'Europe par les nazis**, environ 6 millions de morts. En France, la rafle du Vel d'Hiv en juillet 1942 a envoyé des milliers de familles vers les camps, avec la complicité du régime de Vichy.\n\nLe 6 juin 1944, c'est le Jour J : les Alliés débarquent sur les **plages de Normandie** (Omaha Beach, Utah, Juno, Gold, Sword). La **libération de la France** commence. **Paris est libéré le 25 août 1944**. Et le **8 mai 1945**, l'Allemagne capitule : on célèbre chaque **8 mai** la **victoire des Alliés et la fin de la guerre en Europe**.\n\nEncore en 1944, une révolution silencieuse : par l'ordonnance du 21 avril 1944, **les femmes obtiennent le droit de vote et d'éligibilité**. Elles votent pour la première fois en 1945. Et pour que le monde ne revive jamais ça, les vainqueurs créent en **1945** l'**Organisation des Nations unies (ONU)**, à San Francisco ; la France est l'un des 5 membres permanents de son Conseil de sécurité."
+        "body": "La Première Guerre mondiale dure de **1914 à 1918** : quatre ans de tranchées, Verdun, des millions de morts. Le 11 novembre 1918, à 11 heures, l'armistice est signé dans un wagon à Rethondes, en forêt de Compiègne.\n\nLe 11 novembre est depuis un jour férié. On se souvient des « poilus » devant le monument aux morts de chaque village.\n\nVingt ans plus tard éclate la Seconde Guerre mondiale, de **1939 à 1945**. En juin 1940, la France est battue et le maréchal Pétain demande l'armistice.\n\nMais le **18 juin 1940**, un général presque inconnu, Charles de Gaulle, parle à la radio de Londres (la BBC) : « La flamme de la résistance française ne doit pas s'éteindre ». C'est l'appel du 18 juin.\n\n[[0]]\n\nEn France, des hommes et des femmes entrent dans la Résistance. Le plus célèbre, **Jean Moulin**, est envoyé par de Gaulle pour unifier les mouvements. Arrêté en 1943 et torturé, il meurt sans parler ; ses cendres sont au Panthéon.\n\nLa guerre, c'est aussi la Shoah : le génocide des Juifs d'Europe par les nazis, environ 6 millions de morts. En France, la rafle du Vel d'Hiv (juillet 1942) envoie des milliers de familles vers les camps, avec la complicité du régime de Vichy.\n\nLe 6 juin 1944, Jour J, les Alliés débarquent sur les plages de Normandie (Omaha, Utah, Juno, Gold, Sword). La libération de la France commence, et Paris est libéré le **25 août 1944**.\n\n[[1]]\n\nLe 8 mai 1945, l'Allemagne capitule. Chaque 8 mai, on célèbre la victoire des Alliés et la fin de la guerre en Europe.\n\nEn 1944, une révolution silencieuse : par l'ordonnance du 21 avril, les femmes obtiennent le droit de vote et d'éligibilité. Elles votent pour la première fois en 1945.\n\nPour que le monde ne revive jamais ça, les vainqueurs créent en 1945 l'Organisation des Nations unies (ONU), à San Francisco. La France est l'un des 5 membres permanents de son Conseil de sécurité.",
+        "key": "La Première Guerre mondiale finit le 11 novembre 1918, la Seconde le 8 mai 1945 en Europe.",
+        "media": [
+          {
+            "type": "image",
+            "file": "Charles de Gaulle au micro de la BBC.jpg",
+            "caption": "Le général **de Gaulle** au micro de la BBC à Londres : d'ici, il appelle les Français à continuer le combat.",
+            "credit": "Auteur inconnu (BBC)",
+            "license": "Domaine public",
+            "alt": "Charles de Gaulle en uniforme, assis devant un micro de la BBC"
+          },
+          {
+            "type": "image",
+            "file": "Into the Jaws of Death 23-0455M edit.jpg",
+            "caption": "**6 juin 1944**, Omaha Beach : des soldats américains débarquent sur les plages de Normandie.",
+            "credit": "Robert F. Sargent (US Coast Guard)",
+            "license": "Domaine public",
+            "alt": "Soldats sortant d'une barge de débarquement et avançant dans l'eau vers une plage",
+            "wide": true
+          }
+        ]
       },
       {
         "h": "🇪🇺 De la CECA à l'euro : l'Europe pour ne plus se faire la guerre",
-        "body": "Après 1945, une idée folle : faire de la France et de l'Allemagne des partenaires. Le moyen ? Mettre en commun le charbon et l'acier, les matières premières de la guerre. En **1951**, six pays créent la **Communauté européenne du charbon et de l'acier (CECA)** : c'est la **première étape de la construction européenne**. Ces six **pays fondateurs** sont : la France, l'Allemagne (de l'Ouest), l'**Italie**, la Belgique, les Pays-Bas et le Luxembourg. (Piège classique : le Royaume-Uni, l'Espagne ou la Pologne n'en font pas partie, ils sont arrivés plus tard.)\n\nEn 1957, le traité de Rome crée la Communauté économique européenne. Puis en **1992**, le **traité de Maastricht** fonde l'**Union européenne** proprement dite (il entre en vigueur en 1993) et prévoit une monnaie unique. Dix ans plus tard, en **2002**, les pièces et billets en **euro** arrivent dans nos poches : l'euro **devient la monnaie officielle de la France** et remplace le franc."
+        "body": "Après 1945, une idée folle : faire de la France et de l'Allemagne des partenaires. Le moyen ? Mettre en commun le charbon et l'acier, les matières premières de la guerre.\n\nEn **1951**, six pays créent la Communauté européenne du charbon et de l'acier (**CECA**) : c'est la première étape de la construction européenne.\n\nLes six pays fondateurs sont la France, l'Allemagne de l'Ouest, l'**Italie**, la Belgique, les Pays-Bas et le Luxembourg. Piège classique : le Royaume-Uni, l'Espagne ou la Pologne sont arrivés plus tard.\n\nEn 1957, le traité de Rome crée la Communauté économique européenne. En **1992**, le traité de Maastricht fonde l'Union européenne (en vigueur en 1993) et prévoit une monnaie unique.\n\nEn **2002**, les pièces et billets en euro arrivent dans nos poches. L'euro devient la monnaie officielle de la France et remplace le franc.\n\n[[0]]",
+        "key": "L'Europe se construit par étapes : CECA en 1951, Union européenne en 1992, euro en 2002.",
+        "media": [
+          {
+            "type": "boxes",
+            "title": "L'Europe, étape par étape",
+            "flow": true,
+            "items": [
+              {
+                "i": "⚒️",
+                "t": "1951 : CECA",
+                "lines": [
+                  "Charbon et acier en commun",
+                  "6 pays fondateurs"
+                ]
+              },
+              {
+                "i": "📜",
+                "t": "1957 : traité de Rome",
+                "lines": [
+                  "Communauté économique européenne"
+                ]
+              },
+              {
+                "i": "🇪🇺",
+                "t": "1992 : Maastricht",
+                "lines": [
+                  "Naissance de l'Union européenne",
+                  "En vigueur en 1993"
+                ]
+              },
+              {
+                "i": "💶",
+                "t": "2002 : l'euro",
+                "lines": [
+                  "Pièces et billets",
+                  "Remplace le franc"
+                ]
+              }
+            ],
+            "note": "Les 6 fondateurs : France, Allemagne de l'Ouest, **Italie**, Belgique, Pays-Bas, Luxembourg."
+          }
+        ]
       },
       {
         "h": "🏛️ La Ve République : de Gaulle, 1962 et Mitterrand",
-        "body": "En 1958, en pleine guerre d'Algérie, de Gaulle revient au pouvoir et fait adopter une nouvelle Constitution : c'est la Ve République, celle qu'on a encore aujourd'hui. **Charles de Gaulle** en est le **premier président** (1959-1969).\n\nAu début, le président était élu par un collège de grands électeurs. En **1962**, de Gaulle fait approuver par référendum l'**élection du président au suffrage universel direct** : désormais, ce sont tous les citoyens qui choisissent. La **première élection** de ce type a lieu en **1965** (de Gaulle réélu face à Mitterrand).\n\nJustement, **François Mitterrand** est élu en 1981. Quelques mois plus tard, son ministre de la Justice Robert Badinter défend à l'Assemblée la loi qui **abolit la peine de mort** (9 octobre 1981). La dernière exécution en France avait eu lieu en 1977. Depuis 2007, l'interdiction de la peine de mort est même inscrite dans la Constitution."
+        "body": "En 1958, en pleine guerre d'Algérie, de Gaulle revient au pouvoir et fait adopter une nouvelle Constitution : c'est la Ve République, celle d'aujourd'hui. **Charles de Gaulle** en est le premier président (1959-1969).\n\nAu début, le président est élu par un collège de grands électeurs. En **1962**, de Gaulle fait approuver par référendum son élection au suffrage universel direct : désormais, tous les citoyens choisissent.\n\nLa première élection de ce type a lieu en 1965 : de Gaulle est réélu face à Mitterrand.\n\n**François Mitterrand** est élu président en 1981. Quelques mois plus tard, son ministre de la Justice Robert Badinter fait voter la loi qui **abolit la peine de mort** (9 octobre 1981).\n\nLa dernière exécution en France avait eu lieu en 1977. Depuis 2007, l'interdiction de la peine de mort est inscrite dans la Constitution.",
+        "key": "De Gaulle est le premier président de la Ve République, Mitterrand abolit la peine de mort en 1981."
       }
     ],
     "cards": [
       {
-        "i": "👑",
-        "k": "Rois et République",
-        "v": "Sacres à Reims ; Louis XVI guillotiné en 1793 ; Marianne = République"
-      },
-      {
         "i": "🏰",
-        "k": "Début de la Révolution",
-        "v": "1789 — Bastille prise le 14 juillet, devenu fête nationale"
+        "q": "Que rappelle la fête nationale du 14 juillet ?",
+        "a": "La prise de la Bastille, en 1789",
+        "x": "1789 marque le début de la Révolution française. Le 14 juillet est la fête nationale depuis 1880."
       },
       {
-        "i": "🦅",
-        "k": "Napoléon Ier",
-        "v": "Empereur en 1804, fait adopter le Code civil (1804)"
+        "i": "👑",
+        "q": "Dans quelle ville les rois de France étaient-ils couronnés ?",
+        "a": "À Reims",
+        "x": "Clovis s'y est fait baptiser vers l'an 500, et les rois suivants y ont été sacrés dans la cathédrale."
+      },
+      {
+        "i": "🔪",
+        "q": "Quel roi de France a été guillotiné pendant la Révolution ?",
+        "a": "Louis XVI, en 1793",
+        "x": "La monarchie est abolie en 1792. À la même époque naît Marianne, symbole de la République."
+      },
+      {
+        "i": "📘",
+        "q": "Quel grand texte a été adopté sous Napoléon Ier ?",
+        "a": "Le Code civil (1804)",
+        "x": "C'est aussi en 1804 que Napoléon devient empereur. Le Code civil fixe les mêmes règles pour tous."
       },
       {
         "i": "⛓️",
-        "k": "Traite et esclavage",
-        "v": "Nantes, port négrier ; aboli en 1848 par Victor Schœlcher"
+        "q": "Qui a aboli l'esclavage en France, et en quelle année ?",
+        "a": "Victor Schœlcher, en 1848",
+        "x": "Au XVIIIe siècle, Nantes était le principal port français de la traite négrière."
       },
       {
         "i": "🎒",
-        "k": "École gratuite et colonie",
-        "v": "École gratuite en 1881 (Jules Ferry) ; Algérie colonisée 1830-1962"
+        "q": "Depuis quelle année l'école publique est-elle gratuite ?",
+        "a": "Depuis 1881 (lois Jules Ferry)",
+        "x": "Gratuite en 1881, l'école devient obligatoire et laïque en 1882."
       },
       {
-        "i": "🪖",
-        "k": "Première Guerre mondiale",
-        "v": "1914-1918 ; 11 novembre = armistice de 1918"
-      },
-      {
-        "i": "💣",
-        "k": "Seconde Guerre mondiale",
-        "v": "1939-1945 ; 8 mai 1945 = victoire ; ONU créée en 1945"
+        "i": "🕊️",
+        "q": "Le 11 novembre est un jour férié : à quoi correspond cette date ?",
+        "a": "À l'armistice de 1918",
+        "x": "Il met fin aux combats de la Première Guerre mondiale, qui a duré de 1914 à 1918."
       },
       {
         "i": "📻",
-        "k": "Résistance et Shoah",
-        "v": "Appel du 18 juin 1940, Jean Moulin ; Shoah = génocide des Juifs"
+        "q": "De quand date l'appel à la résistance du général de Gaulle ?",
+        "a": "Du 18 juin 1940",
+        "x": "Depuis la radio de Londres, de Gaulle refuse la défaite. Jean Moulin deviendra la grande figure de la Résistance."
+      },
+      {
+        "i": "🕯️",
+        "q": "Qu'est-ce que la Shoah ?",
+        "a": "Le génocide des Juifs d'Europe par les nazis",
+        "x": "Environ 6 millions de morts pendant la Seconde Guerre mondiale, dont des familles raflées en France."
+      },
+      {
+        "i": "🎖️",
+        "q": "Que célèbre-t-on le 8 mai ?",
+        "a": "La victoire des Alliés en 1945",
+        "x": "Après le débarquement en Normandie (juin 1944), l'Allemagne capitule : fin de la guerre 1939-1945 en Europe."
       },
       {
         "i": "🗳️",
-        "k": "1944, année des libérations",
-        "v": "Débarquement en Normandie, Paris libéré le 25 août, femmes votent"
+        "q": "En 1944, qu'est-ce qui a changé pour les femmes ?",
+        "a": "Elles obtiennent le droit de vote",
+        "x": "Elles deviennent aussi éligibles, et votent pour la première fois en 1945."
       },
       {
         "i": "🇪🇺",
-        "k": "Étapes de l'Europe",
-        "v": "CECA 1951, UE 1992 (Maastricht), euro 2002 ; Italie fondatrice"
+        "q": "Quelle est la première étape de la construction européenne, en 1951 ?",
+        "a": "La CECA (charbon et acier)",
+        "x": "Six pays fondateurs dont l'Italie. Puis viennent l'Union européenne en 1992 (Maastricht) et l'euro en 2002."
       },
       {
         "i": "🏛️",
-        "k": "Ve République",
-        "v": "De Gaulle 1er président ; président élu au suffrage direct depuis 1962"
+        "q": "Depuis quand le président est-il élu au suffrage universel direct ?",
+        "a": "Depuis 1962",
+        "x": "Réforme voulue par Charles de Gaulle, premier président de la Ve République. La première élection a lieu en 1965."
       },
       {
         "i": "⚖️",
-        "k": "Peine de mort abolie",
-        "v": "1981, sous François Mitterrand (loi Badinter)"
+        "q": "Sous quel président la peine de mort a-t-elle été abolie ?",
+        "a": "François Mitterrand, en 1981",
+        "x": "Son ministre de la Justice, Robert Badinter, a défendu cette loi à l'Assemblée."
       }
     ],
     "memo": [
       "Reims = « Rois » : même début, c'est la ville des sacres.",
-      "« 89, la Bastille tombe ; 04, Napoléon prend la couronne et la plume. »",
+      "En 1789 la Bastille tombe, en 1804 Napoléon prend la couronne et fait adopter le Code civil.",
       "L'Europe qui monte : 1951 le charbon, 1992 Maastricht, 2002 l'euro en poche."
     ],
     "pieges": [
-      "11 novembre ≠ 8 mai : fin de 14-18 contre fin de 39-45 en Europe",
-      "1962 ≠ 1965 : réforme du suffrage direct, puis première élection du président",
-      "CECA 1951 ≠ UE 1992 : l'UE naît à Maastricht ; l'euro arrive en 2002"
+      "Ne confonds pas le 11 novembre (fin de la guerre 1914-1918) et le 8 mai (fin de 1939-1945 en Europe).",
+      "Le président est élu au suffrage universel direct depuis 1962, mais la première élection a eu lieu en 1965.",
+      "La CECA date de 1951, l'Union européenne naît en 1992 à Maastricht, et l'euro arrive en 2002."
     ],
     "covers": [
       "OH01",
@@ -132,6 +331,12 @@
       "OH28",
       "OH29",
       "OH30"
+    ],
+    "goals": [
+      "Pourquoi les rois étaient sacrés à Reims et pourquoi le 14 juillet est la fête nationale",
+      "Ce que Napoléon a laissé de plus durable : le Code civil",
+      "Les grandes dates de 1848 à 1945 : esclavage aboli, école gratuite, guerres mondiales",
+      "Comment sont nées l'Union européenne, l'euro et la Ve République"
     ]
   },
   {
@@ -141,92 +346,215 @@
     "sections": [
       {
         "h": "🗺️ L'Hexagone et ses frontières naturelles",
-        "body": "On surnomme la France métropolitaine « l'Hexagone » à cause de sa forme à six côtés. Trois de ces côtés sont de l'eau : la Manche et la mer du Nord au nord, l'océan Atlantique à l'ouest, et au sud-est la **mer Méditerranée**, qui **borde la France métropolitaine** de Perpignan à Nice.\n\nLes autres côtés sont souvent des montagnes : les Pyrénées avec l'Espagne, le Jura et les **Alpes**. Les **Alpes** forment la **frontière entre la France et l'Italie**. On y trouve le toit de l'Europe occidentale : le **mont Blanc**, **plus haute montagne de France**, environ 4 805 mètres. Sa hauteur exacte varie de quelques dizaines de centimètres selon l'épaisseur de la neige au sommet ! Le mont Blanc est à cheval sur la frontière franco-italienne, au-dessus de Chamonix, où se sont tenus les tout premiers Jeux olympiques d'hiver en 1924.\n\nPas étonnant donc que la région **Auvergne-Rhône-Alpes** soit **réputée pour ses stations de ski** : Chamonix, Val d'Isère, Courchevel, Les Deux Alpes... Elle concentre la plus grande partie du domaine skiable français.\n\nEt au milieu de tout ça, les fleuves. Le plus célèbre : la **Seine**, le **fleuve qui traverse Paris**. Paris est née sur une île de la Seine (l'île de la Cité, où se dresse Notre-Dame). Les autres grands fleuves sont la Loire (le plus long), le Rhône et la Garonne."
+        "body": "On surnomme la France métropolitaine « l'Hexagone », à cause de sa forme à six côtés. Trois côtés sont de l'eau, dont la Manche et la mer du Nord au nord, et l'océan Atlantique à l'ouest.\n\nAu sud-est, la **mer Méditerranée** borde la France métropolitaine, de Perpignan à Nice.\n\nLes autres côtés sont souvent des montagnes : les Pyrénées avec l'Espagne, le Jura, et les **Alpes**, qui forment la frontière entre la France et l'Italie.\n\n[[0]]\n\nDans les Alpes se dresse le **mont Blanc**, plus haute montagne de France (environ 4 805 mètres). Sa hauteur exacte varie de quelques dizaines de centimètres selon l'épaisseur de la neige au sommet !\n\n[[1]]\n\nLe mont Blanc est à cheval sur la frontière franco-italienne, au-dessus de Chamonix. C'est là qu'ont eu lieu les tout premiers Jeux olympiques d'hiver, en 1924.\n\nPas étonnant que la région **Auvergne-Rhône-Alpes** soit réputée pour ses stations de ski : Chamonix, Val d'Isère, Courchevel, Les Deux Alpes... Elle concentre la plus grande partie du domaine skiable français.\n\nAu milieu de tout ça coulent les fleuves. Le plus célèbre est la **Seine**, qui traverse Paris : la ville est née sur une de ses îles, l'île de la Cité, où se dresse Notre-Dame.\n\nLes autres grands fleuves sont la Loire (le plus long), le Rhône et la Garonne.\n\n[[2]]",
+        "key": "Le mont Blanc, dans les Alpes face à l'Italie, est le plus haut sommet, et la Seine traverse Paris.",
+        "media": [
+          {
+            "type": "image",
+            "file": "France relief location map.jpg",
+            "caption": "Le relief de la France : les **Alpes** à la frontière italienne, les Pyrénées face à l'Espagne, le Jura et le Massif central.",
+            "credit": "Eric Gaba (Sting)",
+            "license": "CC BY-SA 4.0",
+            "alt": "Carte du relief de la France métropolitaine, montagnes en brun et plaines en vert",
+            "map": true
+          },
+          {
+            "type": "image",
+            "file": "Mont Blanc from Aiguille du Midi.jpg",
+            "caption": "Le **mont Blanc** vu de l'aiguille du Midi, au-dessus de Chamonix : le toit de la France.",
+            "credit": "Kaikanne",
+            "license": "CC BY-SA 3.0",
+            "alt": "Sommet enneigé du mont Blanc sous un ciel bleu"
+          },
+          {
+            "type": "image",
+            "file": "Fleuves-france.jpg",
+            "caption": "Les grands fleuves : la **Seine** (qui traverse Paris), la Loire (la plus longue), le Rhône et la Garonne.",
+            "credit": "Abrahami",
+            "license": "CC BY-SA 2.5",
+            "alt": "Carte de France montrant le tracé des principaux fleuves",
+            "map": true
+          }
+        ]
       },
       {
         "h": "🏙️ 13 régions et leurs capitales",
-        "body": "En 2016, une grande réforme a fusionné des régions : la France métropolitaine compte désormais **13 régions** (la Corse comprise). Avec les 5 régions d'outre-mer, cela fait 18 régions au total.\n\nChaque région a un chef-lieu, la ville où siège la préfecture de région. Trois à connaître absolument :\n- **Auvergne-Rhône-Alpes** : chef-lieu **Lyon**. Lyon, ville des soieries et des « bouchons » (restaurants traditionnels), est l'une des **10 plus grandes métropoles** de France (et la troisième ville du pays après Paris et Marseille).\n- **Bretagne** : chef-lieu **Rennes** (et non Brest ou Nantes, piège classique ! Nantes est dans les Pays de la Loire).\n- **Provence-Alpes-Côte d'Azur** (PACA) : chef-lieu **Marseille**.\n\nMarseille, fondée par des marins grecs il y a 2 600 ans sous le nom de Massalia, est aussi le **principal port maritime de France** : pétrole, conteneurs, ferries vers la Corse et le Maghreb, croisières. Le Havre la talonne pour les conteneurs, mais Marseille-Fos reste le premier port du pays.\n\nCombien sommes-nous dans tout ça ? La France compte **environ 68 millions d'habitants** en 2025 (outre-mer compris)."
+        "body": "En 2016, une grande réforme a fusionné des régions. La France métropolitaine compte désormais **13 régions**, Corse comprise. Avec les 5 régions d'outre-mer, cela fait 18 régions au total.\n\nChaque région a un chef-lieu, la ville où siège la préfecture de région. Trois sont à connaître absolument.\n\n[[0]]\n\nAuvergne-Rhône-Alpes a pour chef-lieu **Lyon**, ville des soieries et des « bouchons » (restaurants traditionnels). Troisième ville du pays après Paris et Marseille, Lyon fait partie des 10 plus grandes métropoles de France.\n\nLa Bretagne a pour chef-lieu **Rennes**, et non Brest ou Nantes : piège classique ! Nantes est dans les Pays de la Loire.\n\nProvence-Alpes-Côte d'Azur (PACA) a pour chef-lieu **Marseille**. Fondée il y a 2 600 ans par des marins grecs sous le nom de Massalia, c'est aussi le principal port maritime de France.\n\nPétrole, conteneurs, ferries vers la Corse et le Maghreb, croisières : Marseille-Fos reste le premier port du pays. Le Havre la talonne seulement pour les conteneurs.\n\nCombien sommes-nous dans tout ça ? La France compte **environ 68 millions d'habitants** en 2025, outre-mer compris.",
+        "key": "La métropole compte 13 régions : retiens Lyon, Rennes, Marseille (premier port) et environ 68 millions d'habitants.",
+        "media": [
+          {
+            "type": "image",
+            "file": "Régions de France 2016.svg",
+            "caption": "Les **13 régions** de France métropolitaine depuis 2016 : repère Auvergne-Rhône-Alpes, Bretagne et Provence-Alpes-Côte d'Azur.",
+            "credit": "Superbenjamin",
+            "license": "CC BY-SA 4.0",
+            "alt": "Carte des 13 régions de France métropolitaine en couleurs",
+            "map": true
+          }
+        ]
       },
       {
         "h": "🌴 La France d'outre-mer : des îles sur tous les océans",
-        "body": "La **France d'outre-mer**, c'est l'**ensemble des territoires français situés hors du continent européen** : des îles des Caraïbes au Pacifique, en passant par l'océan Indien et l'Amérique du Sud. Leurs habitants sont des Français à part entière.\n\nIl y a d'abord les départements et régions d'outre-mer (DROM), au nombre de cinq :\n- Dans les Caraïbes, les **Antilles françaises** : la **Martinique** et la Guadeloupe. La Martinique est surnommée « l'île aux fleurs ».\n- Dans l'**océan Indien** : **La Réunion**, **île française située au sud-est du continent africain**, à l'est de Madagascar. C'est un **département d'outre-mer**, avec son volcan très actif, le piton de la Fournaise.\n- Toujours dans l'océan Indien, **Mayotte**, entre Madagascar et le Mozambique. Après un référendum en 2009, Mayotte est devenue en **2011** le **101e département français**.\n- En Amérique du Sud : la **Guyane**, couverte à plus de 90 % de forêt amazonienne. C'est le seul **département français qui a une frontière avec le Brésil** (la plus longue frontière terrestre de la France !). Et c'est de **Kourou**, en Guyane, que **décollent les fusées Ariane**. Pourquoi là ? Parce que la Guyane est proche de l'équateur : la rotation de la Terre y donne un coup de pouce gratuit aux fusées.\n\nIl existe aussi des collectivités d'outre-mer comme la Polynésie française ou Saint-Pierre-et-Miquelon, et la Nouvelle-Calédonie."
+        "body": "La France d'outre-mer, c'est l'ensemble des territoires français situés hors du continent européen. Elle va des Caraïbes au Pacifique, en passant par l'océan Indien et l'Amérique du Sud. Ses habitants sont des Français à part entière.\n\n[[0]]\n\nIl y a d'abord cinq départements et régions d'outre-mer (DROM). Dans les Caraïbes, ce sont les Antilles françaises : la **Martinique**, surnommée « l'île aux fleurs », et la Guadeloupe.\n\nDans l'océan Indien, **La Réunion** est un département d'outre-mer situé au sud-est du continent africain, à l'est de Madagascar. Son volcan, le piton de la Fournaise, est très actif.\n\nToujours dans l'océan Indien, **Mayotte** se trouve entre Madagascar et le Mozambique. Après un référendum en 2009, elle est devenue en 2011 le 101e département français.\n\n[[1]]\n\nEn Amérique du Sud, la **Guyane** est couverte à plus de 90 % de forêt amazonienne. C'est le seul département français qui a une frontière avec le Brésil, la plus longue frontière terrestre de la France !\n\nC'est de **Kourou**, en Guyane, que décollent les fusées Ariane. Pourquoi là ? Près de l'équateur, la rotation de la Terre donne aux fusées un coup de pouce gratuit.\n\n[[2]]\n\nIl existe aussi des collectivités d'outre-mer, comme la Polynésie française ou Saint-Pierre-et-Miquelon, ainsi que la Nouvelle-Calédonie.\n\n**Le savais-tu ?** Grâce à ses îles réparties sur tous les océans, la France possède le deuxième plus grand espace maritime du monde, juste derrière les États-Unis.",
+        "key": "L'outre-mer regroupe les territoires hors d'Europe : Martinique, La Réunion, Mayotte (101e département) et Guyane (fusées Ariane).",
+        "media": [
+          {
+            "type": "image",
+            "file": "Outre-mer fr sans Terre Adelie.png",
+            "caption": "La France d'outre-mer, des Caraïbes au Pacifique : les DROM et les collectivités d'outre-mer.",
+            "credit": "Hoshie",
+            "license": "CC BY-SA 3.0",
+            "alt": "Planisphère situant les territoires français d'outre-mer",
+            "map": true,
+            "wide": true
+          },
+          {
+            "type": "table",
+            "title": "Les 5 départements et régions d'outre-mer (DROM)",
+            "head": [
+              "DROM",
+              "Où ?",
+              "À retenir"
+            ],
+            "rows": [
+              [
+                "Guadeloupe",
+                "Caraïbes (Antilles)",
+                "Antilles françaises"
+              ],
+              [
+                "**Martinique**",
+                "Caraïbes (Antilles)",
+                "« L'île aux fleurs »"
+              ],
+              [
+                "**Guyane**",
+                "Amérique du Sud",
+                "Frontière avec le Brésil, fusées à Kourou"
+              ],
+              [
+                "**La Réunion**",
+                "Océan Indien",
+                "À l'est de Madagascar, piton de la Fournaise"
+              ],
+              [
+                "**Mayotte**",
+                "Océan Indien",
+                "101e département (2011)"
+              ]
+            ]
+          },
+          {
+            "type": "image",
+            "file": "Ariane 5ES liftoff from ELA-3.jpg",
+            "caption": "Décollage d'une fusée **Ariane 5** depuis le centre spatial de **Kourou**, en Guyane.",
+            "credit": "DLR German Aerospace Center",
+            "license": "CC BY 2.0",
+            "alt": "Fusée Ariane 5 décollant dans un nuage de fumée"
+          }
+        ]
       },
       {
         "h": "🏝️ Et la Corse ?",
-        "body": "La **Corse** est une **île française** de la Méditerranée, surnommée « l'île de Beauté ». Elle fait partie de la France métropolitaine (ce n'est pas l'outre-mer) et forme une collectivité à statut particulier. C'est là qu'est né Napoléon Bonaparte, à Ajaccio, en 1769. Attention aux pièges de l'examen : la Sardaigne voisine est italienne, Majorque est espagnole, Malte est un pays indépendant."
+        "body": "La **Corse** est une île française de la Méditerranée, surnommée « l'île de Beauté ». Elle fait partie de la France métropolitaine, pas de l'outre-mer, et forme une collectivité à statut particulier.\n\nC'est là qu'est né Napoléon Bonaparte, à Ajaccio, en 1769.\n\nAttention aux pièges de l'examen : la **Sardaigne** voisine est italienne, Majorque est espagnole et Malte est un pays indépendant.",
+        "key": "La Corse est une île française de la Méditerranée, qui fait partie de la métropole."
       }
     ],
     "cards": [
       {
         "i": "🏔️",
-        "k": "Plus haute montagne",
-        "v": "Le mont Blanc (≈ 4 805 m), dans les Alpes"
-      },
-      {
-        "i": "⛰️",
-        "k": "Frontière France-Italie",
-        "v": "Les Alpes (les Pyrénées, c'est l'Espagne)"
+        "q": "Quelle est la plus haute montagne de France ?",
+        "a": "Le mont Blanc (environ 4 805 m)",
+        "x": "Il se trouve dans les Alpes, la chaîne qui sépare la France de l'Italie."
       },
       {
         "i": "🌊",
-        "k": "Mers et océans",
-        "v": "Méditerranée, Atlantique, Manche et mer du Nord bordent la métropole"
+        "q": "Quelle mer borde la France métropolitaine au sud-est ?",
+        "a": "La mer Méditerranée",
+        "x": "Elle longe la côte de Perpignan à Nice. L'Atlantique, la Manche et la mer du Nord bordent les autres côtés."
       },
       {
         "i": "🚣",
-        "k": "Fleuve de Paris",
-        "v": "La Seine"
+        "q": "Quel fleuve traverse Paris ?",
+        "a": "La Seine",
+        "x": "Paris est née sur l'île de la Cité, au milieu de la Seine, là où se dresse Notre-Dame."
       },
       {
         "i": "🗺️",
-        "k": "Régions de métropole",
-        "v": "13 régions depuis 2016"
+        "q": "Combien y a-t-il de régions en France métropolitaine ?",
+        "a": "13 régions (depuis 2016)",
+        "x": "Corse comprise. Avec les 5 régions d'outre-mer, la France compte 18 régions au total."
       },
       {
         "i": "⛷️",
-        "k": "Lyon",
-        "v": "Chef-lieu d'Auvergne-Rhône-Alpes (région du ski), grande métropole"
+        "q": "Quelle région française est réputée pour ses stations de ski ?",
+        "a": "Auvergne-Rhône-Alpes",
+        "x": "Son chef-lieu est Lyon, l'une des 10 plus grandes métropoles de France."
+      },
+      {
+        "i": "🌧️",
+        "q": "Quel est le chef-lieu de la région Bretagne ?",
+        "a": "Rennes",
+        "x": "Piège classique : Nantes est dans les Pays de la Loire, et Brest n'est pas chef-lieu."
       },
       {
         "i": "⚓",
-        "k": "Rennes et Marseille",
-        "v": "Rennes : Bretagne ; Marseille : PACA et premier port de France"
+        "q": "Quel est le principal port maritime de France ?",
+        "a": "Marseille",
+        "x": "Marseille est aussi le chef-lieu de la région Provence-Alpes-Côte d'Azur."
       },
       {
         "i": "👥",
-        "k": "Population en 2025",
-        "v": "Environ 68 millions d'habitants"
+        "q": "Quelle est la population approximative de la France en 2025 ?",
+        "a": "Environ 68 millions d'habitants",
+        "x": "Ce chiffre inclut les habitants de l'outre-mer."
       },
       {
         "i": "🌍",
-        "k": "France d'outre-mer",
-        "v": "Hors d'Europe ; 5 DROM : Guadeloupe, Martinique, Guyane, Réunion, Mayotte"
+        "q": "Qu'est-ce que la France d'outre-mer ?",
+        "a": "Les territoires français hors du continent européen",
+        "x": "Des Caraïbes au Pacifique, leurs habitants sont des Français à part entière."
       },
       {
-        "i": "🏝️",
-        "k": "Îles françaises",
-        "v": "Corse (Méditerranée) ; Martinique et Guadeloupe (Antilles)"
+        "i": "🌺",
+        "q": "Quelle île fait partie des Antilles françaises ?",
+        "a": "La Martinique",
+        "x": "Avec la Guadeloupe, elle se trouve dans la mer des Caraïbes. On la surnomme « l'île aux fleurs »."
       },
       {
-        "i": "🌴",
-        "k": "La Réunion",
-        "v": "Département d'outre-mer, océan Indien, au sud-est de l'Afrique"
+        "i": "🌋",
+        "q": "Quelle île française, département d'outre-mer, se trouve dans l'océan Indien ?",
+        "a": "La Réunion",
+        "x": "Elle est située au sud-est du continent africain, à l'est de Madagascar."
+      },
+      {
+        "i": "🏛️",
+        "q": "Quel est le 101e département français depuis 2011 ?",
+        "a": "Mayotte",
+        "x": "Située dans l'océan Indien, entre Madagascar et le Mozambique, elle l'a choisi par référendum en 2009."
       },
       {
         "i": "🚀",
-        "k": "Guyane et Mayotte",
-        "v": "Guyane : frontière brésilienne, Ariane à Kourou ; Mayotte : 101e département (2011)"
+        "q": "Quel département français a une frontière avec le Brésil ?",
+        "a": "La Guyane",
+        "x": "C'est de Kourou, en Guyane, que décollent les fusées Ariane, grâce à la proximité de l'équateur."
+      },
+      {
+        "i": "🏝️",
+        "q": "Quelle île de la Méditerranée est française ?",
+        "a": "La Corse",
+        "x": "Surnommée « l'île de Beauté », elle a vu naître Napoléon. La Sardaigne, elle, est italienne."
       }
     ],
     "memo": [
       "« Lyon rugit en Rhône-Alpes, Rennes règne en Bretagne, Marseille mène PACA. »",
-      "La Réunion « réunit » trois réponses : océan Indien, sud-est de l'Afrique, DOM.",
+      "La Réunion « réunit » trois réponses : océan Indien, sud-est de l'Afrique, département d'outre-mer.",
       "« En Guyane, Ariane s'envole au-dessus du Brésil. »"
     ],
     "pieges": [
-      "Rennes ≠ Nantes : Rennes est chef-lieu de Bretagne, Nantes des Pays de la Loire",
-      "Martinique ≠ La Réunion : Antilles (Caraïbes) contre océan Indien",
-      "Alpes ≠ Pyrénées : les Alpes vers l'Italie, les Pyrénées vers l'Espagne"
+      "Le chef-lieu de la Bretagne est Rennes, pas Nantes, qui est dans les Pays de la Loire.",
+      "La Martinique est aux Antilles (Caraïbes), alors que La Réunion est dans l'océan Indien.",
+      "Les Alpes séparent la France de l'Italie, les Pyrénées la séparent de l'Espagne."
     ],
     "covers": [
       "OH44",
@@ -250,6 +578,12 @@
       "OH75",
       "OH76",
       "OH77"
+    ],
+    "goals": [
+      "Où se trouvent les Alpes, le mont Blanc et les grands fleuves",
+      "Les 13 régions de métropole et les chefs-lieux à ne pas confondre",
+      "Les 5 départements d'outre-mer et leur place sur le globe",
+      "Pourquoi les fusées Ariane décollent de Guyane"
     ]
   },
   {
@@ -259,81 +593,199 @@
     "sections": [
       {
         "h": "🏰 Monuments : de la préhistoire à la tour Eiffel",
-        "body": "En septembre 1940, quatre adolescents de Dordogne suivent leur chien dans un trou... et découvrent des centaines de chevaux, taureaux et cerfs peints sur les parois : c'est la **grotte de Lascaux**, où l'on peut voir des **peintures préhistoriques** vieilles d'environ 17 000 ans. La grotte originale est fermée depuis 1963 pour la protéger, mais on visite des copies parfaites (Lascaux IV).\n\nAu Moyen Âge, des moines bâtissent une abbaye au sommet d'un rocher entouré par la mer : le **Mont-Saint-Michel**, **monument sur une île en Normandie**. Les marées y sont parmi les plus fortes d'Europe ; on disait que la mer y monte « à la vitesse d'un cheval au galop ».\n\nPuis Louis XIV, le Roi-Soleil, transforme un pavillon de chasse en palais immense : le **château de Versailles**, **près de Paris**, devenu en 1682 le siège de la cour. Avec sa galerie des Glaces, c'est le **symbole du pouvoir royal** absolu.\n\nEnfin, en **1889**, Paris organise une **Exposition universelle** pour fêter le centenaire de la Révolution. L'ingénieur Gustave Eiffel y construit une tour de fer de 300 mètres : la **Tour Eiffel**. Beaucoup d'artistes la trouvaient affreuse et elle devait être démontée au bout de 20 ans ! Elle a été sauvée parce qu'elle servait d'antenne pour la radio.\n\nBon plan : chaque année, le troisième week-end de septembre, ce sont les **Journées européennes du patrimoine** : on peut **visiter gratuitement** (ou à prix réduit) des **lieux culturels**, même ceux d'habitude fermés, comme l'Élysée ou le Sénat."
+        "body": "En septembre 1940, quatre adolescents de Dordogne suivent leur chien dans un trou. Ils découvrent des centaines de chevaux, taureaux et cerfs peints sur les parois : c'est la **grotte de Lascaux**.\n\nOn y voit des peintures préhistoriques vieilles d'environ 17 000 ans. La grotte originale est fermée depuis 1963 pour la protéger, mais on visite des copies parfaites (Lascaux IV).\n\n[[0]]\n\nAu Moyen Âge, des moines bâtissent une abbaye au sommet d'un rocher entouré par la mer : le **Mont-Saint-Michel**, monument sur une île en Normandie. On disait que la marée y monte « à la vitesse d'un cheval au galop ».\n\n[[1]]\n\nPlus tard, Louis XIV, le Roi-Soleil, transforme un pavillon de chasse en palais immense : le **château de Versailles**, près de Paris. Siège de la cour dès 1682, avec sa galerie des Glaces, il symbolise le pouvoir royal absolu.\n\n[[2]]\n\nEn 1889, Paris organise une **Exposition universelle** pour fêter le centenaire de la Révolution. L'ingénieur Gustave Eiffel y construit une tour de fer de 300 mètres : la tour Eiffel.\n\n[[3]]\n\nBeaucoup d'artistes la trouvaient affreuse, et elle devait être démontée au bout de 20 ans ! Elle a été sauvée parce qu'elle servait d'antenne pour la radio.\n\n**Le savais-tu ?** La tour Eiffel est repeinte environ tous les 7 ans, entièrement à la main : il faut à chaque fois une soixantaine de tonnes de peinture pour la protéger de la rouille.\n\nBon plan : chaque année, le troisième week-end de septembre, ont lieu les **Journées européennes du patrimoine**. On peut visiter gratuitement des lieux culturels, même ceux d'habitude fermés comme l'Élysée ou le Sénat.",
+        "key": "Lascaux, le Mont-Saint-Michel, Versailles et la tour Eiffel (Exposition universelle de 1889) sont les monuments à connaître.",
+        "media": [
+          {
+            "type": "image",
+            "file": "Lascaux, Megaloceros.jpg",
+            "caption": "Un mégacéros, grand cerf préhistorique peint sur une paroi de la **grotte de Lascaux** il y a environ 17 000 ans.",
+            "credit": "HTO",
+            "license": "Domaine public",
+            "alt": "Peinture rupestre d'un grand cerf aux bois immenses sur la roche"
+          },
+          {
+            "type": "image",
+            "file": "Mont-Saint-Michel vu du ciel.jpg",
+            "caption": "Le **Mont-Saint-Michel**, abbaye perchée sur son île rocheuse, en Normandie.",
+            "credit": "Amaustan",
+            "license": "CC BY-SA 4.0",
+            "alt": "Vue aérienne du Mont-Saint-Michel entouré de sable et d'eau",
+            "wide": true
+          },
+          {
+            "type": "image",
+            "file": "Chateau Versailles Galerie des Glaces.jpg",
+            "caption": "La galerie des Glaces du **château de Versailles**, vitrine du pouvoir de Louis XIV.",
+            "credit": "Myrabella",
+            "license": "CC BY-SA 3.0",
+            "alt": "Longue galerie dorée aux miroirs et lustres de cristal"
+          },
+          {
+            "type": "image",
+            "file": "Tour Eiffel Wikimedia Commons.jpg",
+            "caption": "La **tour Eiffel**, construite pour l'Exposition universelle de 1889.",
+            "credit": "Benh LIEU SONG",
+            "license": "Domaine public",
+            "alt": "La tour Eiffel vue depuis le Champ-de-Mars"
+          }
+        ]
       },
       {
         "h": "🖼️ Le Louvre, la Joconde et les peintres",
-        "body": "Le **musée du Louvre**, **à Paris**, est un ancien palais des rois devenu musée pendant la Révolution (1793). C'est le musée le plus visité au monde, avec sa pyramide de verre. C'est là qu'est exposée **la Joconde**, peinte par Léonard de Vinci. Anecdote : en 1911, elle a été volée par un vitrier italien et a disparu deux ans ! C'est ce vol qui l'a rendue si célèbre.\n\nAu Louvre, tu verras aussi **« La Liberté guidant le peuple »**, peinte par **Eugène Delacroix** en 1830 : une femme coiffée du bonnet phrygien brandit le drapeau tricolore sur une barricade. Elle a inspiré Marianne.\n\nAu XIXe siècle naissent les **impressionnistes**, qui peignent en plein air la lumière qui change. Le nom vient d'un tableau de **Claude Monet**, **peintre français** : « Impression, soleil levant » (1872). Un critique s'en est moqué en les appelant « impressionnistes »... et le nom est resté ! Monet a passé ses dernières années à Giverny, en Normandie, à peindre les nénuphars de son jardin : ce sont les **Nymphéas** (exposés au musée de l'Orangerie à Paris).\n\nSon ami **Auguste Renoir** est aussi un **peintre impressionniste** (le « Bal du moulin de la Galette », des scènes de fête joyeuses). **Paul Cézanne**, lui, est un **peintre** d'Aix-en-Provence obsédé par une montagne, la Sainte-Victoire, qu'il a peinte des dizaines de fois. Et **Auguste Rodin** est un **sculpteur** : c'est lui qui a fait « Le Penseur », cet homme assis, le menton sur la main.\n\nCôté musique, **Claude Debussy** est un **célèbre compositeur français** (« Clair de lune », « La Mer »)."
+        "body": "Le **musée du Louvre**, à Paris, est un ancien palais des rois devenu musée pendant la Révolution (1793). Avec sa pyramide de verre, c'est le musée le plus visité au monde.\n\nC'est là qu'est exposée la Joconde, peinte par Léonard de Vinci. En 1911, un vitrier italien l'a volée et elle a disparu deux ans : c'est ce vol qui l'a rendue si célèbre.\n\n[[0]]\n\nAu Louvre, tu verras aussi « La Liberté guidant le peuple », peinte par **Eugène Delacroix** en 1830. Une femme coiffée du bonnet phrygien y brandit le drapeau tricolore sur une barricade. Elle a inspiré Marianne.\n\n[[1]]\n\nAu XIXe siècle naissent les impressionnistes, qui peignent en plein air la lumière qui change. Le nom vient d'un tableau de Claude Monet, peintre français : « Impression, soleil levant » (1872).\n\nUn critique s'en est moqué en les appelant « impressionnistes »... et le nom est resté ! Monet a fini sa vie à Giverny, en Normandie, à peindre les nénuphars de son jardin : les **Nymphéas** (musée de l'Orangerie, à Paris).\n\n[[2]]\n\nSon ami Auguste Renoir est aussi un peintre impressionniste, connu pour ses scènes de fête joyeuses comme le « Bal du moulin de la Galette ».\n\nPaul Cézanne, lui, est un peintre d'Aix-en-Provence obsédé par la montagne Sainte-Victoire, qu'il a peinte des dizaines de fois. **Auguste Rodin** est un sculpteur : c'est lui qui a fait « Le Penseur ».\n\n[[3]]\n\nCôté musique, **Claude Debussy** est un célèbre compositeur français (« Clair de lune », « La Mer »).",
+        "key": "La Joconde est au Louvre, Delacroix peint la Liberté, Monet les Nymphéas, Rodin sculpte et Debussy compose.",
+        "media": [
+          {
+            "type": "image",
+            "file": "Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg",
+            "caption": "**La Joconde** de Léonard de Vinci, star du musée du Louvre.",
+            "credit": "Léonard de Vinci",
+            "license": "Domaine public",
+            "alt": "Portrait d'une femme souriante aux mains croisées devant un paysage"
+          },
+          {
+            "type": "image",
+            "file": "Eugène Delacroix - Le 28 Juillet. La Liberté guidant le peuple.jpg",
+            "caption": "« **La Liberté guidant le peuple** » (1830) d'Eugène Delacroix : bonnet phrygien et drapeau tricolore, l'ancêtre de Marianne.",
+            "credit": "Eugène Delacroix",
+            "license": "Domaine public",
+            "alt": "Femme brandissant le drapeau tricolore sur une barricade, entourée d'insurgés",
+            "wide": true
+          },
+          {
+            "type": "image",
+            "file": "Musée de l'Orangerie, ninfee di Monet 01.JPG",
+            "caption": "Les **Nymphéas** de Claude Monet, peints dans son jardin de Giverny, exposés en panoramique au musée de l'Orangerie.",
+            "credit": "Sailko",
+            "license": "CC BY 2.5",
+            "alt": "Salle ovale du musée de l'Orangerie aux murs couverts des Nymphéas de Monet"
+          },
+          {
+            "type": "image",
+            "file": "The Thinker, Rodin.jpg",
+            "caption": "« **Le Penseur** », la sculpture la plus célèbre d'Auguste Rodin.",
+            "credit": "AndrewHorne",
+            "license": "Domaine public",
+            "alt": "Statue en bronze d'un homme assis, le menton appuyé sur la main"
+          }
+        ]
       },
       {
         "h": "📚 Écrivains et penseurs",
-        "body": "**Molière** (XVIIe siècle) était un **auteur et comédien de théâtre**. Il jouait dans ses propres pièces (« Le Malade imaginaire », « L'Avare », « Le Bourgeois gentilhomme »). En 1673, pris d'un malaise sur scène en jouant... un malade imaginaire, il meurt quelques heures plus tard. Le français est surnommé « la langue de Molière ».\n\nAu XVIIIe siècle, les philosophes des Lumières critiquent les injustices. **Montesquieu**, dans « De l'esprit des lois » (1748), **dénonce l'esclavage** avec une ironie féroce : il fait semblant de le justifier pour mieux montrer l'absurdité des arguments.\n\nAu **XIXe siècle**, **Charles Baudelaire** est un **poète** (« Les Fleurs du mal », 1857, qui lui a valu un procès pour immoralité). À la même époque, **George Sand** est une **romancière**. Son vrai nom : Aurore Dupin. Elle prend un pseudonyme masculin et porte parfois des pantalons pour être libre dans un monde d'hommes.\n\nAu XXe siècle : **Simone de Beauvoir**, **philosophe et écrivaine féministe**, écrit « Le Deuxième Sexe » (1949) avec la phrase célèbre « On ne naît pas femme, on le devient ». **Albert Camus**, né en Algérie, **écrivain et philosophe**, auteur de « L'Étranger », reçoit le **prix Nobel de littérature** en 1957 à seulement 44 ans. Et **Marguerite Yourcenar** (« Mémoires d'Hadrien ») devient en 1980 la **première femme élue à l'Académie française**, plus de 340 ans après sa création !"
+        "body": "**Molière**, au XVIIe siècle, était auteur et comédien de théâtre. Il jouait dans ses propres pièces (« Le Malade imaginaire », « L'Avare », « Le Bourgeois gentilhomme »). On surnomme le français « la langue de Molière ».\n\n[[0]]\n\nEn 1673, pris d'un malaise sur scène alors qu'il jouait... un malade imaginaire, il meurt quelques heures plus tard.\n\nAu XVIIIe siècle, les philosophes des Lumières critiquent les injustices. **Montesquieu**, dans « De l'esprit des lois » (1748), dénonce l'esclavage avec ironie : il fait semblant de le justifier pour montrer l'absurdité des arguments.\n\nAu XIXe siècle, Charles Baudelaire est un poète. Ses « Fleurs du mal » (1857) lui valent un procès pour immoralité.\n\nÀ la même époque, **George Sand** est une romancière. De son vrai nom Aurore Dupin, elle prend un pseudonyme masculin et porte parfois des pantalons pour être libre dans un monde d'hommes.\n\nAu XXe siècle, Simone de Beauvoir, philosophe et écrivaine féministe, publie « Le Deuxième Sexe » (1949). On lui doit la phrase « On ne naît pas femme, on le devient ».\n\nAlbert Camus, né en Algérie, est écrivain et philosophe, auteur de « L'Étranger ». Il reçoit le **prix Nobel de littérature** en 1957, à seulement 44 ans.\n\nEnfin, Marguerite Yourcenar (« Mémoires d'Hadrien ») devient en 1980 la **première femme élue à l'Académie française**, plus de 340 ans après sa création !",
+        "key": "Molière fait du théâtre, Baudelaire de la poésie, George Sand des romans, et Camus reçoit le Nobel.",
+        "media": [
+          {
+            "type": "image",
+            "file": "Molière - Nicolas Mignard (1658).jpg",
+            "caption": "**Molière** peint par Nicolas Mignard en 1658, quinze ans avant sa mort sur scène.",
+            "credit": "Nicolas Mignard",
+            "license": "Domaine public",
+            "alt": "Portrait peint de Molière"
+          }
+        ]
       },
       {
         "h": "🔬 Une savante, un hymne, une fête et un plat",
-        "body": "**Marie Curie**, née en Pologne et naturalisée française par son mariage, est une **physicienne et chimiste**, **deux fois prix Nobel** : physique en 1903 (avec Pierre Curie et Becquerel) pour la radioactivité, chimie en 1911 pour la découverte du radium et du polonium. C'est la première femme à entrer au Panthéon pour ses propres mérites (1995).\n\nEn avril 1792, à Strasbourg, un jeune officier, **Rouget de Lisle**, compose en une nuit un « Chant de guerre pour l'armée du Rhin ». Des soldats venus de Marseille le chantent en arrivant à Paris : le chant devient **La Marseillaise**, dont il est l'**auteur**, aujourd'hui notre hymne national.\n\nLe **1er mai**, c'est la **fête du Travail et des travailleurs** : elle rappelle les grèves pour la journée de 8 heures (Chicago, 1886). C'est le seul jour férié obligatoirement chômé et payé, et on offre du muguet.\n\nEt pour finir à table : le **bœuf bourguignon**, **spécialité de la cuisine française**, est un bœuf mijoté longuement au vin rouge de Bourgogne avec lardons, champignons et oignons. En 2010, le « repas gastronomique des Français » a été inscrit au patrimoine culturel immatériel de l'UNESCO."
+        "body": "**Marie Curie**, née en Pologne et devenue française par son mariage, est physicienne et chimiste. Elle reçoit **deux prix Nobel** : physique en 1903 (avec Pierre Curie et Becquerel) pour la radioactivité, chimie en 1911 pour le radium et le polonium.\n\n[[0]]\n\nEn 1995, elle devient la première femme à entrer au Panthéon pour ses propres mérites.\n\nEn avril 1792, à Strasbourg, un jeune officier, **Rouget de Lisle**, compose en une nuit un « Chant de guerre pour l'armée du Rhin ». Des soldats venus de Marseille le chantent à Paris : il devient La Marseillaise, notre hymne national.\n\nLe **1er mai**, c'est la fête du Travail et des travailleurs, en souvenir des grèves pour la journée de 8 heures (Chicago, 1886). C'est le seul jour férié obligatoirement chômé et payé, et on offre du muguet.\n\nEt pour finir à table : le **bœuf bourguignon**, spécialité de la cuisine française, est un bœuf mijoté longuement au vin rouge de Bourgogne avec lardons, champignons et oignons.\n\nEn 2010, le « repas gastronomique des Français » a été inscrit au patrimoine culturel immatériel de l'UNESCO.",
+        "key": "Marie Curie a deux prix Nobel, Rouget de Lisle écrit La Marseillaise, le 1er mai fête le Travail.",
+        "media": [
+          {
+            "type": "image",
+            "file": "Marie Curie c1920.jpg",
+            "caption": "**Marie Curie** vers 1920 : la seule personne à avoir reçu deux prix Nobel dans deux sciences différentes.",
+            "credit": "Henri Manuel",
+            "license": "Domaine public",
+            "alt": "Portrait photographique en noir et blanc de Marie Curie"
+          }
+        ]
       }
     ],
     "cards": [
       {
         "i": "🦴",
-        "k": "Peintures préhistoriques",
-        "v": "Grotte de Lascaux, en Dordogne"
+        "q": "Où peut-on voir des peintures préhistoriques en France ?",
+        "a": "Dans la grotte de Lascaux",
+        "x": "Découverte en 1940 en Dordogne, elle abrite des peintures d'animaux vieilles d'environ 17 000 ans."
       },
       {
-        "i": "🏰",
-        "k": "Monuments vedettes",
-        "v": "Mont-Saint-Michel (île normande) ; Versailles, pouvoir royal de Louis XIV"
+        "i": "🌊",
+        "q": "Quel monument historique se trouve sur une île en Normandie ?",
+        "a": "Le Mont-Saint-Michel",
+        "x": "Une abbaye du Moyen Âge bâtie sur un rocher entouré par la mer, aux marées très fortes."
+      },
+      {
+        "i": "👑",
+        "q": "Quel château près de Paris symbolise le pouvoir royal de Louis XIV ?",
+        "a": "Le château de Versailles",
+        "x": "Le Roi-Soleil y installe sa cour en 1682, avec la célèbre galerie des Glaces."
       },
       {
         "i": "🗼",
-        "k": "Tour Eiffel",
-        "v": "Construite pour l'Exposition universelle de 1889"
+        "q": "À quelle occasion a été construite la tour Eiffel ?",
+        "a": "Pour l'Exposition universelle de 1889",
+        "x": "L'exposition fêtait le centenaire de la Révolution : 1789 + 100 = 1889."
       },
       {
-        "i": "🖼️",
-        "k": "Musées et visites gratuites",
-        "v": "Joconde au Louvre (Paris) ; Journées du patrimoine : visites gratuites"
+        "i": "🎟️",
+        "q": "Pendant quelles journées peut-on visiter gratuitement des lieux culturels en France ?",
+        "a": "Les Journées européennes du patrimoine",
+        "x": "Chaque année, le troisième week-end de septembre, même l'Élysée ou le Sénat ouvrent leurs portes."
       },
       {
         "i": "🗽",
-        "k": "La Liberté guidant le peuple",
-        "v": "Eugène Delacroix (1830)"
+        "q": "Qui a peint « La Liberté guidant le peuple » ?",
+        "a": "Eugène Delacroix",
+        "x": "Ce tableau de 1830 est exposé au musée du Louvre, à Paris, comme la Joconde."
       },
       {
         "i": "🌸",
-        "k": "Peintres",
-        "v": "Monet (Nymphéas) et Renoir, impressionnistes ; Cézanne (Sainte-Victoire)"
+        "q": "Quel peintre français a peint les Nymphéas ?",
+        "a": "Claude Monet",
+        "x": "Avec son ami Auguste Renoir, il est une grande figure de l'impressionnisme."
       },
       {
         "i": "🗿",
-        "k": "Sculpteur et compositeur",
-        "v": "Rodin sculpte (Le Penseur) ; Debussy compose"
+        "q": "Qui était Auguste Rodin ?",
+        "a": "Un sculpteur",
+        "x": "Il a sculpté « Le Penseur ». Cézanne, lui, était peintre, et Debussy un célèbre compositeur."
       },
       {
         "i": "🎭",
-        "k": "Écrivains d'avant 1900",
-        "v": "Molière, théâtre XVIIe ; Baudelaire, poète XIXe ; George Sand, romancière XIXe"
+        "q": "Qui était Molière ?",
+        "a": "Un auteur et comédien de théâtre (XVIIe siècle)",
+        "x": "Il jouait dans ses propres pièces, comme « L'Avare ». Le français est « la langue de Molière »."
       },
       {
-        "i": "📚",
-        "k": "Écrivains du XXe siècle",
-        "v": "Beauvoir féministe ; Camus prix Nobel ; Yourcenar, 1re femme académicienne"
+        "i": "✒️",
+        "q": "Quel célèbre philosophe des Lumières a dénoncé l'esclavage ?",
+        "a": "Montesquieu",
+        "x": "Dans « De l'esprit des lois » (1748), il ridiculise avec ironie les arguments des esclavagistes."
+      },
+      {
+        "i": "📖",
+        "q": "Qui était George Sand ?",
+        "a": "Une romancière du XIXe siècle",
+        "x": "Aurore Dupin de son vrai nom, elle écrivait sous un pseudonyme masculin. Baudelaire, lui, était poète."
+      },
+      {
+        "i": "🎓",
+        "q": "Qui était Marguerite Yourcenar ?",
+        "a": "La première femme élue à l'Académie française",
+        "x": "Elle y entre en 1980. Albert Camus, lui, a reçu le prix Nobel de littérature en 1957."
       },
       {
         "i": "🔬",
-        "k": "Science et Lumières",
-        "v": "Marie Curie, deux fois Nobel ; Montesquieu dénonce l'esclavage"
+        "q": "Qui était Marie Curie ?",
+        "a": "Une physicienne et chimiste, deux fois Nobel",
+        "x": "Prix Nobel de physique en 1903 et de chimie en 1911, elle repose au Panthéon."
       },
       {
         "i": "🎶",
-        "k": "La Marseillaise",
-        "v": "Écrite par Rouget de Lisle en 1792"
-      },
-      {
-        "i": "🥘",
-        "k": "Traditions françaises",
-        "v": "1er mai = fête du Travail ; bœuf bourguignon, plat typique"
+        "q": "Qui était Rouget de Lisle ?",
+        "a": "L'auteur de La Marseillaise",
+        "x": "Il compose ce chant de guerre en une nuit, à Strasbourg, en avril 1792."
       }
     ],
     "memo": [
@@ -342,9 +794,9 @@
       "Yourcenar = « Your » first : première femme à l'Académie française (1980)."
     ],
     "pieges": [
-      "Monet ≠ Manet : Monet peint les Nymphéas, Manet le Déjeuner sur l'herbe",
-      "Delacroix ≠ David : Delacroix peint la Liberté, David le sacre de Napoléon",
-      "George Sand ≠ un homme : romancière du XIXe sous pseudonyme masculin"
+      "Ne confonds pas Monet, qui a peint les Nymphéas, et Manet, qui a peint le Déjeuner sur l'herbe.",
+      "Delacroix a peint La Liberté guidant le peuple, alors que David a peint le sacre de Napoléon.",
+      "George Sand est une femme : une romancière du XIXe siècle qui écrivait sous un pseudonyme masculin."
     ],
     "covers": [
       "OH31",
@@ -372,6 +824,12 @@
       "OH54",
       "OH55",
       "OH56"
+    ],
+    "goals": [
+      "Les monuments à connaître : Lascaux, le Mont-Saint-Michel, Versailles, la tour Eiffel",
+      "Qui a peint la Joconde, la Liberté guidant le peuple et les Nymphéas",
+      "Les grands écrivains, de Molière à Marguerite Yourcenar",
+      "L'histoire de Marie Curie et de La Marseillaise"
     ]
   }
 ]
