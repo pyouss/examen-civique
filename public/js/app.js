@@ -289,8 +289,8 @@ const commonsUrl = (file, w = 960) => `https://commons.wikimedia.org/wiki/Specia
 const commonsPage = (file) => `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(String(file).replace(/^File:/, ""))}`;
 function mediaHtml(m) {
   if (!m) return "";
-  if (m.type === "image") return `<figure class="media img ${m.wide ? "wide" : ""}">
-      <a href="${commonsPage(m.file)}" target="_blank" rel="noopener"><img loading="lazy" src="${commonsUrl(m.file, m.map ? 1200 : 960)}" alt="${esc(m.alt || m.caption || "")}"></a>
+  if (m.type === "image") return `<figure class="media img ${m.wide ? "wide" : ""} ${m.map ? "map" : ""}">
+      <a href="${commonsPage(m.file)}" target="_blank" rel="noopener"><img loading="lazy" src="${commonsUrl(m.file, m.map ? 900 : 640)}" alt="${esc(m.alt || m.caption || "")}"></a>
       <figcaption>${inline(m.caption || "")}${m.credit ? `<span class="credit">${esc(m.credit)}${m.license ? ` · ${esc(m.license)}` : ""} · Wikimedia Commons</span>` : ""}</figcaption></figure>`;
   if (m.type === "timeline") return `<div class="media timeline">${m.title ? `<div class="mtitle">${esc(m.title)}</div>` : ""}<ol>${(m.items || []).map((x) =>
       `<li><span class="tl-d">${esc(x.d)}</span><span class="tl-t">${inline(x.t)}</span>${x.x ? `<span class="tl-x">${inline(x.x)}</span>` : ""}</li>`).join("")}</ol></div>`;

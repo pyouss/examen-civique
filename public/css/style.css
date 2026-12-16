@@ -154,8 +154,9 @@ a.btn { text-decoration: none; display: inline-block; color: var(--text); }
 .mtitle { font-weight: 700; font-size: .95rem; margin-bottom: 10px; }
 .mnote { font-size: .88rem; color: var(--muted); margin-top: 8px; }
 .media.img { text-align: center; }
-.media.img img { max-width: 100%; max-height: 420px; border-radius: 12px; display: block; margin: 0 auto; background: var(--line); }
-.media.img.wide img { max-height: 560px; }
+.media.img img { max-width: min(100%, 420px); max-height: 240px; width: auto; border-radius: 10px; display: block; margin: 0 auto; background: var(--line); }
+.media.img.wide img { max-width: min(100%, 520px); max-height: 280px; }
+.media.img.map img { max-width: min(100%, 440px); max-height: 320px; }
 .media figcaption { font-size: .9rem; color: var(--muted); margin-top: 8px; line-height: 1.45; }
 .media .credit { display: block; font-size: .75rem; opacity: .8; margin-top: 2px; }
 .timeline ol { list-style: none; margin: 0; padding: 0 0 0 18px; border-left: 3px solid var(--primary); }
