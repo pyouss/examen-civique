@@ -1,0 +1,400 @@
+[
+  {
+    "n": "S1",
+    "title": "De la naissance au mariage : la mairie, ta maison commune",
+    "intro": "En France, les grands moments de la vie passent par un même bâtiment : la mairie. Pourquoi elle, et pas l'église ? Tout commence en 1792.",
+    "sections": [
+      {
+        "h": "1792 : quand les curés rendent les registres",
+        "body": "Avant la Révolution, si tu naissais en France, c'est le curé de ta paroisse qui notait ton baptême dans son registre. Pas de baptême, pas d'existence officielle : les protestants et les juifs restaient souvent dans un flou juridique.\n\nLe **20 septembre 1792**, la jeune République retire cette mission à l'Église et la confie aux communes : c'est la naissance de l'**état civil** laïque. Depuis, c'est un officier d'état civil (le maire ou ses adjoints, et les agents qu'ils désignent) qui enregistre les naissances, les mariages et les décès de tout le monde, quelle que soit sa religion."
+      },
+      {
+        "h": "Un bébé est né : direction la mairie 👶",
+        "body": "Imagine Karim et Sofia : leur fille Lina naît un mardi à la maternité de Créteil, alors qu'ils habitent à Vitry. Où déclarer Lina ? Pas à Vitry : **à la mairie du lieu de naissance**, donc à Créteil. Souvent, la maternité aide d'ailleurs à faire la démarche.\n\nQuand ? **Dans les 5 jours qui suivent la naissance** (le jour de l'accouchement ne compte pas, et si le dernier jour tombe un samedi, un dimanche ou un jour férié, on a jusqu'au premier jour ouvrable suivant). Passé ce délai, il faut une décision du tribunal judiciaire : c'est beaucoup plus compliqué.\n\nEt qui est concerné ? **Toutes les naissances en France, dans tous les cas**, que les parents soient français ou étrangers, mariés ou non. L'acte de naissance, c'est le premier papier de la vie : sans lui, pas de livret de famille, pas de passeport, pas d'inscription à l'école."
+      },
+      {
+        "h": "Le mariage : d'abord la mairie, ensuite la fête",
+        "body": "Depuis 1792 aussi, **le seul mariage reconnu légalement est le mariage civil, célébré à la mairie** par l'officier d'état civil, devant des témoins, avec l'écharpe tricolore et la lecture des articles du Code civil. Tu peux ensuite te marier à l'église, à la mosquée, à la synagogue ou au temple : c'est ta liberté. Mais une cérémonie religieuse seule n'a aucune valeur juridique, et un ministre du culte qui célèbre un mariage religieux sans mariage civil préalable commet même une infraction.\n\nEt si ça tourne mal ? Le divorce, autorisé dès 1792, a été supprimé en 1816 puis rétabli en 1884 par la loi Naquet. Aujourd'hui, **le divorce peut être demandé par l'un des époux ou par les deux**. S'ils sont d'accord sur tout, ils peuvent même divorcer par consentement mutuel, avec chacun leur avocat et un dépôt chez le notaire, sans passer devant le juge (depuis 2017)."
+      },
+      {
+        "h": "Pas d'argent pour un avocat ? La justice reste ouverte",
+        "body": "Un divorce, un litige avec un propriétaire, un procès... tout ça demande souvent un avocat. Pour que la justice ne soit pas réservée aux riches, la loi du 10 juillet 1991 a organisé l'**aide juridictionnelle** : selon tes revenus, l'État prend en charge tout ou partie des frais d'avocat et de justice. On la demande avec un formulaire (en ligne ou au tribunal). C'est l'égalité devant la loi rendue concrète."
+      },
+      {
+        "h": "La vie de tous les jours : logement, stationnement, achats",
+        "body": "**Le logement.** Tu loues un appartement ? Tu peux l'aménager : **repeindre les murs ou poser des étagères** sans demander la permission au propriétaire. En revanche, abattre une cloison ou faire des travaux de transformation nécessite son accord écrit. À ton départ, l'état des lieux de sortie compare le logement avec celui d'entrée.\n\n**Le stationnement.** Les places marquées du logo en fauteuil roulant sont réservées : **s'y garer est interdit sans la carte mobilité inclusion (CMI) « stationnement »**, qui a remplacé l'ancienne carte européenne de stationnement depuis 2017. L'amende est de 135 €. Même « juste deux minutes », c'est non : une personne handicapée a besoin de cette place plus large et plus proche.\n\n**Les achats.** Ta machine à laver tombe en panne au bout d'un an ? Bonne nouvelle : tout produit neuf acheté chez un professionnel est couvert par la **garantie légale de conformité de 2 ans**. Le vendeur doit alors **la réparer ou la remplacer gratuitement**. Hors garantie, tu peux toujours **la faire réparer** (à tes frais, parfois avec un « bonus réparation » pour l'électroménager) plutôt que de la jeter."
+      }
+    ],
+    "cards": [
+      {
+        "i": "👶",
+        "k": "Déclarer une naissance",
+        "v": "À la mairie du lieu de naissance"
+      },
+      {
+        "i": "⏱️",
+        "k": "Délai de déclaration",
+        "v": "Dans les 5 jours qui suivent la naissance"
+      },
+      {
+        "i": "📋",
+        "k": "Quelles naissances déclarer ?",
+        "v": "Toutes, en France, dans tous les cas"
+      },
+      {
+        "i": "💍",
+        "k": "Mariage reconnu par la loi",
+        "v": "Le mariage civil, célébré à la mairie"
+      },
+      {
+        "i": "💔",
+        "k": "Qui demande le divorce ?",
+        "v": "L'un des époux ou les deux"
+      },
+      {
+        "i": "⚖️",
+        "k": "Pas d'argent pour un avocat",
+        "v": "L'aide juridictionnelle prend en charge les frais d'avocat"
+      },
+      {
+        "i": "🖌️",
+        "k": "Locataire, sans autorisation",
+        "v": "Repeindre les murs, poser des étagères"
+      },
+      {
+        "i": "♿",
+        "k": "Place réservée aux handicapés",
+        "v": "Interdite sans CMI « stationnement » : 135 € d'amende"
+      },
+      {
+        "i": "🔧",
+        "k": "Machine à laver cassée",
+        "v": "La faire réparer ; sous garantie, le vendeur répare ou remplace gratuitement"
+      }
+    ],
+    "memo": [
+      "5 doigts de la main = 5 jours pour déclarer bébé.",
+      "Locataire : pinceau et perceuse, oui ; marteau-piqueur, non.",
+      "Machine en panne ? « 2 ans, 0 € » : garantie légale, réparation gratuite par le vendeur."
+    ],
+    "pieges": [
+      "Mairie du lieu de naissance ≠ mairie du domicile : on déclare où bébé naît",
+      "Mariage civil ≠ mariage religieux : seul le civil a valeur légale",
+      "Repeindre ≠ abattre un mur : transformer le logement exige l'accord du propriétaire"
+    ],
+    "covers": [
+      "OS01",
+      "OS02",
+      "OS03",
+      "OS04",
+      "OS05",
+      "OS06",
+      "OS07",
+      "OS12",
+      "OS13"
+    ]
+  },
+  {
+    "n": "S2",
+    "title": "Se soigner en France : l'héritage de 1945",
+    "intro": "En 1945, un pays en ruines décide que plus personne ne renoncera à se soigner faute d'argent. Ta carte Vitale verte, c'est le fruit de ce pari.",
+    "sections": [
+      {
+        "h": "Les numéros qui sauvent",
+        "body": "Commençons par l'urgence, parce que ces chiffres, il faut les connaître par cœur avant même d'en avoir besoin :\n\n- **15 : le SAMU**, pour une urgence médicale (malaise, accident, douleur dans la poitrine).\n- **17 : la police** (ou la gendarmerie), pour une agression, un vol en cours, un danger.\n- **18 : les pompiers**, pour un incendie, un accident, une personne à secourir.\n- **112 : le numéro d'urgence européen**, valable dans toute l'Union européenne.\n- **114 : par SMS**, pour les personnes sourdes ou qui ne peuvent pas parler.\n\nCes appels sont gratuits. Le SAMU (Service d'aide médicale urgente) a une particularité : au bout du fil, c'est un médecin régulateur qui évalue la situation et décide d'envoyer une ambulance, un médecin ou simplement de te conseiller."
+      },
+      {
+        "h": "1945 : la Sécu sort des ruines 🏥",
+        "body": "Octobre 1945. La guerre vient de finir. Le Conseil national de la Résistance avait rêvé d'« un plan complet de sécurité sociale ». Les ordonnances des 4 et 19 octobre 1945 le créent, portées par le haut fonctionnaire Pierre Laroque puis par le ministre Ambroise Croizat. Le principe : chacun cotise selon ses moyens, chacun reçoit selon ses besoins.\n\nAujourd'hui, l'organisme qui te rembourse localement s'appelle la **CPAM, caisse primaire d'assurance maladie**, présente dans chaque département (avec le site et l'appli « ameli »). C'est **auprès d'elle qu'on demande le remboursement des frais de santé**.\n\nEt qui peut y être inscrit ? Depuis 2016, la Protection universelle maladie (PUMa) pose une règle simple : **l'inscription à l'Assurance maladie est un droit pour toute personne qui travaille ou réside en France de manière stable et régulière**. Pas besoin d'être Français."
+      },
+      {
+        "h": "La carte verte, la mutuelle et le tiers payant",
+        "body": "Tu vas chez le médecin. Il te tend la main... et le lecteur de carte. Ta **carte Vitale**, lancée en 1998, contient une puce qui **justifie de tes droits à l'assurance maladie pour être remboursé de tes frais de santé** : la feuille de soins part par voie électronique à la CPAM, et le remboursement arrive en quelques jours. (Attention, elle ne sert pas de pièce d'identité.)\n\nMais la Sécu ne rembourse pas tout : sur une consultation, une partie reste à ta charge (le « ticket modérateur »). C'est là qu'intervient la **mutuelle santé** (complémentaire) : elle **complète les remboursements de l'Assurance maladie**. Les salariés du privé en ont une proposée obligatoirement par l'employeur depuis 2016, et les personnes aux revenus modestes peuvent bénéficier de la Complémentaire santé solidaire.\n\nEnfin, le **tiers payant** : c'est **un système qui te dispense d'avancer les frais de santé**. À la pharmacie, tu présentes ta carte Vitale (et ta carte de mutuelle), et tu repars avec tes médicaments sans payer : c'est la Sécu et la mutuelle qui règlent directement le pharmacien. Le « tiers », c'est l'organisme qui paie à ta place."
+      },
+      {
+        "h": "Le corps des femmes : deux combats gagnés",
+        "body": "**La contraception.** En 1967, le député gaulliste Lucien Neuwirth fait voter la loi qui autorise la pilule, sous les quolibets d'une partie de l'hémicycle. Aujourd'hui, **la contraception est autorisée et accessible librement, y compris pour les mineures** : une adolescente peut l'obtenir de façon confidentielle, sans l'accord de ses parents, et elle est gratuite pour les moins de 26 ans.\n\n**L'avortement.** Le 26 novembre 1974, la ministre de la Santé **Simone Veil**, rescapée d'Auschwitz, monte à la tribune devant une Assemblée presque entièrement masculine : « Aucune femme ne recourt de gaieté de cœur à l'avortement. » Elle subit des attaques violentes, mais la **loi Veil du 17 janvier 1975** dépénalise l'interruption volontaire de grossesse (IVG). Elle est ensuite remboursée (1982), et le délai passe à 14 semaines de grossesse en 2022.\n\nPuis, le 4 mars 2024, moment historique : réuni en Congrès à Versailles, le Parlement inscrit dans la Constitution (article 34) que la loi détermine les conditions dans lesquelles s'exerce **la liberté garantie à la femme d'avoir recours à une IVG**. La France est le premier pays au monde à le faire. Donc oui, **l'avortement est possible en France : c'est une liberté garantie par la loi et par la Constitution**."
+      }
+    ],
+    "cards": [
+      {
+        "i": "🚑",
+        "k": "Appeler le SAMU",
+        "v": "Le 15, pour une urgence médicale"
+      },
+      {
+        "i": "🚓",
+        "k": "Appeler la police",
+        "v": "Le 17 (police ou gendarmerie)"
+      },
+      {
+        "i": "🚒",
+        "k": "Pompiers et autres urgences",
+        "v": "18 pompiers ; 112 urgence européenne ; 114 par SMS"
+      },
+      {
+        "i": "🏥",
+        "k": "Remboursement des frais de santé",
+        "v": "La CPAM, caisse primaire d'assurance maladie"
+      },
+      {
+        "i": "💳",
+        "k": "À quoi sert la carte Vitale ?",
+        "v": "Prouver tes droits à l'assurance maladie pour être remboursé"
+      },
+      {
+        "i": "🤝",
+        "k": "Rôle de la mutuelle santé",
+        "v": "Compléter les remboursements de l'Assurance maladie"
+      },
+      {
+        "i": "🙌",
+        "k": "Le tiers payant",
+        "v": "Tu n'avances pas les frais de santé"
+      },
+      {
+        "i": "📝",
+        "k": "Inscription à l'Assurance maladie",
+        "v": "Un droit si tu travailles ou résides en France régulièrement"
+      },
+      {
+        "i": "💊",
+        "k": "Contraception",
+        "v": "Autorisée, libre et confidentielle, même pour les mineures"
+      },
+      {
+        "i": "✊",
+        "k": "Avortement (IVG)",
+        "v": "Liberté garantie : loi Veil 1975, Constitution 2024"
+      }
+    ],
+    "memo": [
+      "15-17-18 = « Santé, Sécurité, Sapeurs », dans l'ordre.",
+      "Tiers payant = « un tiers paie à ma place ».",
+      "IVG : 1975 la loi Veil, 2024 la Constitution : d'abord la loi, puis le texte suprême."
+    ],
+    "pieges": [
+      "15 ≠ 17 ≠ 18 : SAMU, police, pompiers, dans cet ordre",
+      "CPAM ≠ CAF : la CAF verse allocations familiales et aides au logement",
+      "Mutuelle ≠ Sécu : la mutuelle complète, elle ne remplace pas"
+    ],
+    "covers": [
+      "OS08",
+      "OS09",
+      "OS14",
+      "OS15",
+      "OS16",
+      "OS17",
+      "OS18",
+      "OS19",
+      "OS20"
+    ]
+  },
+  {
+    "n": "S3",
+    "title": "Travailler en France : des canuts de Lyon aux 35 heures",
+    "intro": "Le droit du travail français est né de grèves, de révoltes et de compromis. Chaque règle que tu vas apprendre a une histoire, souvent mouvementée.",
+    "sections": [
+      {
+        "h": "Les règles du jeu : un Code et des conventions",
+        "body": "En 1906, la catastrophe minière de Courrières (plus de 1 000 morts) pousse l'État à créer un ministère du Travail. Peu après, en 1910, naît le premier **Code du travail**. Il réunit les règles qui encadrent la relation entre l'employeur et le salarié : contrat, salaire, durée du travail, congés, licenciement.\n\nÀ côté du Code, il y a les **conventions collectives** : des accords négociés entre syndicats de salariés et organisations d'employeurs d'un secteur (la boulangerie, la métallurgie, la restauration...). Elles précisent et améliorent souvent les règles du Code. Retiens donc : **les règles au travail sont définies par le Code du travail et les conventions collectives**."
+      },
+      {
+        "h": "Salaire, horaires, déclaration : les trois piliers ⏰",
+        "body": "**Le SMIC.** En 1950 est créé le SMIG ; en 1970, il devient le **SMIC, le salaire minimum légal en France** (salaire minimum interprofessionnel de croissance). Il est revalorisé au moins chaque 1er janvier (environ 12 € brut de l'heure en 2026). Aucun employeur ne peut payer un salarié en dessous.\n\n**Les 35 heures.** En 1936, le Front populaire de Léon Blum obtient la semaine de 40 heures et les premiers congés payés : des ouvriers découvrent la mer pour la première fois. Puis les lois Aubry (1998 et 2000) fixent **la durée légale du travail à 35 heures par semaine**. Au-delà, ce sont des heures supplémentaires, mieux payées.\n\n**La déclaration.** **Travailler sans être déclaré (« au noir ») est interdit et puni par la loi** : c'est le travail dissimulé. L'employeur risque jusqu'à 3 ans de prison et 45 000 € d'amende. Pour le salarié aussi, c'est une perte : pas de cotisations, donc pas de droits à la retraite, au chômage, ni de protection en cas d'accident.\n\nEt si tu cherches un emploi ? **La première démarche est de t'inscrire à France Travail**, l'organisme qui a remplacé Pôle emploi le 1er janvier 2024 (lui-même héritier de l'ANPE). Il t'accompagne et peut t'indemniser si tu as perdu ton travail."
+      },
+      {
+        "h": "Lyon 1806 : les prud'hommes et les syndicats",
+        "body": "En 1806, à Lyon, les fabricants de soie et leurs ouvriers tisserands, les canuts, se disputent sans cesse. Napoléon crée pour eux le premier **conseil de prud'hommes** : des juges issus des patrons et des ouvriers eux-mêmes, des « hommes prudents ». Aujourd'hui encore, ce tribunal paritaire **traite les litiges entre employeurs et salariés liés au contrat de travail** : salaire impayé, licenciement contesté, heures supplémentaires non réglées.\n\nLes canuts se révoltent en 1831 sous la devise « Vivre en travaillant ou mourir en combattant ». À l'époque, se regrouper en syndicat est interdit (loi Le Chapelier, 1791). Il faut attendre la **loi Waldeck-Rousseau de 1884** pour que les syndicats deviennent légaux. Le préambule de la Constitution de 1946 le grave dans le marbre : chacun peut adhérer au syndicat de son choix. Aujourd'hui, **tous les salariés ont le droit de se syndiquer**, Français ou étrangers, et aucun employeur ne peut sanctionner quelqu'un pour cela."
+      },
+      {
+        "h": "Égalité et entrepreneuriat",
+        "body": "Jusqu'en 1965, une femme mariée ne pouvait pas exercer un métier ni ouvrir un compte en banque sans l'accord de son mari ! La loi du 13 juillet 1965 met fin à cela. Aujourd'hui, **une femme peut créer son entreprise dans les mêmes conditions qu'un homme**.\n\nEt une personne étrangère en situation régulière ? **Oui, elle peut créer son entreprise, si son titre de séjour le permet** : certains titres autorisent toute activité professionnelle (comme la carte de résident), d'autres sont limités (par exemple un titre « étudiant » ou « salarié »). Il faut donc vérifier ce que permet ta carte."
+      },
+      {
+        "h": "Bébé arrive : la loi protège les parents",
+        "body": "Une salariée annonce sa grossesse et son patron veut s'en séparer ? **Non, c'est interdit : on ne peut pas licencier une femme enceinte ou en congé maternité en raison de sa grossesse.** Pendant le congé maternité (en général 16 semaines pour un premier enfant), la protection est quasi absolue, et licencier pour grossesse est aussi une discrimination punie par la loi.\n\nLe papa n'est pas oublié. Créé en 2002 avec 11 jours, le congé paternité a été plus que doublé : **depuis le 1er juillet 2021, il dure 25 jours (28 jours avec les 3 jours du congé de naissance)**, dont une partie obligatoire.\n\nEnsuite, pour s'occuper de son enfant plus longtemps, il existe le **congé parental d'éducation** : il peut être demandé par **le père ou la mère salarié(e), à condition de justifier d'au moins un an d'ancienneté** dans l'entreprise. Les deux parents peuvent le prendre en même temps ou à tour de rôle."
+      }
+    ],
+    "cards": [
+      {
+        "i": "📕",
+        "k": "Textes des règles au travail",
+        "v": "Code du travail et conventions collectives"
+      },
+      {
+        "i": "💶",
+        "k": "SMIC et travail non déclaré",
+        "v": "SMIC = salaire minimum légal ; travail au noir interdit et puni"
+      },
+      {
+        "i": "⏰",
+        "k": "Durée légale par semaine",
+        "v": "35 heures ; au-delà, heures supplémentaires"
+      },
+      {
+        "i": "🔎",
+        "k": "Première démarche pour un emploi",
+        "v": "S'inscrire à France Travail (ex-Pôle emploi)"
+      },
+      {
+        "i": "⚖️",
+        "k": "Conseil de prud'hommes",
+        "v": "Litiges employeur-salarié liés au contrat de travail"
+      },
+      {
+        "i": "✊",
+        "k": "Qui peut se syndiquer ?",
+        "v": "Tous les salariés (syndicats légaux depuis 1884)"
+      },
+      {
+        "i": "🏢",
+        "k": "Créer son entreprise",
+        "v": "Femmes comme hommes ; étrangers si leur titre de séjour le permet"
+      },
+      {
+        "i": "🤰",
+        "k": "Licencier pour grossesse ?",
+        "v": "Non, interdit : enceinte ou en congé maternité"
+      },
+      {
+        "i": "🍼",
+        "k": "Congé paternité (depuis 2021)",
+        "v": "25 jours, 28 avec le congé de naissance"
+      },
+      {
+        "i": "🧸",
+        "k": "Congé parental d'éducation",
+        "v": "Père ou mère salarié, au moins 1 an d'ancienneté"
+      }
+    ],
+    "memo": [
+      "35 heures = 7 heures × 5 jours.",
+      "Congé paternité : 25 + 3 = 28, comme février : le « février de papa ».",
+      "Congé parental : « 1 an dans la boîte pour 1 congé parental »."
+    ],
+    "pieges": [
+      "35 heures ≠ 39 ou 40 : anciennes durées de 1982 et 1936",
+      "Congé paternité 25 jours ≠ 11 jours : 11, c'était l'ancienne règle",
+      "Prud'hommes ≠ voisins ou administration : seulement les litiges du contrat de travail"
+    ],
+    "covers": [
+      "OS21",
+      "OS22",
+      "OS23",
+      "OS24",
+      "OS25",
+      "OS26",
+      "OS27",
+      "OS28",
+      "OS29",
+      "OS30",
+      "OS31",
+      "OS42"
+    ]
+  },
+  {
+    "n": "S4",
+    "title": "Parents et école : de Jules Ferry à la loi anti-fessée",
+    "intro": "En 1882, Jules Ferry rend l'instruction obligatoire dès 6 ans. Depuis 2019, c'est dès 3 ans. Entre les deux, toute une idée de l'enfant a changé.",
+    "sections": [
+      {
+        "h": "De la « puissance paternelle » à l'autorité parentale",
+        "body": "Pendant longtemps, le Code civil parlait de « puissance paternelle » : le père décidait de tout, il pouvait même faire enfermer un enfant jugé désobéissant. En 1970, la loi remplace cette expression par l'**autorité parentale**, partagée entre le père et la mère.\n\nL'article 371-1 du Code civil la définit ainsi : c'est **un ensemble de droits et de devoirs des parents, ayant pour finalité l'intérêt de l'enfant** : protéger sa sécurité, sa santé, sa moralité, assurer son éducation et son développement. Remarque l'ordre : les droits des parents existent pour l'enfant, pas l'inverse.\n\nEt quand le couple se sépare ? Depuis la loi de 2002, le principe est clair : **en cas de divorce, l'autorité parentale continue d'être exercée par les deux parents**, en principe. Même si l'enfant vit chez l'un, l'autre garde son mot à dire sur l'école, la santé, la religion. Seul un juge peut, dans l'intérêt de l'enfant, la confier à un seul parent."
+      },
+      {
+        "h": "2019 : la fin de la fessée ✋",
+        "body": "Longtemps, une claque ou une fessée était vue comme « éducative ». La France a même été critiquée par le Conseil de l'Europe pour ne pas l'interdire clairement. Le **10 juillet 2019**, la loi dite « anti-fessée » ajoute une phrase au Code civil : l'autorité parentale s'exerce **sans violences physiques ou psychologiques**.\n\nDonc : **non, il n'est pas possible de punir physiquement ses enfants, les violences physiques sur les enfants sont interdites.** Punir, oui (priver d'écran, gronder, expliquer) ; frapper, non."
+      },
+      {
+        "h": "L'école obligatoire : de 3 à 16 ans",
+        "body": "Les lois de **Jules Ferry (1881-1882)** rendent l'école primaire gratuite, laïque et l'instruction obligatoire de 6 à 13 ans. En 1959, l'obligation est prolongée jusqu'à 16 ans. Puis, à la rentrée 2019, la loi « pour une école de la confiance » abaisse le début à 3 ans. Résultat : **l'instruction est obligatoire de 3 à 16 ans**. Elle commence donc à **3 ans** et l'école est obligatoire **jusqu'à 16 ans** (ensuite, entre 16 et 18 ans, il existe une obligation de formation : études, apprentissage, emploi ou service civique).\n\nDes parents qui refusent, malgré une mise en demeure, d'inscrire leur enfant ou de lui assurer l'instruction risquent au maximum **6 mois d'emprisonnement et 7 500 € d'amende**.\n\nLes absences sont surveillées. **La maladie de l'enfant est un motif d'absence accepté** (comme une réunion solennelle de famille ou une maladie contagieuse d'un proche). Partir en vacances avant les congés scolaires ou garder l'enfant pour qu'il aide à la maison, non. Au-delà de 4 demi-journées d'absence injustifiées dans le mois, l'école alerte l'inspection."
+      },
+      {
+        "h": "Le parcours : inscription, collège, et les parents dans l'école",
+        "body": "Fatou arrive à Lille avec son fils de 7 ans. Premier réflexe : **c'est à la mairie qu'on inscrit son enfant à l'école publique**. La mairie indique l'école du secteur ; ensuite, le directeur de l'école procède à l'admission.\n\nLe parcours : école maternelle (de 3 à 6 ans), école élémentaire (du CP au CM2), puis **le collège** (de la 6e à la 3e, qui se termine par le brevet), puis le lycée.\n\nLe fils de Fatou ne parle pas encore français ? Pas de classe à part pour toujours : il bénéficie **d'un accompagnement spécifique pour apprendre le français, l'UPE2A** (unité pédagogique pour élèves allophones arrivants), **tout en suivant les cours avec les autres élèves** de sa classe.\n\nEt Fatou elle-même a sa place dans l'école : en tant que parent d'élève, elle peut **voter aux élections des représentants des parents d'élèves** chaque automne (chaque parent vote, quelle que soit sa nationalité), et même se présenter. Ces représentants siègent au conseil d'école ou au conseil de classe."
+      },
+      {
+        "h": "Une école pour tous les enfants",
+        "body": "La **loi du 11 février 2005** pour l'égalité des droits et des chances des personnes handicapées a changé l'école : **tout enfant en situation de handicap a le droit d'être scolarisé, de préférence dans l'école ordinaire de son quartier**. Il peut être aidé par un AESH (accompagnant d'élève en situation de handicap), bénéficier d'aménagements, ou rejoindre un dispositif ULIS. L'idée : adapter l'école à l'enfant, et non exclure l'enfant de l'école."
+      }
+    ],
+    "cards": [
+      {
+        "i": "🏫",
+        "k": "Inscrire à l'école publique",
+        "v": "À la mairie"
+      },
+      {
+        "i": "🎒",
+        "k": "Instruction obligatoire",
+        "v": "De 3 ans à 16 ans"
+      },
+      {
+        "i": "🚨",
+        "k": "Sanction si pas d'instruction",
+        "v": "Jusqu'à 6 mois de prison et 7 500 € d'amende"
+      },
+      {
+        "i": "🤒",
+        "k": "Absence acceptée par l'école",
+        "v": "La maladie de l'enfant, pas les vacances"
+      },
+      {
+        "i": "➡️",
+        "k": "Après l'école élémentaire",
+        "v": "Le collège (6e à 3e), puis le lycée"
+      },
+      {
+        "i": "🗳️",
+        "k": "Droit du parent d'élève",
+        "v": "Voter pour les représentants des parents d'élèves"
+      },
+      {
+        "i": "🗣️",
+        "k": "Enfant qui ne parle pas français",
+        "v": "UPE2A : soutien en français, en restant avec sa classe"
+      },
+      {
+        "i": "♿",
+        "k": "Enfant en situation de handicap",
+        "v": "Droit d'être scolarisé, de préférence à l'école du quartier"
+      },
+      {
+        "i": "👪",
+        "k": "Autorité parentale (même après divorce)",
+        "v": "Droits et devoirs des deux parents, dans l'intérêt de l'enfant"
+      },
+      {
+        "i": "✋",
+        "k": "Punir physiquement son enfant ?",
+        "v": "Non, interdit (loi anti-fessée, 2019)"
+      }
+    ],
+    "memo": [
+      "« 3, 2, 1... 16 ! » : l'école démarre à 3 ans et finit à 16.",
+      "Sanction « 6 mois, 7 500 € » : un 6 puis un 7 qui se suivent.",
+      "La mairie, toujours : déclarer bébé, puis l'inscrire à l'école."
+    ],
+    "pieges": [
+      "3-16 ans ≠ 6-16 ans : l'instruction commence à 3 ans depuis 2019",
+      "Mairie ≠ rectorat ou préfecture : on inscrit son enfant à la mairie",
+      "UPE2A ≠ classe séparée : l'enfant reste avec les autres élèves"
+    ],
+    "covers": [
+      "OS10",
+      "OS11",
+      "OS32",
+      "OS33",
+      "OS34",
+      "OS35",
+      "OS36",
+      "OS37",
+      "OS38",
+      "OS39",
+      "OS40",
+      "OS41",
+      "OS43"
+    ]
+  }
+]

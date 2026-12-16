@@ -1,4 +1,4 @@
-// Généré par tools/build_official.py — ne pas modifier à la main.
+// Généré par scripts/build.py — ne pas modifier à la main.
 // Intitulés : liste officielle des questions de connaissance, mention naturalisation (ministère de l'Intérieur, 12/12/2025).
 // Choix de réponses et explications : rédigés pour l'entraînement (non publiés par le ministère).
 const OFFICIAL_QUESTIONS = [

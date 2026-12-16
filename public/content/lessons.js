@@ -1,5 +1,5 @@
-// Généré par tools/build_lessons.py — ne pas modifier à la main.
-// Mini-cours racontés et fiches « à retenir », un par notion du programme officiel.
+// Généré par scripts/build.py — ne pas modifier à la main.
+// Cours racontés et cartes de fiche, un par notion du programme officiel.
 const LESSONS = [
 {
 "n": "P1",

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Examen civique – Entraînement</title>
+  <meta name="description" content="Entraînement à l'examen civique (mention naturalisation) : examens blancs tirés comme le vrai examen, cours racontés, fiches et révision espacée.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 2'><rect width='1' height='2' fill='%230055a4'/><rect x='1' width='1' height='2' fill='%23fff'/><rect x='2' width='1' height='2' fill='%23ef4135'/></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Palette et polices partagées (copie du kit HomeLab), puis correspondance avec les variables du site. -->
+  <link rel="stylesheet" href="vendor/tokens.css">
+  <link rel="stylesheet" href="vendor/bridge-france.css">
+  <link rel="stylesheet" href="vendor/chrome.css">
+  <!-- Sur le réseau local (france.local), ajoute la barre de navigation HomeLab. -->
+  <script>if (location.hostname.endsWith(".local")) document.write('<script src="/_shared/chrome.js"><\/script>');</script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="flag"><i></i><i></i><i></i></span> Examen civique</div>
+    <nav>
+      <a href="#/" data-nav="home">Accueil</a>
+      <a href="#/cours" data-nav="cours">Cours</a>
+      <a href="#/programme" data-nav="programme">Programme</a>
+      <a href="#/bilan" data-nav="bilan">Bilan</a>
+    </nav>
+  </header>
+  <main id="app"></main>
+  <!-- Contenu généré par scripts/build.py à partir de content/ (sauf questions.js, écrit à la main). -->
+  <script src="content/official.js"></script>
+  <script src="content/questions.js"></script>
+  <script src="content/situations.js"></script>
+  <script src="content/lessons.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

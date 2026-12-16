@@ -1,0 +1,8 @@
+# Historique personnel des sessions (servi par nginx ou scripts/serve.py)
+data/
+# Ancienne copie de publication
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

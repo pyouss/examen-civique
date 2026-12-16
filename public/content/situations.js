@@ -1,4 +1,4 @@
-// Généré par tools/build_situations.py — ne pas modifier à la main.
+// Généré par scripts/build.py — ne pas modifier à la main.
 // Mises en situation rédigées pour l'entraînement (le ministère ne les publie pas).
 const SITUATIONS = [
 {

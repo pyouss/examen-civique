@@ -1,0 +1,1222 @@
+[
+ {
+  "t": "P",
+  "q": "Complétez les paroles de la Marseillaise \"Allons enfants de la patrie...\"",
+  "id": "OP01"
+ },
+ {
+  "t": "P",
+  "q": "Dans le cadre d'un entretien d'embauche, que peut-on demander au candidat ?",
+  "id": "OP02"
+ },
+ {
+  "t": "P",
+  "q": "Déclarer ses revenus aux services fiscaux est :",
+  "id": "OP03"
+ },
+ {
+  "t": "P",
+  "q": "En France, les impôts permettent de financer les dépenses publiques. Quelle proposition est correcte ?",
+  "id": "OP04"
+ },
+ {
+  "t": "P",
+  "q": "La liberté d'association est :",
+  "id": "OP05"
+ },
+ {
+  "t": "P",
+  "q": "La liberté d'expression sur les réseaux sociaux en France est :",
+  "id": "OP06"
+ },
+ {
+  "t": "P",
+  "q": "Lequel de ces prénoms évoque un symbole de la République ?",
+  "id": "OP07"
+ },
+ {
+  "t": "P",
+  "q": "Lequel de ces symboles représente la République française ?",
+  "id": "OP08"
+ },
+ {
+  "t": "P",
+  "q": "Où peut-on voir la devise de la République ?",
+  "id": "OP09"
+ },
+ {
+  "t": "P",
+  "q": "Lesquels sont des symboles officiels de la République française ?",
+  "id": "OP10"
+ },
+ {
+  "t": "P",
+  "q": "Peut-on brûler publiquement un drapeau français ?",
+  "id": "OP11"
+ },
+ {
+  "t": "P",
+  "q": "Quand la sécurité sociale a-t-elle été établie en France ?",
+  "id": "OP12"
+ },
+ {
+  "t": "P",
+  "q": "Que commémore la fête nationale ?",
+  "id": "OP13"
+ },
+ {
+  "t": "P",
+  "q": "Que porte Marianne sur la tête ?",
+  "id": "OP14"
+ },
+ {
+  "t": "P",
+  "q": "Quel symbole de la République peut-on voir sur les maillots de l'équipe de France de football ?",
+  "id": "OP15"
+ },
+ {
+  "t": "P",
+  "q": "Quelle est la devise de la République française ?",
+  "id": "OP16"
+ },
+ {
+  "t": "P",
+  "q": "Qu'est-ce que la liberté d'association ?",
+  "id": "OP17"
+ },
+ {
+  "t": "P",
+  "q": "Qu'est-ce qu'une liberté ?",
+  "id": "OP18"
+ },
+ {
+  "t": "P",
+  "q": "Sur quel document peut-on voir Marianne ?",
+  "id": "OP19"
+ },
+ {
+  "t": "P",
+  "q": "Une des valeurs de la devise républicaine est l'Égalité. Qu'est-ce que cela signifie ?",
+  "id": "OP20"
+ },
+ {
+  "t": "P",
+  "q": "Une personne peut-elle changer librement de religion en France ?",
+  "id": "OP21"
+ },
+ {
+  "t": "P",
+  "q": "Que peut faire un usager du service public dans une mairie ?",
+  "id": "OP22"
+ },
+ {
+  "t": "P",
+  "q": "En France, il est possible pour l'État de financer :",
+  "id": "OP23"
+ },
+ {
+  "t": "P",
+  "q": "En quelle année la loi de séparation des Églises et de l'État a-t-elle été votée ?",
+  "id": "OP24"
+ },
+ {
+  "t": "P",
+  "q": "Que dit la loi de 1905 ?",
+  "id": "OP25"
+ },
+ {
+  "t": "P",
+  "q": "Que garantit le principe de laïcité ?",
+  "id": "OP26"
+ },
+ {
+  "t": "P",
+  "q": "Quel jour célèbre-t-on officiellement la laïcité en France ?",
+  "id": "OP27"
+ },
+ {
+  "t": "P",
+  "q": "Quel symbole religieux peut être porté dans une école publique dans le respect de la laïcité ?",
+  "id": "OP28"
+ },
+ {
+  "t": "P",
+  "q": "Quel terme désigne précisément la haine ou les préjugés contre les Juifs ?",
+  "id": "OP29"
+ },
+ {
+  "t": "P",
+  "q": "Quel texte est considéré comme le texte fondateur de la laïcité ?",
+  "id": "OP30"
+ },
+ {
+  "t": "P",
+  "q": "Quelle institution française doit rester neutre en matière de religion ?",
+  "id": "OP31"
+ },
+ {
+  "t": "P",
+  "q": "Qu'est-ce que la laïcité ?",
+  "id": "OP32"
+ },
+ {
+  "t": "P",
+  "q": "À l'école, la charte de la laïcité permet de :",
+  "id": "OP33"
+ },
+ {
+  "t": "P",
+  "q": "Qui doit respecter et veiller à la neutralité religieuse dans les services publics ?",
+  "id": "OP34"
+ },
+ {
+  "t": "P",
+  "q": "Une personne déclare ne croire en aucun dieu. On peut dire :",
+  "id": "OP35"
+ },
+ {
+  "t": "I",
+  "q": "Comment est désigné le Premier ministre ?",
+  "id": "OI01"
+ },
+ {
+  "t": "I",
+  "q": "Qui peut se présenter aux élections présidentielles ?",
+  "id": "OI02"
+ },
+ {
+  "t": "I",
+  "q": "À qui appartient la souveraineté nationale ?",
+  "id": "OI03"
+ },
+ {
+  "t": "I",
+  "q": "Qui est élu lors des élections municipales ?",
+  "id": "OI04"
+ },
+ {
+  "t": "I",
+  "q": "L'inscription sur les listes électorales est :",
+  "id": "OI05"
+ },
+ {
+  "t": "I",
+  "q": "Quelle condition est nécessaire pour voter aux élections présidentielles ?",
+  "id": "OI06"
+ },
+ {
+  "t": "I",
+  "q": "Quelle condition faut-il remplir pour être candidat aux élections municipales ?",
+  "id": "OI07"
+ },
+ {
+  "t": "I",
+  "q": "Parmi ces autorités, laquelle est élue ?",
+  "id": "OI08"
+ },
+ {
+  "t": "I",
+  "q": "Quelles sont les fonctions du maire ?",
+  "id": "OI09"
+ },
+ {
+  "t": "I",
+  "q": "Qui peut se présenter aux élections présidentielles ?",
+  "id": "OI10"
+ },
+ {
+  "t": "I",
+  "q": "Une personne, n'ayant pas d'accès à internet, veut s'inscrire sur les listes électorales pour pouvoir voter aux prochaines élections politiques. Où peut-elle s'inscrire ?",
+  "id": "OI11"
+ },
+ {
+  "t": "I",
+  "q": "À quel âge peut-on devenir électeur ?",
+  "id": "OI12"
+ },
+ {
+  "t": "I",
+  "q": "En France, est-ce obligatoire de voter ?",
+  "id": "OI13"
+ },
+ {
+  "t": "I",
+  "q": "A-t-on le droit de ne pas respecter une loi ?",
+  "id": "OI14"
+ },
+ {
+  "t": "I",
+  "q": "Comment sont désignés les députés ?",
+  "id": "OI15"
+ },
+ {
+  "t": "I",
+  "q": "Qui vote les lois ?",
+  "id": "OI16"
+ },
+ {
+  "t": "I",
+  "q": "La séparation des pouvoirs est un principe fondamental. Quels sont les trois pouvoirs concernés ?",
+  "id": "OI17"
+ },
+ {
+  "t": "I",
+  "q": "Qu'est-ce que l'État de droit ?",
+  "id": "OI18"
+ },
+ {
+  "t": "I",
+  "q": "Quelles sont les durées du mandat du conseil municipal et du maire ?",
+  "id": "OI19"
+ },
+ {
+  "t": "I",
+  "q": "Qui est élu lors des élections législatives ?",
+  "id": "OI20"
+ },
+ {
+  "t": "I",
+  "q": "Quelle est la durée du mandat du Président de la République française ?",
+  "id": "OI21"
+ },
+ {
+  "t": "I",
+  "q": "Quelle est la durée du mandat des députés ?",
+  "id": "OI22"
+ },
+ {
+  "t": "I",
+  "q": "Quelle est la durée du mandat des sénateurs ?",
+  "id": "OI23"
+ },
+ {
+  "t": "I",
+  "q": "Qui dirige l'action du gouvernement ?",
+  "id": "OI24"
+ },
+ {
+  "t": "I",
+  "q": "En France, est-ce possible d'adhérer à un parti politique ?",
+  "id": "OI25"
+ },
+ {
+  "t": "I",
+  "q": "Qui sanctionne l'auteur d'un vol ?",
+  "id": "OI26"
+ },
+ {
+  "t": "I",
+  "q": "Qui gère les collèges publics ?",
+  "id": "OI27"
+ },
+ {
+  "t": "I",
+  "q": "Qui gère les écoles primaires et maternelles publiques ?",
+  "id": "OI28"
+ },
+ {
+  "t": "I",
+  "q": "Comment sont désignés les maires ?",
+  "id": "OI29"
+ },
+ {
+  "t": "I",
+  "q": "Quelle collectivité territoriale est responsable des transports régionaux ?",
+  "id": "OI30"
+ },
+ {
+  "t": "I",
+  "q": "Quelle est l'une des voies possibles pour modifier la Constitution ?",
+  "id": "OI31"
+ },
+ {
+  "t": "I",
+  "q": "Qui assure l'intérim du président de la République en cas de décès ?",
+  "id": "OI32"
+ },
+ {
+  "t": "I",
+  "q": "Quel est le rôle du Conseil constitutionnel ?",
+  "id": "OI33"
+ },
+ {
+  "t": "I",
+  "q": "Quelle condition est obligatoire pour se présenter à l'élection présidentielle ?",
+  "id": "OI34"
+ },
+ {
+  "t": "I",
+  "q": "Combien y a-t-il de départements en France ?",
+  "id": "OI35"
+ },
+ {
+  "t": "I",
+  "q": "Comment est organisé le découpage administratif de la France ?",
+  "id": "OI36"
+ },
+ {
+  "t": "I",
+  "q": "Qui représente l'État dans un département ?",
+  "id": "OI37"
+ },
+ {
+  "t": "I",
+  "q": "Quel est le rôle du Président de la République ?",
+  "id": "OI38"
+ },
+ {
+  "t": "I",
+  "q": "Quel est le rôle du Premier ministre ?",
+  "id": "OI39"
+ },
+ {
+  "t": "I",
+  "q": "Quel est le rôle du Défenseur des droits ?",
+  "id": "OI40"
+ },
+ {
+  "t": "I",
+  "q": "En quelle année la citoyenneté européenne a-t-elle été créée ?",
+  "id": "OI41"
+ },
+ {
+  "t": "I",
+  "q": "Qui a composé l'hymne de l'Union européenne ?",
+  "id": "OI42"
+ },
+ {
+  "t": "I",
+  "q": "Quand est célébrée la journée de l'Europe ?",
+  "id": "OI43"
+ },
+ {
+  "t": "I",
+  "q": "Où est le siège de la Banque centrale européenne ?",
+  "id": "OI44"
+ },
+ {
+  "t": "I",
+  "q": "Où est le siège de la Commission européenne ?",
+  "id": "OI45"
+ },
+ {
+  "t": "I",
+  "q": "Qui siège au Parlement européen ?",
+  "id": "OI46"
+ },
+ {
+  "t": "I",
+  "q": "Combien d'États font partie de l'Union européenne au 1er janvier 2025 ?",
+  "id": "OI47"
+ },
+ {
+  "t": "I",
+  "q": "En quelle année le traité de Maastricht, qui marque la fondation de l'Union européenne, a-t-il été signé ?",
+  "id": "OI48"
+ },
+ {
+  "t": "I",
+  "q": "Quel traité concerne la construction de l'Union européenne ?",
+  "id": "OI49"
+ },
+ {
+  "t": "I",
+  "q": "Quel État a quitté l'Union Européenne en 2020 ?",
+  "id": "OI50"
+ },
+ {
+  "t": "I",
+  "q": "Quel est l'hymne de l'Union Européenne ?",
+  "id": "OI51"
+ },
+ {
+  "t": "I",
+  "q": "De quoi est composé le drapeau européen ?",
+  "id": "OI52"
+ },
+ {
+  "t": "I",
+  "q": "Qui élit les députés européens ?",
+  "id": "OI53"
+ },
+ {
+  "t": "I",
+  "q": "Où est le siège du Parlement européen ?",
+  "id": "OI54"
+ },
+ {
+  "t": "D",
+  "q": "À quoi sert le droit de grève ?",
+  "id": "OD01"
+ },
+ {
+  "t": "D",
+  "q": "Au nom de quoi l'État justifie-t-il la restriction des droits ?",
+  "id": "OD02"
+ },
+ {
+  "t": "D",
+  "q": "Laquelle de ces citations est inscrite dans la Déclaration des Droits de l'Homme et du Citoyen de 1789 ?",
+  "id": "OD03"
+ },
+ {
+  "t": "D",
+  "q": "L'article 4 de la Déclaration des droits de l'homme et du citoyen affirme que \"la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui\". Qu'est-ce que cela signifie ?",
+  "id": "OD04"
+ },
+ {
+  "t": "D",
+  "q": "Que dit l'article 1er de la Constitution française ?",
+  "id": "OD05"
+ },
+ {
+  "t": "D",
+  "q": "Que garantit la liberté de la presse ?",
+  "id": "OD06"
+ },
+ {
+  "t": "D",
+  "q": "Que permet la liberté de circulation ?",
+  "id": "OD07"
+ },
+ {
+  "t": "D",
+  "q": "Que signifie être citoyen d'un État ?",
+  "id": "OD08"
+ },
+ {
+  "t": "D",
+  "q": "Que sont les droits fondamentaux ?",
+  "id": "OD09"
+ },
+ {
+  "t": "D",
+  "q": "Quel droit protège une personne contre une arrestation arbitraire ?",
+  "id": "OD10"
+ },
+ {
+  "t": "D",
+  "q": "Quel est le texte fondateur établissant les droits et les devoirs de chaque citoyen ?",
+  "id": "OD11"
+ },
+ {
+  "t": "D",
+  "q": "Quel texte affirme que tous les hommes naissent libres et égaux en droits ?",
+  "id": "OD12"
+ },
+ {
+  "t": "D",
+  "q": "Quelle situation est une atteinte à la dignité humaine ?",
+  "id": "OD13"
+ },
+ {
+  "t": "D",
+  "q": "Qu'est-ce que la liberté d'expression ?",
+  "id": "OD14"
+ },
+ {
+  "t": "D",
+  "q": "Suite à une interpellation par la police, il est possible de :",
+  "id": "OD15"
+ },
+ {
+  "t": "D",
+  "q": "Tous les citoyens français ont-ils une religion ?",
+  "id": "OD16"
+ },
+ {
+  "t": "D",
+  "q": "À quel âge est la majorité numérique en France ?",
+  "id": "OD17"
+ },
+ {
+  "t": "D",
+  "q": "Dans lequel de ces endroits est-on autorisé à fumer ?",
+  "id": "OD18"
+ },
+ {
+  "t": "D",
+  "q": "En France, la conduite sans permis d'une moto est :",
+  "id": "OD19"
+ },
+ {
+  "t": "D",
+  "q": "En quoi consiste le devoir de solidarité ?",
+  "id": "OD20"
+ },
+ {
+  "t": "D",
+  "q": "Est-ce légal d'être marié à plusieurs personnes en même temps ?",
+  "id": "OD21"
+ },
+ {
+  "t": "D",
+  "q": "Est-ce obligatoire de déclarer ses impôts chaque année en France ?",
+  "id": "OD22"
+ },
+ {
+  "t": "D",
+  "q": "Est-il obligatoire de porter secours à une personne en danger ?",
+  "id": "OD23"
+ },
+ {
+  "t": "D",
+  "q": "Être juré d'assises est :",
+  "id": "OD24"
+ },
+ {
+  "t": "D",
+  "q": "La vente d'alcool en France est interdite aux personnes de moins de :",
+  "id": "OD25"
+ },
+ {
+  "t": "D",
+  "q": "Le non-respect du code de la route est :",
+  "id": "OD26"
+ },
+ {
+  "t": "D",
+  "q": "Lequel de ces crimes ou délits peut entrainer la privation des droits civils et politiques par un juge ?",
+  "id": "OD27"
+ },
+ {
+  "t": "D",
+  "q": "Pour obtenir une carte d'identité, il faut :",
+  "id": "OD28"
+ },
+ {
+  "t": "D",
+  "q": "Pour quel motif peut-on limiter la liberté d'expression ?",
+  "id": "OD29"
+ },
+ {
+  "t": "D",
+  "q": "Que doit faire un citoyen s'il est appelé à être juré dans un procès d'assises ?",
+  "id": "OD30"
+ },
+ {
+  "t": "D",
+  "q": "Quel est l'âge de la majorité civile en France ?",
+  "id": "OD31"
+ },
+ {
+  "t": "D",
+  "q": "Quel est l'un des devoirs principaux d'un citoyen français ?",
+  "id": "OD32"
+ },
+ {
+  "t": "D",
+  "q": "Quelle est l'infraction la plus grave ?",
+  "id": "OD33"
+ },
+ {
+  "t": "D",
+  "q": "Qu'est-ce que la citoyenneté numérique ?",
+  "id": "OD34"
+ },
+ {
+  "t": "D",
+  "q": "Qu'est-ce que le devoir de mémoire ?",
+  "id": "OD35"
+ },
+ {
+  "t": "D",
+  "q": "Une personne est privée de ses droits civils et politiques pendant 5 ans suite à une condamnation. Parmi ces propositions laquelle est correcte ? Pendant 5 ans,...",
+  "id": "OD36"
+ },
+ {
+  "t": "H",
+  "q": "Parmi ces textes, lequel a été adopté sous Napoléon Ier ?",
+  "id": "OH01"
+ },
+ {
+  "t": "H",
+  "q": "Qui a été président de la Ve République ?",
+  "id": "OH02"
+ },
+ {
+  "t": "H",
+  "q": "Que signifie la date du 14 juillet pour les Français ?",
+  "id": "OH03"
+ },
+ {
+  "t": "H",
+  "q": "Lequel de ces pays est un pays fondateur de l'Union Européenne ?",
+  "id": "OH04"
+ },
+ {
+  "t": "H",
+  "q": "Dans quelle région est située une partie des plages du débarquement ayant permis d'engager la libération de la France ?",
+  "id": "OH05"
+ },
+ {
+  "t": "H",
+  "q": "Dans quelle ville les rois de France étaient-ils couronnés ?",
+  "id": "OH06"
+ },
+ {
+  "t": "H",
+  "q": "Quel roi de France a été guillotiné pendant la Révolution française ?",
+  "id": "OH07"
+ },
+ {
+  "t": "H",
+  "q": "En quelle année a débuté la Révolution française ?",
+  "id": "OH08"
+ },
+ {
+  "t": "H",
+  "q": "En quelle année Napoléon Ier est-il devenu empereur ?",
+  "id": "OH09"
+ },
+ {
+  "t": "H",
+  "q": "Lequel de ces personnages a un lien avec la République française ?",
+  "id": "OH10"
+ },
+ {
+  "t": "H",
+  "q": "De quand date l'appel à la résistance du général de Gaulle ?",
+  "id": "OH11"
+ },
+ {
+  "t": "H",
+  "q": "Qu'est-ce que la Shoah ?",
+  "id": "OH12"
+ },
+ {
+  "t": "H",
+  "q": "Quel pays a été une colonie française ?",
+  "id": "OH13"
+ },
+ {
+  "t": "H",
+  "q": "Depuis quand les Français élisent-ils le président de la République au suffrage universel direct ?",
+  "id": "OH14"
+ },
+ {
+  "t": "H",
+  "q": "En quelle année l'Union européenne a-t-elle été fondée?",
+  "id": "OH15"
+ },
+ {
+  "t": "H",
+  "q": "Quand a eu lieu la Seconde guerre mondiale ?",
+  "id": "OH16"
+ },
+ {
+  "t": "H",
+  "q": "Quand a eu lieu la Première guerre mondiale ?",
+  "id": "OH17"
+ },
+ {
+  "t": "H",
+  "q": "Sous quel président a été abolie la peine de mort en France ?",
+  "id": "OH18"
+ },
+ {
+  "t": "H",
+  "q": "Que célèbre-t-on le 8 mai ?",
+  "id": "OH19"
+ },
+ {
+  "t": "H",
+  "q": "Quelle est la première étape de la construction européenne en 1951 ?",
+  "id": "OH20"
+ },
+ {
+  "t": "H",
+  "q": "Qui était une figure de la Résistance française pendant la Seconde Guerre mondiale ?",
+  "id": "OH21"
+ },
+ {
+  "t": "H",
+  "q": "Le 11 novembre est un jour férié. À quoi correspond cette date ?",
+  "id": "OH22"
+ },
+ {
+  "t": "H",
+  "q": "Depuis quand l'esclavage a-t-il été aboli en France ?",
+  "id": "OH23"
+ },
+ {
+  "t": "H",
+  "q": "Qui a aboli l'esclavage en France ?",
+  "id": "OH24"
+ },
+ {
+  "t": "H",
+  "q": "Depuis quelle année l'école publique est-elle gratuite ?",
+  "id": "OH25"
+ },
+ {
+  "t": "H",
+  "q": "En 1944, qu'est-ce qui a changé pour les femmes ?",
+  "id": "OH26"
+ },
+ {
+  "t": "H",
+  "q": "Quelle organisation a été créée en 1945 après la Seconde Guerre mondiale ?",
+  "id": "OH27"
+ },
+ {
+  "t": "H",
+  "q": "En quelle année l'euro est-il devenu la monnaie officielle de la France ?",
+  "id": "OH28"
+ },
+ {
+  "t": "H",
+  "q": "Lors de la seconde guerre mondiale, à quelle date la ville de Paris a-t-elle été libérée ?",
+  "id": "OH29"
+ },
+ {
+  "t": "H",
+  "q": "Quel était le principal port français impliqué dans la traite négrière au XVIIIe siècle ?",
+  "id": "OH30"
+ },
+ {
+  "t": "H",
+  "q": "Quel célèbre philosophe des Lumières a dénoncé l'esclavage ?",
+  "id": "OH31"
+ },
+ {
+  "t": "H",
+  "q": "Quel peintre est français ?",
+  "id": "OH32"
+ },
+ {
+  "t": "H",
+  "q": "Quel plat est une spécialité de la cuisine française ?",
+  "id": "OH33"
+ },
+ {
+  "t": "H",
+  "q": "Qui était Marie Curie ?",
+  "id": "OH34"
+ },
+ {
+  "t": "H",
+  "q": "Qui a peint \"La liberté guidant le peuple\" ?",
+  "id": "OH35"
+ },
+ {
+  "t": "H",
+  "q": "Dans quel grand musée parisien est exposée la Joconde ?",
+  "id": "OH36"
+ },
+ {
+  "t": "H",
+  "q": "Quel château célèbre se trouve près de Paris et symbolise le pouvoir royal de Louis XIV ?",
+  "id": "OH37"
+ },
+ {
+  "t": "H",
+  "q": "Où peut-on voir des peintures préhistoriques en France ?",
+  "id": "OH38"
+ },
+ {
+  "t": "H",
+  "q": "Quel peintre célèbre a peint les Nymphéas ?",
+  "id": "OH39"
+ },
+ {
+  "t": "H",
+  "q": "Pendant quelles journées peut-on visiter gratuitement des lieux culturels en France ?",
+  "id": "OH40"
+ },
+ {
+  "t": "H",
+  "q": "Que symbolise le 1er mai ?",
+  "id": "OH41"
+ },
+ {
+  "t": "H",
+  "q": "Qui était Monsieur Rouget de Lisle ?",
+  "id": "OH42"
+ },
+ {
+  "t": "H",
+  "q": "À quelle occasion a été construite la Tour Eiffel ?",
+  "id": "OH43"
+ },
+ {
+  "t": "H",
+  "q": "Quelle chaîne de montagnes est située entre la France et l'Italie ?",
+  "id": "OH44"
+ },
+ {
+  "t": "H",
+  "q": "Qui était Molière ?",
+  "id": "OH45"
+ },
+ {
+  "t": "H",
+  "q": "Qui était Charles Baudelaire ?",
+  "id": "OH46"
+ },
+ {
+  "t": "H",
+  "q": "Qui était George Sand ?",
+  "id": "OH47"
+ },
+ {
+  "t": "H",
+  "q": "Qui était Simone de Beauvoir ?",
+  "id": "OH48"
+ },
+ {
+  "t": "H",
+  "q": "Qui était Albert Camus ?",
+  "id": "OH49"
+ },
+ {
+  "t": "H",
+  "q": "Qui était Marguerite Yourcenar ?",
+  "id": "OH50"
+ },
+ {
+  "t": "H",
+  "q": "Qui était Paul Cézanne ?",
+  "id": "OH51"
+ },
+ {
+  "t": "H",
+  "q": "Qui était Auguste Rodin ?",
+  "id": "OH52"
+ },
+ {
+  "t": "H",
+  "q": "Qui était un célèbre compositeur français ?",
+  "id": "OH53"
+ },
+ {
+  "t": "H",
+  "q": "Qui était Auguste Renoir ?",
+  "id": "OH54"
+ },
+ {
+  "t": "H",
+  "q": "Quel musée est situé à Paris ?",
+  "id": "OH55"
+ },
+ {
+  "t": "H",
+  "q": "Quel monument historique se trouve sur une île en Normandie ?",
+  "id": "OH56"
+ },
+ {
+  "t": "H",
+  "q": "Quelle ville française fait partie des 10 plus grandes métropoles du pays ?",
+  "id": "OH57"
+ },
+ {
+  "t": "H",
+  "q": "Quelle île fait partie des Antilles françaises ?",
+  "id": "OH58"
+ },
+ {
+  "t": "H",
+  "q": "Quelle île est française ?",
+  "id": "OH59"
+ },
+ {
+  "t": "H",
+  "q": "Quelle est la plus haute montagne de France ?",
+  "id": "OH60"
+ },
+ {
+  "t": "H",
+  "q": "Quelle île française est située dans l'océan indien ?",
+  "id": "OH61"
+ },
+ {
+  "t": "H",
+  "q": "Quel département français a une frontière avec le Brésil ?",
+  "id": "OH62"
+ },
+ {
+  "t": "H",
+  "q": "De quelle ville française décolle la fusée Ariane ?",
+  "id": "OH63"
+ },
+ {
+  "t": "H",
+  "q": "Quelle mer ou océan borde la France métropolitaine ?",
+  "id": "OH64"
+ },
+ {
+  "t": "H",
+  "q": "Quelle île est un département d'outre-mer français ?",
+  "id": "OH66"
+ },
+ {
+  "t": "H",
+  "q": "Qu'est-ce que la France d'outre-mer ?",
+  "id": "OH67"
+ },
+ {
+  "t": "H",
+  "q": "Quelle est la population approximative de la France en 2025 ?",
+  "id": "OH68"
+ },
+ {
+  "t": "H",
+  "q": "Quel est le principal port maritime de France ?",
+  "id": "OH69"
+ },
+ {
+  "t": "H",
+  "q": "Combien y a-t-il de régions en France métropolitaine ?",
+  "id": "OH70"
+ },
+ {
+  "t": "H",
+  "q": "Quelle île française se trouve au sud-est du continent africain ?",
+  "id": "OH71"
+ },
+ {
+  "t": "H",
+  "q": "Quel est le chef-lieu de la région Auvergne-Rhône-Alpes ?",
+  "id": "OH72"
+ },
+ {
+  "t": "H",
+  "q": "Quel est le chef-lieu de la région Bretagne ?",
+  "id": "OH73"
+ },
+ {
+  "t": "H",
+  "q": "Quel est le chef-lieu de la région Provence-Alpes-Côte d'Azur ?",
+  "id": "OH74"
+ },
+ {
+  "t": "H",
+  "q": "Quel est le 101ème département français depuis 2011 ?",
+  "id": "OH75"
+ },
+ {
+  "t": "H",
+  "q": "Quelle région française est réputée pour ses stations de ski ?",
+  "id": "OH76"
+ },
+ {
+  "t": "H",
+  "q": "Quel fleuve traverse Paris ?",
+  "id": "OH77"
+ },
+ {
+  "t": "S",
+  "q": "Où faut-il déclarer la naissance d'un enfant ?",
+  "id": "OS01"
+ },
+ {
+  "t": "S",
+  "q": "Quelle action peut réaliser le locataire d'un logement sans l'autorisation du propriétaire ?",
+  "id": "OS02"
+ },
+ {
+  "t": "S",
+  "q": "Quel mariage est reconnu légalement ?",
+  "id": "OS03"
+ },
+ {
+  "t": "S",
+  "q": "Le stationnement sur une place réservée aux personnes handicapées :",
+  "id": "OS04"
+ },
+ {
+  "t": "S",
+  "q": "Si une machine à laver est cassée, il est possible de :",
+  "id": "OS05"
+ },
+ {
+  "t": "S",
+  "q": "Dans quel cas faut-il déclarer son enfant au service d'état civil ?",
+  "id": "OS06"
+ },
+ {
+  "t": "S",
+  "q": "Quand faut-il déclarer son enfant au service d'état civil  ?",
+  "id": "OS07"
+ },
+ {
+  "t": "S",
+  "q": "Quel numéro d'urgence permet d'appeler la police ?",
+  "id": "OS08"
+ },
+ {
+  "t": "S",
+  "q": "Quel numéro d'urgence permet d'appeler le SAMU ?",
+  "id": "OS09"
+ },
+ {
+  "t": "S",
+  "q": "Auprès de quelle institution les parents peuvent inscrire leurs enfants à l'école publique ?",
+  "id": "OS10"
+ },
+ {
+  "t": "S",
+  "q": "En cas de divorce, qui exerce l'autorité parentale ?",
+  "id": "OS11"
+ },
+ {
+  "t": "S",
+  "q": "Quelle aide permet aux personnes qui ont des difficultés financières d'avoir un avocat ?",
+  "id": "OS12"
+ },
+ {
+  "t": "S",
+  "q": "Qui peut demander le divorce de personnes mariées ?",
+  "id": "OS13"
+ },
+ {
+  "t": "S",
+  "q": "Auprès de quel organisme faut-il demander le remboursement des frais de santé ?",
+  "id": "OS14"
+ },
+ {
+  "t": "S",
+  "q": "La contraception :",
+  "id": "OS15"
+ },
+ {
+  "t": "S",
+  "q": "À quoi sert la carte Vitale ?",
+  "id": "OS16"
+ },
+ {
+  "t": "S",
+  "q": "À quoi sert une mutuelle santé ?",
+  "id": "OS17"
+ },
+ {
+  "t": "S",
+  "q": "Qu'est-ce que le tiers payant ?",
+  "id": "OS18"
+ },
+ {
+  "t": "S",
+  "q": "L'inscription à l'Assurance maladie est :",
+  "id": "OS19"
+ },
+ {
+  "t": "S",
+  "q": "L'avortement est-il possible en France ?",
+  "id": "OS20"
+ },
+ {
+  "t": "S",
+  "q": "Travailler sans être déclaré est :",
+  "id": "OS21"
+ },
+ {
+  "t": "S",
+  "q": "Qu'est-ce que le SMIC ?",
+  "id": "OS22"
+ },
+ {
+  "t": "S",
+  "q": "Quelle est la première démarche à réaliser pour chercher un emploi ?",
+  "id": "OS23"
+ },
+ {
+  "t": "S",
+  "q": "Quelle est la durée légale du temps de travail par semaine ?",
+  "id": "OS24"
+ },
+ {
+  "t": "S",
+  "q": "Qui peut demander un congé parental d'éducation ?",
+  "id": "OS25"
+ },
+ {
+  "t": "S",
+  "q": "Une personne étrangère, en situation régulière, peut créer son entreprise :",
+  "id": "OS26"
+ },
+ {
+  "t": "S",
+  "q": "Une femme peut-elle créer son entreprise ?",
+  "id": "OS27"
+ },
+ {
+  "t": "S",
+  "q": "Quels sont les textes qui définissent les règles au travail ?",
+  "id": "OS28"
+ },
+ {
+  "t": "S",
+  "q": "Quelles sont les affaires traitées par le conseil de prud'hommes ?",
+  "id": "OS29"
+ },
+ {
+  "t": "S",
+  "q": "Qui a le droit de se syndiquer ?",
+  "id": "OS30"
+ },
+ {
+  "t": "S",
+  "q": "Est-il possible de licencier une femme enceinte ou en congé maternité, en raison de sa grossesse ?",
+  "id": "OS31"
+ },
+ {
+  "t": "S",
+  "q": "L'instruction des enfants est obligatoire de :",
+  "id": "OS32"
+ },
+ {
+  "t": "S",
+  "q": "Des parents ne respectent pas l'obligation d'instruction pour leurs enfants. Quelle sanction maximale risquent-ils ?",
+  "id": "OS33"
+ },
+ {
+  "t": "S",
+  "q": "Quelle est la définition de l'autorité parentale ?",
+  "id": "OS34"
+ },
+ {
+  "t": "S",
+  "q": "Quel motif d'absence est accepté par l'école ?",
+  "id": "OS35"
+ },
+ {
+  "t": "S",
+  "q": "Jusqu'à quel âge l'école est-elle obligatoire ?",
+  "id": "OS36"
+ },
+ {
+  "t": "S",
+  "q": "À quel âge commence l'instruction obligatoire des enfants ?",
+  "id": "OS37"
+ },
+ {
+  "t": "S",
+  "q": "Comment s'appellent les établissements scolaires que les élèves intègrent après l'école élémentaire ?",
+  "id": "OS38"
+ },
+ {
+  "t": "S",
+  "q": "En tant que parent d'élève, il est possible de :",
+  "id": "OS39"
+ },
+ {
+  "t": "S",
+  "q": "Quelle instruction est prévue pour les enfants qui ne parlent pas français ?",
+  "id": "OS40"
+ },
+ {
+  "t": "S",
+  "q": "S'agissant de l'accueil des enfants en situation de handicap à l'école, laquelle des propositions est vraie ?",
+  "id": "OS41"
+ },
+ {
+  "t": "S",
+  "q": "Depuis le 1er juillet 2021, quelle est la durée du congé paternité ?",
+  "id": "OS42"
+ },
+ {
+  "t": "S",
+  "q": "Est-ce possible de punir physiquement ses enfants ?",
+  "id": "OS43"
+ }
+]

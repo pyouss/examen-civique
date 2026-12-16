@@ -198,7 +198,8 @@ async function finishSession() {
 // ---------- Vues ----------
 const EXAM_DATE = new Date(2026, 11, 21, 13, 30);
 function daysLeftBanner() {
-  const d = Math.ceil((EXAM_DATE - Date.now()) / DAY);
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const d = Math.round((new Date(EXAM_DATE).setHours(0, 0, 0, 0) - today) / DAY); // jours calendaires
   return d >= 0 ? `<p><b>Examen réel : lundi 21 décembre, 13 h 30</b> <span class="muted">· J-${d}</span></p>` : "";
 }
 
