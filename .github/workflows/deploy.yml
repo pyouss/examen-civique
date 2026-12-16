@@ -33,11 +33,11 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - name: Numéro de version sur les fichiers (les navigateurs prennent la nouvelle version tout de suite)
         run: sed -i -E "s/(src|href)=\"((js|css|content|vendor)\/[^\"?]+)\"/\1=\"\2?v=${GITHUB_SHA::7}\"/g" public/index.html && grep -c "?v=" public/index.html
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: public
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
