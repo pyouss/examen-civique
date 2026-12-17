@@ -219,7 +219,7 @@ function viewProgramme() {
   const rows = Object.entries(THEMES).map(([t, th]) => {
     const ns = Object.entries(NOTIONS).filter(([, x]) => x.t === t);
     return `<h2>${th.name} <span class="muted" style="font-weight:400;font-size:.9rem">· ${th.exam} questions à l'examen</span></h2>
-      <div class="card"><table><tr><th>Notion</th><th>Tirées / liste</th><th>Chance par question</th><th>Vues</th><th>Maîtrisées</th><th>Points attendus</th><th></th></tr>
+      <div class="card"><table class="prog"><tr><th>Notion</th><th>Tirées / liste</th><th>Chance par question</th><th>Vues</th><th>Maîtrisées</th><th>Points attendus</th><th></th></tr>
       ${ns.map(([n, x]) => {
         const qs = NOTION_POOL[n];
         const seen = qs.filter((q) => st[q.id].seen).length, mast = qs.filter((q) => st[q.id].box >= MASTERED_BOX).length;
@@ -599,6 +599,18 @@ function syncCard() {
     <div class="actions" style="justify-content:flex-start"><button data-sync-now>Synchroniser maintenant</button><button data-sync-off>Délier cet appareil</button></div></div>`;
 }
 
+// Une seule action conseillée en haut de l'accueil, pour ne pas avoir à choisir parmi six cartes.
+function nextStepCard(st, due, exams) {
+  const lastExamAt = exams.at(-1)?.finishedAt || 0;
+  const step = due >= 5
+    ? { mode: "revision", title: `Réviser ${Math.min(due, 20)} questions`, why: `${due} question(s) arrivent à échéance : c'est le plus rentable pour mémoriser.`, btn: "Réviser maintenant" }
+    : Date.now() - lastExamAt > 2 * DAY
+      ? { mode: "exam", title: "Faire un examen blanc", why: "40 questions en 45 minutes, comme le jour J. Visez 1 minute par question.", btn: "Commencer l'examen blanc" }
+      : { mode: "coverage", title: "Découvrir de nouvelles questions", why: `${POOL.filter((q) => st[q.id].box === 0).length} questions pas encore réussies, les plus probables d'abord.`, btn: "Continuer le parcours" };
+  return `<div class="card next-card"><div class="next-k">Prochaine étape</div><h2>${step.title}</h2><p>${step.why}</p>
+    <button class="primary block" data-start="${step.mode}">${step.btn}</button></div>`;
+}
+
 function viewHome() {
   const exams = data.attempts.filter((a) => a.mode === "exam");
   const st = questionStates();
@@ -609,21 +621,23 @@ function viewHome() {
     ${readSync() ? "" : STATIC ? '<p class="muted">Version en ligne : vos résultats sont gardés sur cet appareil. Pour les retrouver aussi sur france.local, reliez vos appareils (<a href="#/bilan">Bilan</a>).</p>' : ""}
     ${data.offline ?'<div class="warn">Serveur injoignable : vos résultats sont gardés dans ce navigateur et seront enregistrés dès que le site sera de nouveau accessible.</div>' : ""}
     <h1>S'entraîner à l'examen civique</h1>
-    <p class="muted">40 questions · 45 minutes · réussite à ${PASS_MARK}/40 (80 %). ${OFFICIAL_QUESTIONS.length} questions de connaissance de la liste officielle « naturalisation » + ${POOL.length - OFFICIAL_QUESTIONS.length} mises en situation d'entraînement. Tirage comme le vrai examen : un nombre fixe de questions par notion (<a href="#/programme">programme</a>).</p>
-    ${daysLeftBanner()}
+    <p class="muted hide-sm">40 questions · 45 minutes · réussite à ${PASS_MARK}/40 (80 %). ${OFFICIAL_QUESTIONS.length} questions de connaissance de la liste officielle « naturalisation » + ${POOL.length - OFFICIAL_QUESTIONS.length} mises en situation d'entraînement. Tirage comme le vrai examen : un nombre fixe de questions par notion (<a href="#/programme">programme</a>).</p>
+    <div class="hide-sm">${daysLeftBanner()}</div>
+    ${nextStepCard(st, due, exams)}
     <div class="kpis" style="margin:18px 0">
       <div class="card kpi"><div class="v">${last ? `${last.score}/40` : "—"}</div><div class="l">Dernier examen blanc</div></div>
       <div class="card kpi"><div class="v">${mastered}/${POOL.length}</div><div class="l">Questions maîtrisées</div></div>
       <div class="card kpi"><div class="v">${due}</div><div class="l">Questions à revoir aujourd'hui</div></div>
       <div class="card kpi"><div class="v">${expectedScore(st).toFixed(1)}</div><div class="l">Score attendu estimé /40</div></div>
     </div>
-    <div class="grid">
+    <h2 class="show-sm">Tous les entraînements</h2>
+    <div class="grid modes">
       <div class="card mode"><h3>Examen blanc</h3><p>40 questions réparties comme l'examen officiel, chronométré, correction à la fin.</p><button class="primary" data-start="exam">Commencer</button></div>
       <div class="card mode"><h3>Révision intelligente</h3><p>20 questions : d'abord celles que vous ratez ou qu'il faut revoir, puis les nouvelles. Correction immédiate.</p><button class="primary" data-start="revision">Réviser</button></div>
       <div class="card mode"><h3>Cours racontés</h3><p>Comprendre chaque notion par des histoires, avec fiche et pièges, puis un QCM dessus. ${Object.keys(readLessons()).length}/${LESSONS.length} lus.</p><button class="primary" onclick="location.hash='#/cours'">Lire</button></div>
       <div class="card mode"><h3>🗓️ Jeu des dates</h3><p>Avant ou après ? Quelle année ? Remets dans l'ordre. Pour fixer les dates sans effort.</p><button class="primary" onclick="location.hash='#/dates'">Jouer</button></div>
       <div class="card mode"><h3>Parcours complet</h3><p>20 questions jamais réussies (${POOL.filter((q) => st[q.id].box === 0).length} restantes), celles qui ont le plus de chances de tomber d'abord.</p><button class="primary" data-start="coverage">Continuer</button></div>
-      <div class="card mode"><h3>Par thème</h3><p>12 questions d'un seul thème, avec explications.</p>
+      <div class="card mode theme-mode"><h3>Par thème</h3><p>12 questions d'un seul thème, avec explications.</p>
         <select id="theme">${Object.entries(THEMES).map(([k, t]) => `<option value="${k}">${t.name}</option>`).join("")}</select>
         <button data-start="theme">S'entraîner</button></div>
     </div>`;
@@ -640,18 +654,22 @@ function viewQuiz() {
     return c === it.chosen ? "sel" : "";
   };
   const left = exam ? Math.max(0, Math.round((s.deadline - Date.now()) / 1000)) : 0;
+  if (s.ov === undefined) s.ov = window.innerWidth > 700; // vue d'ensemble ouverte d'office sur grand écran
   return `
-    <div class="quiz-head">
-      <div><b>Question ${s.index + 1}/${s.items.length}</b> <span class="muted">· ${modeName(s)}</span></div>
-      ${exam ? `<div class="timer">⏱ ${fmtTime(left)}</div>` : ""}
+    <div class="quiz-bar">
+      <div class="quiz-head">
+        <button class="quit" data-quit title="Quitter" aria-label="Quitter la session">✕</button>
+        <div class="qh-main"><b>${s.index + 1}/${s.items.length}</b> <span class="muted">· ${modeName(s)}</span></div>
+        ${exam ? `<div class="timer">⏱ ${fmtTime(left)}</div>` : ""}
+      </div>
+      <div class="progress"><div style="width:${pct(exam ? answered : s.index, s.items.length)}%"></div></div>
     </div>
-    <div class="progress"><div style="width:${pct(exam ? answered : s.index, s.items.length)}%"></div></div>
-    <div class="card">
+    <div class="card quiz-card">
       <span class="tag">${NOTIONS[q.n].name}</span>${q.s ? '<span class="tag sit">Mise en situation (rédigée pour l\'entraînement)</span>' : q.o ? '<span class="tag off">Question officielle</span>' : ""}
       <div class="question">${esc(q.q)}</div>
       <div class="choices">${it.choices.map((c, i) => `<button class="choice ${choiceClass(c)}" data-choice="${i}" ${reveal ? "disabled" : ""}>${String.fromCharCode(65 + i)}. ${esc(c)}</button>`).join("")}</div>
       ${reveal ? `<div class="expl">${it.chosen === q.a[0] ? "✅ Bonne réponse." : `❌ La bonne réponse : <b>${esc(q.a[0])}</b>.`}<br>${esc(q.e)}</div>` : ""}
-      <div class="actions">
+      <div class="actions quiz-actions">
         ${exam ? `<button data-go="-1" ${s.index === 0 ? "disabled" : ""}>← Précédente</button>` : "<span></span>"}
         ${exam
           ? s.index < s.items.length - 1
@@ -661,9 +679,10 @@ function viewQuiz() {
             ? `<button class="primary" data-next>${s.index < s.items.length - 1 ? "Question suivante →" : "Voir le résultat"}</button>`
             : `<button class="primary" data-check ${it.chosen === null ? "disabled" : ""}>Valider</button>`}
       </div>
-      ${exam ? `<div class="dots">${s.items.map((x, i) => `<button class="${x.chosen !== null ? "done" : ""} ${i === s.index ? "cur" : ""}" data-jump="${i}">${i + 1}</button>`).join("")}</div>
-               <div class="actions"><span></span><button data-finish>Rendre la copie</button></div>` : ""}
-    </div>`;
+    </div>
+    ${exam ? `<details class="card overview" ${s.ov ? "open" : ""}><summary>Vue d'ensemble · ${answered}/${s.items.length} répondues</summary>
+      <div class="dots">${s.items.map((x, i) => `<button class="${x.chosen !== null ? "done" : ""} ${i === s.index ? "cur" : ""}" data-jump="${i}">${i + 1}</button>`).join("")}</div>
+      <div class="actions"><span></span><button data-finish>Rendre la copie</button></div></details>` : ""}`;
 }
 
 function themeBars(answers, withMastery) {
@@ -798,6 +817,15 @@ function viewBilan() {
 function render() {
   const h = location.hash || "#/";
   if (h !== "#/quiz" && session) { clearInterval(timerHandle); session = null; }
+  // Pendant un quiz : mode concentration (pas de menu, barre d'actions en bas sur téléphone).
+  document.body.classList.toggle("quizzing", h === "#/quiz");
+  const cd = document.getElementById("countdown");
+  if (cd) {
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const d = Math.round((new Date(EXAM_DATE).setHours(0, 0, 0, 0) - today) / DAY);
+    cd.textContent = d > 0 ? `Examen J-${d}` : d === 0 ? "Examen aujourd'hui" : "";
+    cd.title = "Examen réel : lundi 21 décembre, 13 h 30";
+  }
   document.querySelectorAll("[data-nav]").forEach((a) => a.classList.toggle("active", a.dataset.nav === "home" ? h === "#/" : h.startsWith("#/" + a.dataset.nav)));
   if (h === "#/quiz") $app.innerHTML = viewQuiz();
   else if (h === "#/bilan") $app.innerHTML = viewBilan();
@@ -838,7 +866,12 @@ $app.addEventListener("click", (e) => {
     return render();
   }
   if (!session) return;
+  if (b.dataset.quit !== undefined) {
+    if (!confirm("Quitter cette session ? Les réponses données ne seront pas enregistrées.")) return;
+    clearInterval(timerHandle); session = null; location.hash = "#/"; return;
+  }
   const it = session.items[session.index];
+  const before = session.index;
   if (b.dataset.choice !== undefined) { it.chosen = it.choices[+b.dataset.choice]; it.at = Date.now(); }
   else if (b.dataset.check !== undefined) { recordTime(it); session.revealed = true; }
   else if (b.dataset.next !== undefined) {
@@ -854,7 +887,12 @@ $app.addEventListener("click", (e) => {
     return finishSession();
   }
   render();
+  // Nouvelle question : revenir en haut. Correction affichée : l'amener à l'écran.
+  if (session && session.index !== before) window.scrollTo({ top: 0 });
+  else if (b.dataset.check !== undefined) document.querySelector(".expl")?.scrollIntoView({ block: "nearest", behavior: "smooth" });
 });
+// Garder la vue d'ensemble de l'examen ouverte ou fermée d'une question à l'autre.
+$app.addEventListener("toggle", (e) => { if (session && e.target.matches("details.overview")) session.ov = e.target.open; }, true);
 
 function updateGuessCount() {
   const el = document.getElementById("guess-count");

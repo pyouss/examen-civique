@@ -2,7 +2,11 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12141b" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Examen civique">
   <title>Examen civique – Entraînement</title>
   <meta name="description" content="Entraînement à l'examen civique (mention naturalisation) : examens blancs tirés comme le vrai examen, cours racontés, fiches et révision espacée.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 2'><rect width='1' height='2' fill='%230055a4'/><rect x='1' width='1' height='2' fill='%23fff'/><rect x='2' width='1' height='2' fill='%23ef4135'/></svg>">
@@ -16,13 +20,15 @@
 </head>
 <body>
   <header class="top">
-    <div class="brand"><span class="flag"><i></i><i></i><i></i></span> Examen civique</div>
-    <nav>
-      <a href="#/" data-nav="home">Accueil</a>
-      <a href="#/cours" data-nav="cours">Cours</a>
-      <a href="#/dates" data-nav="dates">Dates</a>
-      <a href="#/programme" data-nav="programme">Programme</a>
-      <a href="#/bilan" data-nav="bilan">Bilan</a>
+    <a class="brand" href="#/"><span class="flag"><i></i><i></i><i></i></span> Examen civique</a>
+    <span class="countdown" id="countdown"></span>
+    <!-- Sur téléphone, cette navigation devient une barre d'onglets en bas de l'écran (css/style.css). -->
+    <nav class="tabbar">
+      <a href="#/" data-nav="home"><span class="ni" aria-hidden="true">🏠</span><span>Accueil</span></a>
+      <a href="#/cours" data-nav="cours"><span class="ni" aria-hidden="true">📖</span><span>Cours</span></a>
+      <a href="#/dates" data-nav="dates"><span class="ni" aria-hidden="true">🗓️</span><span>Dates</span></a>
+      <a href="#/programme" data-nav="programme"><span class="ni" aria-hidden="true">🧭</span><span>Programme</span></a>
+      <a href="#/bilan" data-nav="bilan"><span class="ni" aria-hidden="true">📊</span><span>Bilan</span></a>
     </nav>
   </header>
   <main id="app"></main>
