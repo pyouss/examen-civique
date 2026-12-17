@@ -110,45 +110,56 @@ function questionStates() {
 const isDue = (s, now = Date.now()) => s.seen > 0 && now - s.last >= INTERVAL_DAYS[s.box] * DAY;
 
 // ---------- Construction des sessions ----------
-// Comme l'examen officiel (arrêté du 10/10/2025, art. 3) : un nombre fixe de questions par notion.
+// Tous les tirages passent d'abord par les questions jamais vues, puis par les moins vues
+// (et, à égalité, celles vues il y a le plus longtemps), pour couvrir toute la liste au plus vite.
+const freshFirst = (list, st) => shuffle(list).sort((a, b) => st[a.id].seen - st[b.id].seen || st[a.id].last - st[b.id].last);
+
+// Comme l'examen officiel (arrêté du 10/10/2025, art. 3) : un nombre fixe de questions par notion,
+// choisies dans chaque notion parmi les questions jamais vues d'abord.
 function buildExam() {
-  return Object.entries(NOTIONS).flatMap(([n, x]) => shuffle(NOTION_POOL[n]).slice(0, x.k));
+  const st = questionStates();
+  return Object.entries(NOTIONS).flatMap(([n, x]) => freshFirst(NOTION_POOL[n], st).slice(0, x.k));
 }
 
-// Session sur une notion : d'abord ce qui n'est pas encore maîtrisé.
+// Session sur une notion : ce qui n'est pas maîtrisé, les questions jamais vues en premier.
 function buildNotion(n) {
   const st = questionStates();
-  const qs = shuffle(NOTION_POOL[n]).sort((a, b) => (st[a.id].box >= MASTERED_BOX) - (st[b.id].box >= MASTERED_BOX) || st[a.id].box - st[b.id].box);
+  const qs = freshFirst(NOTION_POOL[n], st).sort((a, b) => (st[a.id].box >= MASTERED_BOX) - (st[b.id].box >= MASTERED_BOX) || (st[a.id].seen > 0) - (st[b.id].seen > 0) || st[a.id].box - st[b.id].box);
   return shuffle(qs.slice(0, 15));
 }
 
-// Parcours complet : toutes les questions jamais réussies, les plus probables à l'examen d'abord.
+// Nouvelles questions : jamais vues d'abord, puis jamais réussies ; les plus probables à l'examen en premier.
 function buildCoverage() {
   const st = questionStates();
   const todo = POOL.filter((q) => st[q.id].box === 0);
-  return shuffle(shuffle(todo).sort((a, b) => drawChance(b) - drawChance(a)).slice(0, 20));
+  return shuffle(shuffle(todo).sort((a, b) => (st[a.id].seen > 0) - (st[b.id].seen > 0) || drawChance(b) - drawChance(a)).slice(0, 20));
 }
 
 function buildTheme(theme) {
-  return shuffle(POOL.filter((q) => q.t === theme)).slice(0, 12);
+  const st = questionStates();
+  return shuffle(freshFirst(POOL.filter((q) => q.t === theme), st).slice(0, 12));
 }
 
+// Révision : au plus 8 questions à revoir (mémoire) et le reste en questions jamais vues (couverture).
+const REVISION_DUE_MAX = 8;
 function buildRevision() {
   const st = questionStates();
   // À échéance égale, priorité aux questions qui ont le plus de chances de tomber (notion à petite liste).
   const due = POOL.filter((q) => isDue(st[q.id])).sort((a, b) => st[a.id].box - st[b.id].box || drawChance(b) - drawChance(a) || st[b.id].wrong - st[a.id].wrong);
   const unseen = shuffle(POOL.filter((q) => st[q.id].seen === 0)).sort((a, b) => drawChance(b) - drawChance(a));
   const rest = POOL.filter((q) => st[q.id].seen > 0 && !isDue(st[q.id])).sort((a, b) => st[a.id].box - st[b.id].box);
-  return shuffle([...due, ...unseen, ...rest].slice(0, 20));
+  const dueTake = due.slice(0, Math.max(REVISION_DUE_MAX, 20 - unseen.length));
+  return shuffle([...dueTake, ...unseen, ...due.slice(dueTake.length), ...rest].slice(0, 20));
 }
 
 function startSession(mode, theme) {
   const qs = mode === "exam" ? buildExam() : mode === "theme" ? buildTheme(theme) : mode === "notion" ? buildNotion(theme)
     : mode === "coverage" ? buildCoverage() : buildRevision();
   if (!qs.length) { alert("Rien à travailler ici pour l'instant."); return; }
+  const st = questionStates();
   session = {
     mode, theme, startedAt: Date.now(), index: 0,
-    items: qs.map((q) => ({ q, choices: shuffle(q.a), chosen: null, shownAt: 0, timeMs: 0, at: 0 })),
+    items: qs.map((q) => ({ q, fresh: !st[q.id].seen, choices: shuffle(q.a), chosen: null, shownAt: 0, timeMs: 0, at: 0 })),
     revealed: false,
   };
   if (mode === "exam") {
@@ -603,7 +614,7 @@ function syncCard() {
 function nextStepCard(st, due, exams) {
   const lastExamAt = exams.at(-1)?.finishedAt || 0;
   const step = due >= 5
-    ? { mode: "revision", title: `Réviser ${Math.min(due, 20)} questions`, why: `${due} question(s) arrivent à échéance : c'est le plus rentable pour mémoriser.`, btn: "Réviser maintenant" }
+    ? { mode: "revision", title: "Réviser et découvrir", why: `${Math.min(due, REVISION_DUE_MAX)} question(s) à revoir parmi ${due}, complétées par des questions jamais vues (${POOL.filter((q) => !st[q.id].seen).length} restantes).`, btn: "Réviser maintenant" }
     : Date.now() - lastExamAt > 2 * DAY
       ? { mode: "exam", title: "Faire un examen blanc", why: "40 questions en 45 minutes, comme le jour J. Visez 1 minute par question.", btn: "Commencer l'examen blanc" }
       : { mode: "coverage", title: "Découvrir de nouvelles questions", why: `${POOL.filter((q) => st[q.id].box === 0).length} questions pas encore réussies, les plus probables d'abord.`, btn: "Continuer le parcours" };
@@ -626,17 +637,17 @@ function viewHome() {
     ${nextStepCard(st, due, exams)}
     <div class="kpis" style="margin:18px 0">
       <div class="card kpi"><div class="v">${last ? `${last.score}/40` : "—"}</div><div class="l">Dernier examen blanc</div></div>
-      <div class="card kpi"><div class="v">${mastered}/${POOL.length}</div><div class="l">Questions maîtrisées</div></div>
+      <div class="card kpi"><div class="v">${POOL.filter((q) => st[q.id].seen).length}/${POOL.length}</div><div class="l">Questions déjà vues · ${mastered} maîtrisées</div></div>
       <div class="card kpi"><div class="v">${due}</div><div class="l">Questions à revoir aujourd'hui</div></div>
       <div class="card kpi"><div class="v">${expectedScore(st).toFixed(1)}</div><div class="l">Score attendu estimé /40</div></div>
     </div>
     <h2 class="show-sm">Tous les entraînements</h2>
     <div class="grid modes">
-      <div class="card mode"><h3>Examen blanc</h3><p>40 questions réparties comme l'examen officiel, chronométré, correction à la fin.</p><button class="primary" data-start="exam">Commencer</button></div>
-      <div class="card mode"><h3>Révision intelligente</h3><p>20 questions : d'abord celles que vous ratez ou qu'il faut revoir, puis les nouvelles. Correction immédiate.</p><button class="primary" data-start="revision">Réviser</button></div>
+      <div class="card mode"><h3>Examen blanc</h3><p>40 questions réparties comme l'examen officiel, jamais vues en priorité. Chronométré, correction à la fin.</p><button class="primary" data-start="exam">Commencer</button></div>
+      <div class="card mode"><h3>Révision intelligente</h3><p>20 questions : jusqu'à ${REVISION_DUE_MAX} à revoir, le reste jamais vues. Correction immédiate.</p><button class="primary" data-start="revision">Réviser</button></div>
       <div class="card mode"><h3>Cours racontés</h3><p>Comprendre chaque notion par des histoires, avec fiche et pièges, puis un QCM dessus. ${Object.keys(readLessons()).length}/${LESSONS.length} lus.</p><button class="primary" onclick="location.hash='#/cours'">Lire</button></div>
       <div class="card mode"><h3>🗓️ Jeu des dates</h3><p>Avant ou après ? Quelle année ? Remets dans l'ordre. Pour fixer les dates sans effort.</p><button class="primary" onclick="location.hash='#/dates'">Jouer</button></div>
-      <div class="card mode"><h3>Parcours complet</h3><p>20 questions jamais réussies (${POOL.filter((q) => st[q.id].box === 0).length} restantes), celles qui ont le plus de chances de tomber d'abord.</p><button class="primary" data-start="coverage">Continuer</button></div>
+      <div class="card mode"><h3>Parcours complet</h3><p>20 questions jamais vues d'abord (${POOL.filter((q) => !st[q.id].seen).length} restantes), puis jamais réussies ; les plus probables à l'examen en premier.</p><button class="primary" data-start="coverage">Continuer</button></div>
       <div class="card mode theme-mode"><h3>Par thème</h3><p>12 questions d'un seul thème, avec explications.</p>
         <select id="theme">${Object.entries(THEMES).map(([k, t]) => `<option value="${k}">${t.name}</option>`).join("")}</select>
         <button data-start="theme">S'entraîner</button></div>
@@ -665,7 +676,7 @@ function viewQuiz() {
       <div class="progress"><div style="width:${pct(exam ? answered : s.index, s.items.length)}%"></div></div>
     </div>
     <div class="card quiz-card">
-      <span class="tag">${NOTIONS[q.n].name}</span>${q.s ? '<span class="tag sit">Mise en situation (rédigée pour l\'entraînement)</span>' : q.o ? '<span class="tag off">Question officielle</span>' : ""}
+      <span class="tag">${NOTIONS[q.n].name}</span>${q.s ? '<span class="tag sit">Mise en situation (rédigée pour l\'entraînement)</span>' : q.o ? '<span class="tag off">Question officielle</span>' : ""}${it.fresh ? '<span class="tag new">Nouvelle</span>' : ""}
       <div class="question">${esc(q.q)}</div>
       <div class="choices">${it.choices.map((c, i) => `<button class="choice ${choiceClass(c)}" data-choice="${i}" ${reveal ? "disabled" : ""}>${String.fromCharCode(65 + i)}. ${esc(c)}</button>`).join("")}</div>
       ${reveal ? `<div class="expl">${it.chosen === q.a[0] ? "✅ Bonne réponse." : `❌ La bonne réponse : <b>${esc(q.a[0])}</b>.`}<br>${esc(q.e)}</div>` : ""}
