@@ -191,6 +191,7 @@ async function finishSession() {
   attempt.score = attempt.answers.filter((a) => a.correct).length;
   attempt.total = attempt.answers.length;
   await saveAttempt(attempt);
+  syncNow(); // en arrière-plan : la session part aussi vers les autres appareils
   session = null;
   location.hash = "#/resultat/" + attempt.id;
 }
@@ -495,13 +496,107 @@ async function importHistory(file) {
   const known = new Set(data.attempts.map((a) => a.id));
   const fresh = incoming.filter((a) => a && a.id && Array.isArray(a.answers) && !known.has(a.id));
   if (!fresh.length) return alert("Aucune nouvelle session dans ce fichier.");
-  if (STATIC) { data.attempts.push(...fresh); data.attempts.sort((a, b) => a.finishedAt - b.finishedAt); writeHistory(data); }
-  else {
-    writePending([...readPending(), ...fresh]);
-    await loadData();
-  }
+  await addAttempts(fresh);
   alert(`${fresh.length} session(s) ajoutée(s).`);
   render();
+  syncAndRefresh();
+}
+
+// Ajoute des sessions venues d'ailleurs (fichier, autre appareil) au stockage de ce site.
+async function addAttempts(list) {
+  if (STATIC) { data.attempts.push(...list); data.attempts.sort((a, b) => a.finishedAt - b.finishedAt); writeHistory(data); return; }
+  writePending([...readPending(), ...list]);
+  await loadData();
+}
+
+// ---------- Synchronisation entre appareils (Gist GitHub secret) ----------
+// Chaque appareil fusionne son historique avec un Gist secret : à l'ouverture, après chaque session
+// et quand on revient sur l'onglet. On ne fait qu'ajouter des sessions (union par id), jamais en retirer.
+const SYNC_KEY = "examen-civique-sync"; // { token, gistId } propre à ce navigateur
+const GIST_FILE = "examen-civique-historique.json";
+const readSync = () => { try { return JSON.parse(localStorage.getItem(SYNC_KEY)) || null; } catch { return null; } };
+const writeSync = (s) => { try { s ? localStorage.setItem(SYNC_KEY, JSON.stringify(s)) : localStorage.removeItem(SYNC_KEY); } catch {} };
+let syncState = { status: "idle", at: 0, error: "" };
+let syncing = null;
+
+async function gh(path, token, opts = {}) {
+  const r = await fetch("https://api.github.com" + path, {
+    ...opts, cache: "no-store",
+    headers: { Accept: "application/vnd.github+json", Authorization: "Bearer " + token, ...(opts.body ? { "Content-Type": "application/json" } : {}) },
+  });
+  if (!r.ok) throw new Error(r.status === 401 ? "jeton refusé par GitHub" : r.status === 404 ? "Gist introuvable" : "GitHub " + r.status);
+  return r.json();
+}
+
+async function gistRead(cfg) {
+  const f = (await gh("/gists/" + cfg.gistId, cfg.token)).files[GIST_FILE];
+  if (!f) return [];
+  const text = f.truncated ? await (await fetch(f.raw_url, { cache: "no-store" })).text() : f.content;
+  try { return JSON.parse(text).attempts || []; } catch { return []; }
+}
+
+const gistContent = (attempts) => ({ files: { [GIST_FILE]: { content: JSON.stringify({ attempts }) } } });
+
+async function connectSync(token) {
+  token = token.trim();
+  if (!token) return alert("Collez d'abord le jeton GitHub.");
+  try {
+    const gists = await gh("/gists?per_page=100", token);
+    let gist = gists.find((g) => g.files[GIST_FILE]);
+    if (!gist) gist = await gh("/gists", token, { method: "POST", body: JSON.stringify({ public: false, description: "Examen civique : historique d'entraînement", ...gistContent(data.attempts) }) });
+    writeSync({ token, gistId: gist.id });
+  } catch (e) { return alert("Connexion impossible : " + e.message); }
+  await syncAndRefresh(true);
+}
+
+function syncNow() {
+  const cfg = readSync();
+  if (!cfg) return Promise.resolve(false);
+  if (syncing) return syncing;
+  syncState = { ...syncState, status: "busy" };
+  syncing = (async () => {
+    try {
+      const remote = (await gistRead(cfg)).filter((a) => a && a.id && Array.isArray(a.answers));
+      const known = new Set(data.attempts.map((a) => a.id));
+      const fromRemote = remote.filter((a) => !known.has(a.id));
+      if (fromRemote.length) await addAttempts(fromRemote);
+      // On écrit l'union, pour ne jamais retirer du Gist une session qu'on n'a pas ici (ex. serveur injoignable).
+      const remoteIds = new Set(remote.map((a) => a.id));
+      const missing = data.attempts.filter((a) => !remoteIds.has(a.id));
+      if (missing.length) {
+        const union = [...remote, ...missing].sort((a, b) => a.finishedAt - b.finishedAt);
+        await gh("/gists/" + cfg.gistId, cfg.token, { method: "PATCH", body: JSON.stringify(gistContent(union)) });
+      }
+      syncState = { status: "ok", at: Date.now(), error: "", pulled: fromRemote.length, pushed: missing.length };
+    } catch (e) {
+      syncState = { status: "error", at: Date.now(), error: e.message };
+    }
+    syncing = null;
+    return true;
+  })();
+  return syncing;
+}
+
+async function syncAndRefresh(force) {
+  const before = data.attempts.length;
+  const ran = await syncNow();
+  if (ran && !session && (force || data.attempts.length !== before || location.hash === "#/bilan")) render();
+}
+
+function syncCard() {
+  const cfg = readSync();
+  if (!cfg) return `<div class="card"><p class="muted" style="margin-top:0">Pour retrouver le même historique sur france.local et sur la version en ligne (téléphone), reliez chaque appareil au même Gist GitHub secret.
+      1) <a href="https://github.com/settings/tokens/new?scopes=gist&description=Examen%20civique%20sync" target="_blank" rel="noopener">Créer un jeton</a> avec seulement la case « gist » cochée.
+      2) Collez-le ici, sur chaque appareil. Il reste dans ce navigateur et ne sert qu'à lire et écrire vos Gists.</p>
+    <div class="actions" style="justify-content:flex-start"><input type="password" data-sync-token placeholder="ghp_…" autocomplete="off" style="flex:1;min-width:12rem;padding:.5rem">
+      <button data-sync-connect>Relier cet appareil</button></div></div>`;
+  const s = syncState;
+  const line = s.status === "busy" ? "Synchronisation en cours…"
+    : s.status === "error" ? `<span style="color:var(--danger,#c0392b)">Échec de la synchronisation : ${esc(s.error)}</span>`
+    : s.status === "ok" ? `Synchronisé à ${new Date(s.at).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })}${s.pulled ? ` · ${s.pulled} session(s) récupérée(s)` : ""}${s.pushed ? ` · ${s.pushed} envoyée(s)` : ""}.`
+    : "Pas encore synchronisé.";
+  return `<div class="card"><p style="margin-top:0">✅ Cet appareil est relié au Gist <a href="https://gist.github.com/${esc(cfg.gistId)}" target="_blank" rel="noopener">${esc(cfg.gistId.slice(0, 7))}</a>. ${line}</p>
+    <div class="actions" style="justify-content:flex-start"><button data-sync-now>Synchroniser maintenant</button><button data-sync-off>Délier cet appareil</button></div></div>`;
 }
 
 function viewHome() {
@@ -511,7 +606,7 @@ function viewHome() {
   const mastered = POOL.filter((q) => st[q.id].box >= MASTERED_BOX).length;
   const last = exams.at(-1);
   return `
-    ${STATIC ? '<p class="muted">Version en ligne : vos résultats sont gardés sur cet appareil, dans ce navigateur.</p>' : ""}
+    ${readSync() ? "" : STATIC ? '<p class="muted">Version en ligne : vos résultats sont gardés sur cet appareil. Pour les retrouver aussi sur france.local, reliez vos appareils (<a href="#/bilan">Bilan</a>).</p>' : ""}
     ${data.offline ?'<div class="warn">Serveur injoignable : vos résultats sont gardés dans ce navigateur et seront enregistrés dès que le site sera de nouveau accessible.</div>' : ""}
     <h1>S'entraîner à l'examen civique</h1>
     <p class="muted">40 questions · 45 minutes · réussite à ${PASS_MARK}/40 (80 %). ${OFFICIAL_QUESTIONS.length} questions de connaissance de la liste officielle « naturalisation » + ${POOL.length - OFFICIAL_QUESTIONS.length} mises en situation d'entraînement. Tirage comme le vrai examen : un nombre fixe de questions par notion (<a href="#/programme">programme</a>).</p>
@@ -691,8 +786,10 @@ function viewBilan() {
       ${data.attempts.slice().reverse().map((a) => `<tr><td>${new Date(a.finishedAt).toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" })}</td>
         <td>${modeName(a)}</td>
         <td>${a.score}/${a.total}</td><td><a href="#/resultat/${a.id}">détail</a></td></tr>`).join("")}</table></div>
-    <h2>Changer d'appareil</h2>
-    <div class="card"><p class="muted" style="margin-top:0">${STATIC ? "Sur la version en ligne, l'historique reste dans ce navigateur." : "Ici, l'historique est enregistré sur le serveur de la maison."} Exportez-le en fichier pour le reprendre sur un autre appareil (téléphone, version en ligne ↔ france.local) : l'import ajoute les sessions sans créer de doublon.</p>
+    <h2>Synchroniser entre appareils</h2>
+    ${syncCard()}
+    <h2>Changer d'appareil à la main</h2>
+    <div class="card"><p class="muted" style="margin-top:0">${STATIC ? "Sur la version en ligne, l'historique reste dans ce navigateur." : "Ici, l'historique est enregistré sur le serveur de la maison."} Sans synchronisation, exportez-le en fichier pour le reprendre sur un autre appareil (téléphone, version en ligne ↔ france.local) : l'import ajoute les sessions sans créer de doublon.</p>
       <div class="actions" style="justify-content:flex-start"><button data-export>Exporter l'historique</button><label class="btn">Importer un fichier<input type="file" accept=".json,application/json" data-import hidden></label></div></div>`;
 }
 
@@ -722,6 +819,12 @@ $app.addEventListener("click", (e) => {
   if (!b) return;
   if (b.dataset.start) return startSession(b.dataset.start, b.dataset.notion || document.getElementById("theme")?.value);
   if (b.dataset.export !== undefined) return exportHistory();
+  if (b.dataset.syncConnect !== undefined) return connectSync(document.querySelector("[data-sync-token]")?.value || "");
+  if (b.dataset.syncNow !== undefined) { syncAndRefresh(true); return render(); }
+  if (b.dataset.syncOff !== undefined) {
+    if (!confirm("Délier cet appareil ? Son historique reste ici, et le Gist reste sur GitHub.")) return;
+    writeSync(null); syncState = { status: "idle", at: 0, error: "" }; return render();
+  }
   if (b.dataset.markread) { markRead(b.dataset.markread); return render(); }
   if (location.hash === "#/dates" && gameClick(b)) return;
   if (b.dataset.flipbtn !== undefined) { b.closest(".qcard").classList.remove("hidden"); return updateGuessCount(); }
@@ -776,4 +879,6 @@ $app.addEventListener("change", (e) => {
 });
 window.addEventListener("hashchange", render);
 window.addEventListener("beforeunload", (e) => { if (session) e.preventDefault(); });
-loadData().then(render);
+loadData().then(render).then(() => syncAndRefresh());
+// Retour sur l'onglet (ex. téléphone) : récupérer ce qui a été fait ailleurs entre-temps.
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && !session) syncAndRefresh(); });
