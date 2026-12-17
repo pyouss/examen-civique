@@ -759,7 +759,8 @@ function viewBilan() {
   const passed = exams.filter((a) => a.score >= PASS_MARK).length;
   const avgTime = all.length ? Math.round(all.reduce((s, a) => s + (a.timeMs || 0), 0) / all.length / 1000) : 0;
 
-  if (!data.attempts.length) return `<h1>Bilan</h1><p class="muted">Aucune session enregistrée pour l'instant.</p><button class="primary" onclick="location.hash='#/'">Commencer</button>`;
+  if (!data.attempts.length) return `<h1>Bilan</h1><p class="muted">Aucune session enregistrée pour l'instant.</p><button class="primary" onclick="location.hash='#/'">Commencer</button>
+    <h2>Retrouver l'historique d'un autre appareil</h2>${syncCard()}`;
   return `
     <h1>Bilan d'apprentissage</h1>
     <p class="muted">${data.attempts.length} session(s) · ${all.length} réponses · ${days} jour(s) d'entraînement</p>
