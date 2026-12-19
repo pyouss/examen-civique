@@ -152,9 +152,38 @@ function buildRevision() {
   return shuffle([...dueTake, ...unseen, ...due.slice(dueTake.length), ...rest].slice(0, 20));
 }
 
+// ---------- Marathon : les questions les plus risquées, d'affilée, jusqu'à ce qu'on s'arrête ----------
+// Taux de réussite par notion, lissé vers 70 % tant qu'il y a peu de réponses (estimation pour les questions jamais vues).
+function notionAccuracy() {
+  const tally = {};
+  for (const a of data.attempts) for (const x of a.answers) {
+    const n = QBYID[x.qid]?.n; if (!n) continue;
+    (tally[n] ||= { ok: 0, all: 0 }); tally[n].all++; if (x.correct) tally[n].ok++;
+  }
+  return Object.fromEntries(Object.keys(NOTIONS).map((n) => { const t = tally[n] || { ok: 0, all: 0 }; return [n, (t.ok + 0.7 * 5) / (t.all + 5)]; }));
+}
+// Risque de perdre un point sur une question = chance qu'elle tombe × chance de se tromper (d'après votre historique).
+function questionRisk(q, st, acc) {
+  const s = st[q.id];
+  const p = !s.seen ? acc[q.n] : s.box === 0 ? 0.35 : s.box < MASTERED_BOX ? Math.max(0.45, 0.85 - 0.15 * s.wrong) : 0.95;
+  return drawChance(q) * (1 - p);
+}
+const MARATHON_SIZE = 80, MARATHON_RETRY_GAP = 4, MARATHON_MAX_RETRIES = 2;
+function buildMarathon() {
+  const st = questionStates(), acc = notionAccuracy();
+  return POOL.filter((q) => st[q.id].box < MASTERED_BOX)
+    .map((q) => ({ q, r: questionRisk(q, st, acc) * (0.85 + 0.3 * Math.random()) })) // un peu de hasard pour varier l'ordre
+    .sort((a, b) => b.r - a.r).slice(0, MARATHON_SIZE).map((x) => x.q);
+}
+function marathonStats(s) {
+  const done = s.items.filter((x) => x.checked);
+  let streak = 0; for (let i = done.length - 1; i >= 0 && done[i].chosen === done[i].q.a[0]; i--) streak++;
+  return { done: done.length, ok: done.filter((x) => x.chosen === x.q.a[0]).length, streak, retries: s.items.slice(s.index + 1).filter((x) => x.retry).length };
+}
+
 function startSession(mode, theme) {
   const qs = mode === "exam" ? buildExam() : mode === "theme" ? buildTheme(theme) : mode === "notion" ? buildNotion(theme)
-    : mode === "coverage" ? buildCoverage() : buildRevision();
+    : mode === "coverage" ? buildCoverage() : mode === "marathon" ? buildMarathon() : buildRevision();
   if (!qs.length) { alert("Rien à travailler ici pour l'instant."); return; }
   const st = questionStates();
   session = {
@@ -188,7 +217,8 @@ async function finishSession() {
     startedAt: s.startedAt,
     finishedAt: now,
     durationSec: Math.round((now - s.startedAt) / 1000),
-    answers: s.items.map((it) => ({
+    // Marathon : on n'enregistre que les questions réellement corrigées (on peut s'arrêter n'importe quand).
+    answers: (s.mode === "marathon" ? s.items.filter((it) => it.checked) : s.items).map((it) => ({
       qid: it.q.id,
       theme: it.q.t,
       notion: it.q.n,
@@ -217,7 +247,7 @@ function daysLeftBanner() {
 
 function modeName(a) {
   return a.mode === "exam" ? "Examen blanc" : a.mode === "theme" ? "Thème : " + THEMES[a.theme].name
-    : a.mode === "notion" ? "Notion : " + NOTIONS[a.theme].name : a.mode === "coverage" ? "Parcours complet" : "Révision";
+    : a.mode === "notion" ? "Notion : " + NOTIONS[a.theme].name : a.mode === "coverage" ? "Parcours complet" : a.mode === "marathon" ? "Marathon" : "Révision";
 }
 
 // Estimation grossière de la probabilité de réussir chaque question, d'après son historique.
@@ -553,7 +583,8 @@ async function connectSync(token) {
   if (!token) return alert("Collez d'abord le jeton GitHub.");
   try {
     const gists = await gh("/gists?per_page=100", token);
-    let gist = gists.find((g) => g.files[GIST_FILE]);
+    // S'il en existe plusieurs (deux appareils reliés en même temps), prendre le plus récemment mis à jour.
+    let gist = gists.filter((g) => g.files[GIST_FILE]).sort((a, b) => b.updated_at.localeCompare(a.updated_at))[0];
     if (!gist) gist = await gh("/gists", token, { method: "POST", body: JSON.stringify({ public: false, description: "Examen civique : historique d'entraînement", ...gistContent(data.attempts) }) });
     writeSync({ token, gistId: gist.id });
   } catch (e) { return alert("Connexion impossible : " + e.message); }
@@ -613,7 +644,10 @@ function syncCard() {
 // Une seule action conseillée en haut de l'accueil, pour ne pas avoir à choisir parmi six cartes.
 function nextStepCard(st, due, exams) {
   const lastExamAt = exams.at(-1)?.finishedAt || 0;
-  const step = due >= 5
+  const unseen = POOL.filter((q) => !st[q.id].seen).length;
+  const step = unseen === 0 && Date.now() - lastExamAt <= 2 * DAY
+    ? { mode: "marathon", title: "Marathon des questions difficiles", why: "Toutes les questions sont vues : place à celles qui risquent le plus de vous coûter un point. Une erreur revient jusqu'à ce qu'elle soit corrigée.", btn: "Lancer le marathon" }
+    : due >= 5
     ? { mode: "revision", title: "Réviser et découvrir", why: `${Math.min(due, REVISION_DUE_MAX)} question(s) à revoir parmi ${due}, complétées par des questions jamais vues (${POOL.filter((q) => !st[q.id].seen).length} restantes).`, btn: "Réviser maintenant" }
     : Date.now() - lastExamAt > 2 * DAY
       ? { mode: "exam", title: "Faire un examen blanc", why: "40 questions en 45 minutes, comme le jour J. Visez 1 minute par question.", btn: "Commencer l'examen blanc" }
@@ -643,6 +677,7 @@ function viewHome() {
     </div>
     <h2 class="show-sm">Tous les entraînements</h2>
     <div class="grid modes">
+      <div class="card mode"><h3>🏃 Marathon des questions difficiles</h3><p>Sans fin : vos questions les plus risquées d'abord (souvent ratées, notions faibles, probables à l'examen). Une erreur revient 4 questions plus loin. Arrêtez quand vous voulez.</p><button class="primary" data-start="marathon">Lancer</button></div>
       <div class="card mode"><h3>Examen blanc</h3><p>40 questions réparties comme l'examen officiel, jamais vues en priorité. Chronométré, correction à la fin.</p><button class="primary" data-start="exam">Commencer</button></div>
       <div class="card mode"><h3>Révision intelligente</h3><p>20 questions : jusqu'à ${REVISION_DUE_MAX} à revoir, le reste jamais vues. Correction immédiate.</p><button class="primary" data-start="revision">Réviser</button></div>
       <div class="card mode"><h3>Cours racontés</h3><p>Comprendre chaque notion par des histoires, avec fiche et pièges, puis un QCM dessus. ${Object.keys(readLessons()).length}/${LESSONS.length} lus.</p><button class="primary" onclick="location.hash='#/cours'">Lire</button></div>
@@ -666,22 +701,25 @@ function viewQuiz() {
   };
   const left = exam ? Math.max(0, Math.round((s.deadline - Date.now()) / 1000)) : 0;
   if (s.ov === undefined) s.ov = window.innerWidth > 700; // vue d'ensemble ouverte d'office sur grand écran
+  const mara = s.mode === "marathon", ms = mara ? marathonStats(s) : null;
   return `
     <div class="quiz-bar">
       <div class="quiz-head">
         <button class="quit" data-quit title="Quitter" aria-label="Quitter la session">✕</button>
-        <div class="qh-main"><b>${s.index + 1}/${s.items.length}</b> <span class="muted">· ${modeName(s)}</span></div>
-        ${exam ? `<div class="timer">⏱ ${fmtTime(left)}</div>` : ""}
+        <div class="qh-main">${mara
+          ? `<b>🏃 ${ms.done} faites</b> <span class="muted">· ${ms.done ? pct(ms.ok, ms.done) : 0} % justes${ms.retries ? ` · ${ms.retries} à refaire` : ""}</span>`
+          : `<b>${s.index + 1}/${s.items.length}</b> <span class="muted">· ${modeName(s)}</span>`}</div>
+        ${exam ? `<div class="timer">⏱ ${fmtTime(left)}</div>` : mara && ms.streak >= 3 ? `<div class="streak">🔥 ${ms.streak}</div>` : ""}
       </div>
       <div class="progress"><div style="width:${pct(exam ? answered : s.index, s.items.length)}%"></div></div>
     </div>
     <div class="card quiz-card">
-      <span class="tag">${NOTIONS[q.n].name}</span>${q.s ? '<span class="tag sit">Mise en situation (rédigée pour l\'entraînement)</span>' : q.o ? '<span class="tag off">Question officielle</span>' : ""}${it.fresh ? '<span class="tag new">Nouvelle</span>' : ""}
+      <span class="tag">${NOTIONS[q.n].name}</span>${q.s ? '<span class="tag sit">Mise en situation (rédigée pour l\'entraînement)</span>' : q.o ? '<span class="tag off">Question officielle</span>' : ""}${it.fresh ? '<span class="tag new">Nouvelle</span>' : ""}${it.retry ? '<span class="tag sit">À refaire</span>' : ""}
       <div class="question">${esc(q.q)}</div>
       <div class="choices">${it.choices.map((c, i) => `<button class="choice ${choiceClass(c)}" data-choice="${i}" ${reveal ? "disabled" : ""}>${String.fromCharCode(65 + i)}. ${esc(c)}</button>`).join("")}</div>
       ${reveal ? `<div class="expl">${it.chosen === q.a[0] ? "✅ Bonne réponse." : `❌ La bonne réponse : <b>${esc(q.a[0])}</b>.`}<br>${esc(q.e)}</div>` : ""}
       <div class="actions quiz-actions">
-        ${exam ? `<button data-go="-1" ${s.index === 0 ? "disabled" : ""}>← Précédente</button>` : "<span></span>"}
+        ${exam ? `<button data-go="-1" ${s.index === 0 ? "disabled" : ""}>← Précédente</button>` : mara ? `<button data-finish>Terminer</button>` : "<span></span>"}
         ${exam
           ? s.index < s.items.length - 1
             ? `<button class="primary" data-go="1">Suivante →</button>`
@@ -884,7 +922,14 @@ $app.addEventListener("click", (e) => {
   const it = session.items[session.index];
   const before = session.index;
   if (b.dataset.choice !== undefined) { it.chosen = it.choices[+b.dataset.choice]; it.at = Date.now(); }
-  else if (b.dataset.check !== undefined) { recordTime(it); session.revealed = true; }
+  else if (b.dataset.check !== undefined) {
+    recordTime(it); session.revealed = true; it.checked = true;
+    // Marathon : une erreur revient quelques questions plus loin, jusqu'à 2 fois, pour la corriger tout de suite.
+    if (session.mode === "marathon" && it.chosen !== it.q.a[0] && (it.tries || 0) < MARATHON_MAX_RETRIES) {
+      const again = { q: it.q, retry: true, tries: (it.tries || 0) + 1, choices: shuffle(it.q.a), chosen: null, shownAt: 0, timeMs: 0, at: 0 };
+      session.items.splice(Math.min(session.index + 1 + MARATHON_RETRY_GAP, session.items.length), 0, again);
+    }
+  }
   else if (b.dataset.next !== undefined) {
     if (session.index === session.items.length - 1) return finishSession();
     session.index++; session.revealed = false;
@@ -892,7 +937,8 @@ $app.addEventListener("click", (e) => {
   else if (b.dataset.go) { recordTime(it); session.index += +b.dataset.go; }
   else if (b.dataset.jump) { recordTime(it); session.index = +b.dataset.jump; }
   else if (b.dataset.finish !== undefined) {
-    const missing = session.items.filter((x) => x.chosen === null).length;
+    const missing = session.mode === "marathon" ? 0 : session.items.filter((x) => x.chosen === null).length;
+    if (session.mode === "marathon" && !session.items.some((x) => x.checked)) { session = null; location.hash = "#/"; return; }
     if (missing && !confirm(`${missing} question(s) sans réponse. Rendre la copie quand même ?`)) return;
     recordTime(it);
     return finishSession();

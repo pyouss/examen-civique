@@ -34,6 +34,7 @@ select { font: inherit; padding: 8px; border-radius: 8px; border: 1px solid var(
 .tag { display: inline-block; font-size: .78rem; padding: 2px 8px; border-radius: 999px; background: var(--blue-soft); color: var(--blue); margin-right: 6px; }
 .tag.sit { background: var(--amber-soft); color: var(--amber); }
 .tag.off { background: var(--green-soft); color: var(--green); }
+.streak { font-weight: 700; color: var(--amber); white-space: nowrap; }
 .tag.new { background: var(--hl, #fff0a6); color: var(--hl-text, #10131c); font-weight: 600; }
 .timer { font-variant-numeric: tabular-nums; font-weight: 600; } .timer.low { color: var(--red); }
 .progress { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; margin-bottom: 16px; }
