@@ -77,7 +77,15 @@
    "L'abeille impériale",
    "Jeanne d'Arc"
   ],
-  "e": "Marianne est l'allégorie de la République ; la fleur de lys est un symbole de la monarchie, l'abeille celui de l'Empire napoléonien, et Jeanne d'Arc une héroïne historique, pas un symbole républicain."
+  "e": "Symboles de la République : Marianne, le drapeau bleu-blanc-rouge, La Marseillaise, la devise, le 14 juillet. La fleur de lys et la couronne évoquent la monarchie, l'abeille et l'aigle l'Empire ; Jeanne d'Arc est une figure historique, pas un symbole de la République.",
+  "alt": [
+   "Le drapeau tricolore",
+   "La Marseillaise"
+  ],
+  "w": [
+   "La couronne royale",
+   "L'aigle impérial"
+  ]
  },
  {
   "id": "OP09",
@@ -87,7 +95,13 @@
    "Sur le drapeau tricolore",
    "Dans la Déclaration des droits de l'homme de 1789"
   ],
-  "e": "La devise « Liberté, Égalité, Fraternité » (art. 2 de la Constitution) est inscrite sur les bâtiments publics, notamment les mairies et, depuis la loi du 8 juillet 2013, les écoles publiques."
+  "e": "La devise « Liberté, Égalité, Fraternité » est inscrite au fronton des mairies et des écoles publiques, et autour de l'arbre des pièces françaises de 1 et 2 euros. Elle ne figure pas sur les billets (communs à la zone euro) ni sur le drapeau.",
+  "alt": [
+   "Sur les pièces françaises de 1 et 2 euros"
+  ],
+  "w": [
+   "Sur la carte Vitale"
+  ]
  },
  {
   "id": "OP10",
@@ -187,7 +201,14 @@
    "Sur la carte Vitale",
    "Sur les pièces françaises de 1 et 2 euros"
   ],
-  "e": "Marianne figure sur les timbres-poste d'usage courant (et sur les pièces françaises de 1, 2 et 5 centimes d'euro) ; les billets en euros sont communs à la zone euro et ne la représentent pas."
+  "e": "Marianne figure sur les timbres-poste, sur les pièces de 1, 2 et 5 centimes, dans le logo de l'État sur les documents officiels, et en buste dans les mairies. Pas sur les billets en euros (communs à la zone euro), ni sur la carte Vitale, ni sur les pièces de 1 et 2 euros (un arbre).",
+  "alt": [
+   "Sur les pièces françaises de 1, 2 et 5 centimes",
+   "Sur le logo des documents officiels de l'État"
+  ],
+  "w": [
+   "Sur le drapeau tricolore"
+  ]
  },
  {
   "id": "OP20",
@@ -217,7 +238,15 @@
    "Porter plainte pour un vol",
    "Déposer sa déclaration d'impôts sur le revenu"
   ],
-  "e": "La mairie gère notamment l'état civil (naissance, mariage, décès) et l'inscription sur les listes électorales ; la naturalisation relève de la préfecture, la plainte de la police ou gendarmerie et l'impôt des services fiscaux."
+  "e": "La mairie gère l'état civil (naissances, mariages, PACS, décès), les listes électorales, souvent les cartes d'identité et passeports. La naturalisation et les titres de séjour relèvent de la préfecture, les plaintes de la police ou de la gendarmerie, les impôts des services fiscaux.",
+  "alt": [
+   "Se marier ou conclure un PACS",
+   "Déclarer la naissance d'un enfant"
+  ],
+  "w": [
+   "Demander un titre de séjour",
+   "Passer l'examen du permis de conduire"
+  ]
  },
  {
   "id": "OP23",
@@ -227,7 +256,14 @@
    "Le salaire des prêtres, pasteurs et rabbins dans toute la France",
    "Les cours de catéchisme dans les écoles publiques"
   ],
-  "e": "L'article 2 de la loi de 1905 interdit de salarier ou subventionner un culte, mais autorise les dépenses d'aumôneries pour assurer le libre exercice des cultes dans les lieux fermés (hôpitaux, prisons, lycées internats, armée). L'entretien des édifices cultuels publics d'avant 1905 et le régime concordataire d'Alsace-Moselle sont d'autres exceptions."
+  "e": "La loi de 1905 interdit de subventionner les cultes, avec des exceptions : aumôneries (hôpitaux, prisons, armée), entretien des édifices religieux antérieurs à 1905 (propriété publique), salaires des enseignants du privé sous contrat. Pas de construction de lieux de culte ni de salaire des ministres du culte (sauf en Alsace-Moselle).",
+  "alt": [
+   "L'entretien des cathédrales construites avant 1905",
+   "Le salaire des enseignants des écoles privées sous contrat"
+  ],
+  "w": [
+   "Les pèlerinages religieux des fonctionnaires"
+  ]
  },
  {
   "id": "OP24",
@@ -307,7 +343,17 @@
    "Un établissement d'enseignement privé sous contrat",
    "Une entreprise privée de plus de 50 salariés"
   ],
-  "e": "Les services publics, dont l'école publique, sont soumis au principe de neutralité religieuse ; les syndicats, les entreprises privées et les écoles privées sous contrat (qui gardent leur « caractère propre ») ne le sont pas."
+  "e": "Toutes les institutions publiques (école publique, mairie, tribunal, hôpital public, préfecture…) sont neutres en matière religieuse. Les entreprises privées, syndicats, partis, associations et établissements privés n'y sont pas soumis de la même façon.",
+  "alt": [
+   "La mairie",
+   "Le tribunal",
+   "L'hôpital public",
+   "La préfecture"
+  ],
+  "w": [
+   "Un parti politique",
+   "Une association culturelle"
+  ]
  },
  {
   "id": "OP32",
@@ -427,7 +473,16 @@
    "Le recteur d'académie",
    "Le Premier ministre"
   ],
-  "e": "Le maire est élu par le conseil municipal, lui-même élu par les citoyens ; le préfet, le recteur et le Premier ministre sont nommés."
+  "e": "Sont élus : le président de la République, les députés, les sénateurs (indirectement), les maires et conseillers municipaux, départementaux, régionaux. Sont nommés : le Premier ministre, les préfets et sous-préfets, les recteurs, les commissaires.",
+  "alt": [
+   "Le député",
+   "Le conseiller municipal",
+   "Le président de la République"
+  ],
+  "w": [
+   "Le sous-préfet",
+   "Le commissaire de police"
+  ]
  },
  {
   "id": "OI09",
@@ -917,7 +972,14 @@
    "« Liberté, Égalité, Fraternité »",
    "« Le droit de grève s'exerce dans le cadre des lois qui le réglementent »"
   ],
-  "e": "C'est l'article 1er de la DDHC du 26 août 1789 ; la phrase sur la République indivisible est l'article 1er de la Constitution de 1958."
+  "e": "Déclaration de 1789 : « Les hommes naissent et demeurent libres et égaux en droits » (art. 1), « La loi est l'expression de la volonté générale » (art. 6), « Nul ne doit être inquiété pour ses opinions, même religieuses » (art. 10). La devise et l'article 1er sur la République viennent de la Constitution, le droit de grève du préambule de 1946.",
+  "alt": [
+   "« La loi est l'expression de la volonté générale »",
+   "« Nul ne doit être inquiété pour ses opinions, même religieuses »"
+  ],
+  "w": [
+   "« Le droit d'asile est garanti aux persécutés »"
+  ]
  },
  {
   "id": "OD04",
@@ -1017,7 +1079,14 @@
    "Contrôler l'identité d'une personne dans la rue",
    "Payer un salarié au SMIC pour un travail pénible"
   ],
-  "e": "Le Code pénal punit les atteintes à la dignité de la personne, dont la traite des êtres humains, le travail forcé et la réduction en servitude (art. 225-4-1 et 225-14-1 et suivants)."
+  "e": "Atteintes à la dignité : travail forcé ou non payé, papiers confisqués, traite des êtres humains, logement indigne imposé à une personne vulnérable, traitements humiliants. Un contrôle d'identité, un refus d'emploi faute de diplôme ou un salaire au SMIC n'en sont pas.",
+  "alt": [
+   "Loger une personne vulnérable dans un logement insalubre à un loyer abusif",
+   "Faire subir à une personne des traitements humiliants ou dégradants"
+  ],
+  "w": [
+   "Licencier un salarié pour faute grave prouvée"
+  ]
  },
  {
   "id": "OD14",
@@ -1067,7 +1136,14 @@
    "Dans un parc public ou sur une plage",
    "Sur le quai extérieur d'une gare"
   ],
-  "e": "Le décret du 15 novembre 2006 interdit de fumer dans les lieux fermés et couverts accueillant du public ; depuis le 1er juillet 2025, l'interdiction s'étend aux plages, parcs, abribus et abords des écoles. Le domicile privé n'est pas concerné."
+  "e": "On peut fumer chez soi et en plein air hors zones interdites (par exemple une terrasse non couverte). C'est interdit dans les lieux fermés et couverts recevant du public, les transports, les lieux de travail, les gares, et depuis 2025 dans les parcs, plages, abribus et près des écoles.",
+  "alt": [
+   "Sur la terrasse ouverte (non couverte) d'un café"
+  ],
+  "w": [
+   "Dans un bus ou un train",
+   "Dans les locaux de son entreprise"
+  ]
  },
  {
   "id": "OD19",
@@ -1207,7 +1283,14 @@
    "Effectuer un service militaire obligatoire",
    "Déclarer son domicile à la mairie"
   ],
-  "e": "Tout citoyen doit respecter la loi, expression de la volonté générale (art. 6 DDHC), et contribuer aux charges communes (impôts) ; il participe aussi à la défense et à la justice (jurés)."
+  "e": "Devoirs du citoyen : respecter les lois, payer ses impôts, participer à la défense (JDC), être juré d'assises si tiré au sort, porter secours. Le vote n'est pas obligatoire, le service militaire est suspendu depuis 1997.",
+  "alt": [
+   "Payer ses impôts",
+   "Être juré d'assises s'il est tiré au sort"
+  ],
+  "w": [
+   "Adhérer à un parti politique"
+  ]
  },
  {
   "id": "OD33",
@@ -1257,7 +1340,13 @@
    "La Constitution de 1791",
    "La loi de séparation des Églises et de l'État"
   ],
-  "e": "Le Code civil (dit « Code Napoléon ») a été promulgué le 21 mars 1804, sous Napoléon Bonaparte. La Déclaration date de 1789, la Constitution de 1791, la loi de séparation des Églises et de l'État de 1905."
+  "e": "Sous Napoléon Bonaparte : le Code civil (1804) et le Concordat avec l'Église (1801). La Déclaration des droits de l'homme (1789) et la Constitution de 1791 datent de la Révolution, la loi de séparation de 1905.",
+  "alt": [
+   "Le Concordat de 1801"
+  ],
+  "w": [
+   "Le traité de Maastricht"
+  ]
  },
  {
   "id": "OH02",
@@ -1267,7 +1356,22 @@
    "Georges Clemenceau",
    "Vincent Auriol"
   ],
-  "e": "Charles de Gaulle a été le premier président de la Ve République (1959-1969)."
+  "e": "Présidents de la Ve République (depuis 1958) : de Gaulle, Pompidou, Giscard d'Estaing, Mitterrand, Chirac, Sarkozy, Hollande, Macron. Vincent Auriol a présidé la IVe République ; Blum et Clemenceau ont dirigé des gouvernements ; Poincaré a présidé la IIIe.",
+  "alt": [
+   "Georges Pompidou",
+   "Valéry Giscard d'Estaing",
+   "François Mitterrand",
+   "Jacques Chirac",
+   "Nicolas Sarkozy",
+   "François Hollande",
+   "Emmanuel Macron"
+  ],
+  "w": [
+   "Jean Jaurès",
+   "Raymond Poincaré",
+   "Jules Ferry",
+   "Jean Moulin"
+  ]
  },
  {
   "id": "OH03",
@@ -1287,7 +1391,20 @@
    "Le Danemark",
    "Le Portugal"
   ],
-  "e": "Les six pays fondateurs (CECA 1951, traités de Rome 1957) sont la France, l'Allemagne (RFA), l'Italie, la Belgique, les Pays-Bas et le Luxembourg."
+  "e": "Les six pays fondateurs (CECA 1951, traité de Rome 1957) : France, Allemagne (de l'Ouest), Italie, Belgique, Pays-Bas, Luxembourg. Le Royaume-Uni et le Danemark entrent en 1973, la Grèce en 1981, l'Espagne et le Portugal en 1986.",
+  "alt": [
+   "L'Allemagne",
+   "La Belgique",
+   "Les Pays-Bas",
+   "Le Luxembourg"
+  ],
+  "w": [
+   "Le Royaume-Uni",
+   "La Grèce",
+   "L'Autriche",
+   "La Suède",
+   "La Pologne"
+  ]
  },
  {
   "id": "OH05",
@@ -1377,7 +1494,25 @@
    "Le Kenya",
    "L'Angola"
   ],
-  "e": "L'Algérie a été conquise par la France à partir de 1830 et est devenue indépendante en 1962."
+  "e": "Anciennes colonies françaises : l'Algérie (1830-1962), l'Afrique-Occidentale française (Sénégal, Mali, Côte d'Ivoire, Guinée, Niger, Burkina Faso, Bénin, Mauritanie), l'Afrique-Équatoriale française (Gabon, Congo, Tchad, Centrafrique), Madagascar, Djibouti, l'Indochine (Viêt Nam, Laos, Cambodge). Jamais françaises : Libye (italienne), Kenya, Nigeria, Ghana (britanniques), Angola, Mozambique (portugaises). Le Maroc et la Tunisie étaient des protectorats.",
+  "alt": [
+   "Le Sénégal",
+   "Le Mali",
+   "La Côte d'Ivoire",
+   "Madagascar",
+   "Le Viêt Nam",
+   "Le Niger",
+   "La Guinée",
+   "Le Gabon"
+  ],
+  "w": [
+   "Le Nigeria",
+   "Le Ghana",
+   "Le Mozambique",
+   "L'Éthiopie",
+   "L'Afrique du Sud",
+   "Le Brésil"
+  ]
  },
  {
   "id": "OH14",
@@ -1457,7 +1592,18 @@
    "Pierre Laval",
    "François Darlan"
   ],
-  "e": "Jean Moulin, envoyé du général de Gaulle, unifie la Résistance intérieure et préside le Conseil national de la Résistance en 1943 ; il meurt après son arrestation par la Gestapo."
+  "e": "Figures de la Résistance : Jean Moulin, le général de Gaulle (appel du 18 juin 1940), Lucie Aubrac, Pierre Brossolette, Germaine Tillion, Missak Manouchian. Pétain, Laval, Darlan, Darnand (chef de la Milice) et Bousquet ont collaboré avec l'occupant sous le régime de Vichy.",
+  "alt": [
+   "Lucie Aubrac",
+   "Pierre Brossolette",
+   "Germaine Tillion",
+   "Missak Manouchian",
+   "Le général de Gaulle"
+  ],
+  "w": [
+   "Joseph Darnand",
+   "René Bousquet"
+  ]
  },
  {
   "id": "OH22",
@@ -1567,7 +1713,21 @@
    "Pablo Picasso",
    "Amedeo Modigliani"
   ],
-  "e": "Claude Monet (1840-1926) est un peintre français, chef de file de l'impressionnisme. Van Gogh était néerlandais, Picasso espagnol, Modigliani italien, même s'ils ont vécu en France."
+  "e": "Peintres français : Monet, Renoir, Cézanne, Delacroix, Manet, Degas, Matisse. Van Gogh et Rembrandt sont néerlandais, Picasso, Dalí et Goya espagnols, Modigliani et Léonard de Vinci italiens (même s'ils ont vécu en France).",
+  "alt": [
+   "Auguste Renoir",
+   "Paul Cézanne",
+   "Eugène Delacroix",
+   "Édouard Manet",
+   "Edgar Degas",
+   "Henri Matisse"
+  ],
+  "w": [
+   "Rembrandt",
+   "Salvador Dalí",
+   "Francisco de Goya",
+   "Léonard de Vinci"
+  ]
  },
  {
   "id": "OH33",
@@ -1577,7 +1737,21 @@
    "La moussaka",
    "Le waterzooi"
   ],
-  "e": "Le bœuf bourguignon est un plat traditionnel de Bourgogne. Le goulasch est hongrois, la moussaka grecque, le waterzooi belge."
+  "e": "Spécialités françaises : bœuf bourguignon, blanquette, pot-au-feu, ratatouille, cassoulet, bouillabaisse, coq au vin. Le goulasch est hongrois, la moussaka grecque, le waterzooi belge, la paella espagnole, le bortsch ukrainien, la feijoada brésilienne.",
+  "alt": [
+   "La blanquette de veau",
+   "Le pot-au-feu",
+   "La ratatouille",
+   "Le cassoulet",
+   "La bouillabaisse",
+   "Le coq au vin"
+  ],
+  "w": [
+   "La paella",
+   "Les sushis",
+   "Le bortsch",
+   "La feijoada"
+  ]
  },
  {
   "id": "OH34",
@@ -1627,7 +1801,14 @@
    "Sur le site des alignements de Carnac",
    "Dans les gorges du Verdon"
   ],
-  "e": "La grotte de Lascaux (Dordogne), découverte en 1940, conserve des peintures d'environ 18 000 ans ; on visite aujourd'hui sa réplique (Lascaux IV). La grotte Chauvet (Ardèche) en est un autre exemple."
+  "e": "Grottes ornées préhistoriques : Lascaux (Dordogne), Chauvet (Ardèche, la plus ancienne), Cosquer (près de Marseille). Padirac est un gouffre sans peintures, Carnac des alignements de menhirs, le Verdon des gorges.",
+  "alt": [
+   "Dans la grotte Chauvet",
+   "Dans la grotte Cosquer"
+  ],
+  "w": [
+   "Au Mont-Saint-Michel"
+  ]
  },
  {
   "id": "OH39",
@@ -1777,7 +1958,19 @@
    "Richard Wagner",
    "Giuseppe Verdi"
   ],
-  "e": "Claude Debussy (1862-1918) est un compositeur français (Clair de lune, La Mer). Mozart était autrichien, Beethoven allemand, Verdi italien."
+  "e": "Compositeurs français : Debussy, Ravel (Boléro), Berlioz, Bizet (Carmen), Saint-Saëns, Satie. Liszt est hongrois, Wagner, Beethoven allemands, Mozart autrichien, Verdi italien, Tchaïkovski russe.",
+  "alt": [
+   "Maurice Ravel",
+   "Hector Berlioz",
+   "Georges Bizet",
+   "Camille Saint-Saëns",
+   "Erik Satie"
+  ],
+  "w": [
+   "Wolfgang Amadeus Mozart",
+   "Ludwig van Beethoven",
+   "Piotr Ilitch Tchaïkovski"
+  ]
  },
  {
   "id": "OH54",
@@ -1797,7 +1990,19 @@
    "Le musée de l'Ermitage",
    "Le Rijksmuseum"
   ],
-  "e": "Le Louvre est à Paris ; le Prado est à Madrid, l'Ermitage à Saint-Pétersbourg et le Rijksmuseum à Amsterdam."
+  "e": "Musées parisiens : le Louvre, Orsay, le Centre Pompidou, le musée Rodin, l'Orangerie. Le Prado est à Madrid, l'Ermitage à Saint-Pétersbourg, le Rijksmuseum à Amsterdam, le British Museum à Londres, les Offices à Florence, le MoMA à New York, le musée des Confluences à Lyon.",
+  "alt": [
+   "Le musée d'Orsay",
+   "Le Centre Pompidou",
+   "Le musée Rodin",
+   "Le musée de l'Orangerie"
+  ],
+  "w": [
+   "Le British Museum",
+   "Le musée des Offices",
+   "Le musée des Confluences",
+   "Le MoMA"
+  ]
  },
  {
   "id": "OH56",
@@ -1817,7 +2022,20 @@
    "Le Mans",
    "Limoges"
   ],
-  "e": "Lyon est la deuxième aire urbaine de France après Paris ; Colmar, Chartres et Vannes sont des villes moyennes."
+  "e": "Les plus grandes métropoles françaises : Paris, Lyon, Marseille, Lille, Toulouse, Bordeaux, Nantes, Strasbourg, Montpellier, Rennes. Avignon, Le Mans, Limoges, Poitiers, Besançon, Pau ou Brest sont des villes moyennes.",
+  "alt": [
+   "Marseille",
+   "Toulouse",
+   "Lille",
+   "Bordeaux",
+   "Nantes"
+  ],
+  "w": [
+   "Poitiers",
+   "Besançon",
+   "Pau",
+   "Brest"
+  ]
  },
  {
   "id": "OH58",
@@ -1827,7 +2045,18 @@
    "Mayotte",
    "Saint-Pierre-et-Miquelon"
   ],
-  "e": "Les Antilles françaises comprennent notamment la Guadeloupe et la Martinique (mer des Caraïbes). La Réunion est dans l'océan Indien, Tahiti dans le Pacifique."
+  "e": "Antilles françaises (mer des Caraïbes) : Martinique, Guadeloupe, Saint-Martin, Saint-Barthélemy. La Réunion et Mayotte sont dans l'océan Indien, Saint-Pierre-et-Miquelon au large du Canada, Tahiti et la Nouvelle-Calédonie dans le Pacifique.",
+  "alt": [
+   "La Guadeloupe",
+   "Saint-Martin",
+   "Saint-Barthélemy"
+  ],
+  "w": [
+   "Tahiti",
+   "La Nouvelle-Calédonie",
+   "La Corse",
+   "La Jamaïque"
+  ]
  },
  {
   "id": "OH59",
@@ -1837,7 +2066,20 @@
    "Malte",
    "Jersey"
   ],
-  "e": "La Corse est une île française de la Méditerranée ; la Sardaigne et la Sicile sont italiennes, Majorque espagnole."
+  "e": "Îles françaises : la Corse, Ré, Oléron, Belle-Île, et outre-mer la Réunion, la Martinique, la Guadeloupe, Mayotte… La Sardaigne et la Sicile sont italiennes, Malte et Chypre des États, Jersey dépend de la Couronne britannique, la Crète est grecque, Majorque espagnole.",
+  "alt": [
+   "La Réunion",
+   "La Martinique",
+   "La Guadeloupe",
+   "L'île de Ré",
+   "Belle-Île-en-Mer"
+  ],
+  "w": [
+   "La Sicile",
+   "La Crète",
+   "Chypre",
+   "Majorque"
+  ]
  },
  {
   "id": "OH60",
@@ -1857,7 +2099,14 @@
    "La Nouvelle-Calédonie",
    "La Martinique"
   ],
-  "e": "La Réunion est une île française de l'océan Indien, à l'est de Madagascar (Mayotte est aussi dans l'océan Indien)."
+  "e": "Dans l'océan Indien : la Réunion et Mayotte (ainsi que les Terres australes). La Guadeloupe et la Martinique sont aux Antilles, la Nouvelle-Calédonie et Tahiti dans le Pacifique, Saint-Pierre-et-Miquelon dans l'Atlantique nord.",
+  "alt": [
+   "Mayotte"
+  ],
+  "w": [
+   "Tahiti",
+   "Saint-Pierre-et-Miquelon"
+  ]
  },
  {
   "id": "OH62",
@@ -1887,7 +2136,17 @@
    "La mer Adriatique",
    "La mer Égée"
   ],
-  "e": "La France métropolitaine est bordée par la mer Méditerranée, l'océan Atlantique, la Manche et la mer du Nord."
+  "e": "La France métropolitaine est bordée par la Méditerranée, l'océan Atlantique, la Manche et la mer du Nord. La Baltique, l'Adriatique, la mer Égée ou la mer Noire n'en touchent pas les côtes.",
+  "alt": [
+   "L'océan Atlantique",
+   "La Manche",
+   "La mer du Nord"
+  ],
+  "w": [
+   "La mer Noire",
+   "La mer Rouge",
+   "La mer Caspienne"
+  ]
  },
  {
   "id": "OH66",
@@ -1897,7 +2156,17 @@
    "Tahiti",
    "Saint-Pierre-et-Miquelon"
   ],
-  "e": "La Réunion est un département et région d'outre-mer (comme la Guadeloupe, la Martinique, la Guyane et Mayotte). Tahiti (Polynésie française) est une collectivité d'outre-mer et la Nouvelle-Calédonie a un statut particulier."
+  "e": "Départements d'outre-mer : Guadeloupe, Martinique, Guyane, La Réunion, Mayotte (101e, 2011). La Corse est en métropole ; Tahiti, la Nouvelle-Calédonie, Saint-Pierre-et-Miquelon, Saint-Barthélemy et Wallis sont des collectivités d'outre-mer, pas des départements.",
+  "alt": [
+   "La Guadeloupe",
+   "La Martinique",
+   "Mayotte"
+  ],
+  "w": [
+   "La Nouvelle-Calédonie",
+   "Saint-Barthélemy",
+   "Wallis"
+  ]
  },
  {
   "id": "OH67",
@@ -1947,7 +2216,14 @@
    "La Nouvelle-Calédonie",
    "La Guadeloupe"
   ],
-  "e": "La Réunion est située dans l'océan Indien, au sud-est de l'Afrique et à l'est de Madagascar."
+  "e": "La Réunion (à l'est de Madagascar) et Mayotte (entre Madagascar et le Mozambique) sont au sud-est de l'Afrique, dans l'océan Indien. Martinique et Guadeloupe sont aux Antilles, Nouvelle-Calédonie et Tahiti dans le Pacifique.",
+  "alt": [
+   "Mayotte"
+  ],
+  "w": [
+   "Tahiti",
+   "Saint-Pierre-et-Miquelon"
+  ]
  },
  {
   "id": "OH72",
@@ -2027,7 +2303,14 @@
    "Supprimer une cloison légère non porteuse",
    "Poser du carrelage à la place du parquet existant"
   ],
-  "e": "Le locataire peut faire librement des aménagements légers (peinture, petites installations) ; les travaux de transformation (cloison, agrandissement) exigent l'accord écrit du propriétaire (loi du 6 juillet 1989)."
+  "e": "Le locataire peut faire des aménagements légers (peinture, papier peint, étagères, rideaux, tableaux). Il lui faut l'accord du propriétaire pour des travaux de transformation (cloisons, chaudière, sols).",
+  "alt": [
+   "Changer le papier peint ou la décoration",
+   "Poser des rideaux ou des tableaux"
+  ],
+  "w": [
+   "Abattre un mur pour agrandir une pièce"
+  ]
  },
  {
   "id": "OS03",
@@ -2357,7 +2640,14 @@
    "Un voyage dans le pays d'origine de la famille",
    "Un rendez-vous administratif des parents"
   ],
-  "e": "Le Code de l'éducation (art. L131-8) admet comme motifs légitimes notamment la maladie de l'enfant, une réunion solennelle de famille ou une difficulté de transport exceptionnelle."
+  "e": "Le code de l'éducation accepte notamment : maladie de l'enfant ou maladie contagieuse dans la famille, réunion solennelle de famille, difficulté accidentelle de transport. Vacances, voyages et rendez-vous des parents ne sont pas des motifs valables.",
+  "alt": [
+   "Une réunion solennelle de famille (mariage, décès)",
+   "Une maladie contagieuse d'un membre de la famille"
+  ],
+  "w": [
+   "Un anniversaire d'un camarade de classe"
+  ]
  },
  {
   "id": "OS36",
@@ -2397,7 +2687,14 @@
    "choisir la classe de son enfant",
    "assister aux cours de son enfant sans autorisation"
   ],
-  "e": "Chaque parent est électeur et éligible aux élections des représentants de parents d'élèves, qui siègent au conseil d'école ou au conseil d'administration ; il peut aussi rencontrer les enseignants."
+  "e": "Les parents peuvent voter et se présenter aux élections des représentants de parents, rencontrer les enseignants, siéger au conseil d'école ou de classe s'ils sont élus. Ils ne choisissent ni l'enseignant, ni la classe, ni le programme, et n'assistent pas aux cours sans autorisation.",
+  "alt": [
+   "Rencontrer l'enseignant de son enfant",
+   "Être élu représentant des parents d'élèves"
+  ],
+  "w": [
+   "Modifier le programme scolaire de son enfant"
+  ]
  },
  {
   "id": "OS40",
@@ -2557,7 +2854,16 @@
    "L'Étranger",
    "Madame Bovary"
   ],
-  "e": "Victor Hugo (1802-1885) a écrit Les Misérables et Notre-Dame de Paris. Le Petit Prince est de Saint-Exupéry, L'Étranger de Camus, Madame Bovary de Flaubert."
+  "e": "Victor Hugo (1802-1885) : Les Misérables, Notre-Dame de Paris, Les Contemplations. Le Petit Prince est de Saint-Exupéry, L'Étranger de Camus, Madame Bovary de Flaubert, Germinal de Zola, Le Rouge et le Noir de Stendhal, Les Fleurs du mal de Baudelaire.",
+  "alt": [
+   "Notre-Dame de Paris",
+   "Les Contemplations"
+  ],
+  "w": [
+   "Germinal",
+   "Le Rouge et le Noir",
+   "Les Fleurs du mal"
+  ]
  },
  {
   "id": "OH83",

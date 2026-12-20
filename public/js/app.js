@@ -30,6 +30,15 @@ const shuffle = (arr) => {
   }
   return a;
 };
+// Questions « une parmi une catégorie » (colonies, peintres, îles…) : la bonne réponse et les 3 mauvaises
+// sont tirées à chaque fois parmi a[0] + alt et a[1..3] + w, pour apprendre la catégorie et pas un seul nom.
+const goods = (q) => [q.a[0], ...(q.alt || [])];
+function drawChoices(q) {
+  const good = shuffle(goods(q))[0];
+  return { good, choices: shuffle([good, ...shuffle([...q.a.slice(1), ...(q.w || [])]).slice(0, 3)]) };
+}
+const isRight = (it) => it.chosen === it.good;
+const goodList = (q) => esc(q.a[0]) + (q.alt ? ` <span class="muted">(ou : ${q.alt.map(esc).join(", ")})</span>` : "");
 const fmtDate = (ts) => new Date(ts).toLocaleDateString("fr-FR", { day: "2-digit", month: "short" });
 const fmtTime = (sec) => `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, "0")}`;
 
@@ -177,8 +186,8 @@ function buildMarathon() {
 }
 function marathonStats(s) {
   const done = s.items.filter((x) => x.checked);
-  let streak = 0; for (let i = done.length - 1; i >= 0 && done[i].chosen === done[i].q.a[0]; i--) streak++;
-  return { done: done.length, ok: done.filter((x) => x.chosen === x.q.a[0]).length, streak, retries: s.items.slice(s.index + 1).filter((x) => x.retry).length };
+  let streak = 0; for (let i = done.length - 1; i >= 0 && isRight(done[i]); i--) streak++;
+  return { done: done.length, ok: done.filter(isRight).length, streak, retries: s.items.slice(s.index + 1).filter((x) => x.retry).length };
 }
 
 function startSession(mode, theme) {
@@ -188,7 +197,7 @@ function startSession(mode, theme) {
   const st = questionStates();
   session = {
     mode, theme, startedAt: Date.now(), index: 0,
-    items: qs.map((q) => ({ q, fresh: !st[q.id].seen, choices: shuffle(q.a), chosen: null, shownAt: 0, timeMs: 0, at: 0 })),
+    items: qs.map((q) => ({ q, fresh: !st[q.id].seen, ...drawChoices(q), chosen: null, shownAt: 0, timeMs: 0, at: 0 })),
     revealed: false,
   };
   if (mode === "exam") {
@@ -224,7 +233,8 @@ async function finishSession() {
       notion: it.q.n,
       situation: !!it.q.s,
       chosen: it.chosen,
-      correct: it.chosen === it.q.a[0],
+      correct: isRight(it),
+      good: it.good,
       timeMs: it.timeMs,
       at: it.at || now,
     })),
@@ -289,7 +299,7 @@ function viewFiche(n) {
     <p class="muted">${THEMES[x.t].name} · ${x.k} question(s) tirée(s) parmi ${NOTION_POOL[n].length}. Toutes les questions avec la bonne réponse.</p>
     <div class="actions"><button onclick="location.hash='#/programme'">← Programme</button><button class="primary" data-start="notion" data-notion="${n}">S'entraîner sur cette notion</button></div>
     <div class="card" style="margin-top:12px">${NOTION_POOL[n].map((q) => `<div class="review-item">${badge(st[q.id])}<b>${esc(q.q)}</b><br>
-      <span class="pass">${esc(q.a[0])}</span><div class="muted" style="font-size:.9rem">${esc(q.e)}</div></div>`).join("")}</div>`;
+      <span class="pass">${goodList(q)}</span><div class="muted" style="font-size:.9rem">${esc(q.e)}</div></div>`).join("")}</div>`;
 }
 
 // ---------- Cours racontés et fiches ----------
@@ -696,7 +706,7 @@ function viewQuiz() {
   const answered = s.items.filter((x) => x.chosen !== null).length;
   const reveal = !exam && s.revealed;
   const choiceClass = (c) => {
-    if (reveal) return c === q.a[0] ? "ok" : c === it.chosen ? "ko" : "";
+    if (reveal) return c === it.good ? "ok" : c === it.chosen ? "ko" : "";
     return c === it.chosen ? "sel" : "";
   };
   const left = exam ? Math.max(0, Math.round((s.deadline - Date.now()) / 1000)) : 0;
@@ -717,7 +727,7 @@ function viewQuiz() {
       <span class="tag">${NOTIONS[q.n].name}</span>${q.s ? '<span class="tag sit">Mise en situation (rédigée pour l\'entraînement)</span>' : q.o ? '<span class="tag off">Question officielle</span>' : ""}${it.fresh ? '<span class="tag new">Nouvelle</span>' : ""}${it.retry ? '<span class="tag sit">À refaire</span>' : ""}
       <div class="question">${esc(q.q)}</div>
       <div class="choices">${it.choices.map((c, i) => `<button class="choice ${choiceClass(c)}" data-choice="${i}" ${reveal ? "disabled" : ""}>${String.fromCharCode(65 + i)}. ${esc(c)}</button>`).join("")}</div>
-      ${reveal ? `<div class="expl">${it.chosen === q.a[0] ? "✅ Bonne réponse." : `❌ La bonne réponse : <b>${esc(q.a[0])}</b>.`}<br>${esc(q.e)}</div>` : ""}
+      ${reveal ? `<div class="expl">${isRight(it) ? "✅ Bonne réponse." : `❌ La bonne réponse : <b>${esc(it.good)}</b>.`}<br>${esc(q.e)}</div>` : ""}
       <div class="actions quiz-actions">
         ${exam ? `<button data-go="-1" ${s.index === 0 ? "disabled" : ""}>← Précédente</button>` : mara ? `<button data-finish>Terminer</button>` : "<span></span>"}
         ${exam
@@ -766,7 +776,7 @@ function viewResult(id) {
       const q = QBYID[x.qid];
       return `<div class="review-item"><b>${esc(q.q)}</b><br>
         ${x.chosen ? `<span class="fail">Votre réponse : ${esc(x.chosen)}</span><br>` : '<span class="fail">Sans réponse</span><br>'}
-        <span class="pass">Bonne réponse : ${esc(q.a[0])}</span><div class="muted" style="font-size:.9rem">${esc(q.e)}${LBYN[q.n] ? ` <a href="#/cours/${q.n}">→ revoir le cours</a>` : ""}</div></div>`;
+        <span class="pass">Bonne réponse : ${esc(x.good || q.a[0])}</span><div class="muted" style="font-size:.9rem">${esc(q.e)}${LBYN[q.n] ? ` <a href="#/cours/${q.n}">→ revoir le cours</a>` : ""}</div></div>`;
     }).join("") : "Aucune erreur, bravo !"}</div>
     <div class="actions"><button onclick="location.hash='#/'">Accueil</button><button class="primary" onclick="location.hash='#/bilan'">Voir le bilan</button></div>`;
 }
@@ -849,7 +859,7 @@ function viewBilan() {
       <div class="boxes"><div><b>${unseen}</b>jamais vues</div>${boxes.map((n, b) => `<div><b>${n}</b>boîte ${b}</div>`).join("")}</div>
     </div>
     <h2>Questions les plus ratées</h2>
-    <div class="card">${missed.length ? `<table><tr><th>Question</th><th>Bonne réponse</th><th>Erreurs</th></tr>${missed.map((q) => `<tr><td>${esc(q.q)}</td><td>${esc(q.a[0])}</td><td>${st[q.id].wrong}/${st[q.id].seen}</td></tr>`).join("")}</table>` : "Aucune erreur enregistrée."}</div>
+    <div class="card">${missed.length ? `<table><tr><th>Question</th><th>Bonne réponse</th><th>Erreurs</th></tr>${missed.map((q) => `<tr><td>${esc(q.q)}</td><td>${goodList(q)}</td><td>${st[q.id].wrong}/${st[q.id].seen}</td></tr>`).join("")}</table>` : "Aucune erreur enregistrée."}</div>
     <h2>Historique</h2>
     <div class="card"><table><tr><th>Date</th><th>Mode</th><th>Score</th><th></th></tr>
       ${data.attempts.slice().reverse().map((a) => `<tr><td>${new Date(a.finishedAt).toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" })}</td>
@@ -925,8 +935,8 @@ $app.addEventListener("click", (e) => {
   else if (b.dataset.check !== undefined) {
     recordTime(it); session.revealed = true; it.checked = true;
     // Marathon : une erreur revient quelques questions plus loin, jusqu'à 2 fois, pour la corriger tout de suite.
-    if (session.mode === "marathon" && it.chosen !== it.q.a[0] && (it.tries || 0) < MARATHON_MAX_RETRIES) {
-      const again = { q: it.q, retry: true, tries: (it.tries || 0) + 1, choices: shuffle(it.q.a), chosen: null, shownAt: 0, timeMs: 0, at: 0 };
+    if (session.mode === "marathon" && !isRight(it) && (it.tries || 0) < MARATHON_MAX_RETRIES) {
+      const again = { q: it.q, retry: true, tries: (it.tries || 0) + 1, ...drawChoices(it.q), chosen: null, shownAt: 0, timeMs: 0, at: 0 };
       session.items.splice(Math.min(session.index + 1 + MARATHON_RETRY_GAP, session.items.length), 0, again);
     }
   }

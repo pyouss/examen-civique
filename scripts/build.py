@@ -7,6 +7,8 @@ Sources :
 - content/official/questions.json : intitulés de la liste officielle « naturalisation »
   (ministère de l'Intérieur, 12/12/2025), avec id et thème ;
 - content/official/answers.json   : 4 choix (a[0] = bonne réponse) et explication, rédigés pour l'entraînement ;
+  pour les questions dont la bonne réponse peut changer à l'examen (« Quel pays a été une colonie
+  française ? »), alt = autres bonnes réponses et w = mauvaises réponses en réserve, tirées au hasard ;
 - content/notions.py               : rattachement de chaque question à une notion de l'arrêté du 10/10/2025 ;
 - content/situations.json          : mises en situation rédigées pour l'entraînement ;
 - content/lessons/{P,I,D,H,S}.json : cours racontés et cartes de fiche, un par notion ;
@@ -51,7 +53,15 @@ for q in load(CONTENT / "official" / "questions.json"):
     elif not n or NOTIONS[n][0] != q["t"]:
         problems.append(f"{q['id']} : notion manquante ou hors thème")
     elif check_choices(q["id"], a["a"]):
-        official.append({"id": q["id"], "t": q["t"], "n": n, "o": 1, "q": q["q"], "a": a["a"], "e": a["e"]})
+        x = {"id": q["id"], "t": q["t"], "n": n, "o": 1, "q": q["q"], "a": a["a"], "e": a["e"]}
+        # Réponse « une parmi une catégorie » : autres bonnes réponses (alt) et mauvaises en réserve (w).
+        alt, w = a.get("alt", []), a.get("w", [])
+        every = a["a"] + alt + w
+        if len(set(every)) != len(every):
+            problems.append(f"{q['id']} : une réponse apparaît deux fois entre a, alt et w")
+        if alt: x["alt"] = alt
+        if w: x["w"] = w
+        official.append(x)
 problems += [f"{i} : réponse sans question" for i in sorted(set(answers) - {q["id"] for q in official})]
 
 # ---------- Mises en situation ----------
