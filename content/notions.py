@@ -43,3 +43,10 @@ MAP.update({i: "D1" for i in r("OD", 1, 16)})
 MAP.update({i: "D2" for i in r("OD", 17, 40)})
 MAP.update({f"OH{n:02d}": ("H1" if n <= 30 else "H3" if n in H3 else "H2") for n in range(1, 78)})
 MAP.update({f"OS{n:02d}": ("S1" if n in S1 else "S2" if n in S2 else "S3" if n in S3 else "S4") for n in range(1, 44)})
+
+# Lignes en gras du PDF, absentes de sa couche texte : ajoutées le 20/12/2026, numérotées à la suite.
+MAP.update({"OP36": "P1", "OP37": "P1", "OP38": "P2",
+            "OI55": "I3", "OI56": "I3", "OI57": "I3",
+            "OD41": "D2",
+            "OH78": "H1", "OH79": "H1", "OH80": "H1", "OH81": "H1", "OH82": "H3", "OH83": "H2", "OH84": "H2",
+            "OS44": "S2"})

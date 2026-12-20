@@ -288,6 +288,30 @@
         "q": "Sous quel président la peine de mort a-t-elle été abolie ?",
         "a": "François Mitterrand, en 1981",
         "x": "Son ministre de la Justice, Robert Badinter, a défendu cette loi à l'Assemblée."
+      },
+      {
+        "i": "🏫",
+        "q": "Quel est l'objectif des lois scolaires de la IIIe République ?",
+        "a": "Rendre l'école primaire gratuite, laïque et obligatoire",
+        "x": "Les lois Jules Ferry (1881-1882) rendent l'école primaire gratuite (1881), puis obligatoire et laïque (1882), pour que tous les enfants, filles et garçons, soient instruits et formés à la citoyenneté."
+      },
+      {
+        "i": "📅",
+        "q": "Pourquoi l'année 1958 est importante pour la France ?",
+        "a": "Naissance de la Ve République (Constitution du 4 octobre 1958)",
+        "x": "La Constitution du 4 octobre 1958, voulue par le général de Gaulle, fonde la Ve République, le régime actuel de la France."
+      },
+      {
+        "i": "👩‍⚖️",
+        "q": "Simone Veil est une figure importante de l'histoire française. Elle a notamment :",
+        "a": "Porté la loi de 1975 sur l'IVG (et présidé le Parlement européen en 1979)",
+        "x": "Rescapée d'Auschwitz, ministre de la Santé, Simone Veil a porté la loi de 1975 sur l'IVG. Elle a aussi été la première présidente du Parlement européen élu au suffrage universel (1979). Elle repose au Panthéon."
+      },
+      {
+        "i": "✏️",
+        "q": "Qui a rendu l'école gratuite, laïque et obligatoire ?",
+        "a": "Jules Ferry (lois de 1881-1882)",
+        "x": "Jules Ferry, ministre de l'Instruction publique, fait voter les lois de 1881 (gratuité) et 1882 (obligation et laïcité) de l'école primaire."
       }
     ],
     "memo": [
@@ -330,7 +354,11 @@
       "OH27",
       "OH28",
       "OH29",
-      "OH30"
+      "OH30",
+      "OH78",
+      "OH79",
+      "OH80",
+      "OH81"
     ],
     "goals": [
       "Pourquoi les rois étaient sacrés à Reims et pourquoi le 14 juillet est la fête nationale",
@@ -544,6 +572,18 @@
         "q": "Quelle île de la Méditerranée est française ?",
         "a": "La Corse",
         "x": "Surnommée « l'île de Beauté », elle a vu naître Napoléon. La Sardaigne, elle, est italienne."
+      },
+      {
+        "i": "🌊",
+        "q": "Quelle mer se situe entre la France et l'Angleterre ?",
+        "a": "La Manche",
+        "x": "La Manche sépare la France de l'Angleterre ; le tunnel sous la Manche relie les deux pays depuis 1994."
+      },
+      {
+        "i": "⛰️",
+        "q": "Quelle chaîne de montagnes est située entre la France et l'Espagne ?",
+        "a": "Les Pyrénées",
+        "x": "Les Pyrénées forment la frontière avec l'Espagne. Les Alpes sont entre la France et l'Italie, le Jura entre la France et la Suisse."
       }
     ],
     "memo": [
@@ -577,7 +617,9 @@
       "OH74",
       "OH75",
       "OH76",
-      "OH77"
+      "OH77",
+      "OH83",
+      "OH84"
     ],
     "goals": [
       "Où se trouvent les Alpes, le mont Blanc et les grands fleuves",
@@ -786,6 +828,12 @@
         "q": "Qui était Rouget de Lisle ?",
         "a": "L'auteur de La Marseillaise",
         "x": "Il compose ce chant de guerre en une nuit, à Strasbourg, en avril 1792."
+      },
+      {
+        "i": "📚",
+        "q": "Quelle œuvre a été écrite par Victor Hugo ?",
+        "a": "Les Misérables (et Notre-Dame de Paris)",
+        "x": "Victor Hugo (1802-1885) a écrit Les Misérables et Notre-Dame de Paris. Le Petit Prince est de Saint-Exupéry, L'Étranger de Camus, Madame Bovary de Flaubert."
       }
     ],
     "memo": [
@@ -823,7 +871,8 @@
       "OH53",
       "OH54",
       "OH55",
-      "OH56"
+      "OH56",
+      "OH82"
     ],
     "goals": [
       "Les monuments à connaître : Lascaux, le Mont-Saint-Michel, Versailles, la tour Eiffel",

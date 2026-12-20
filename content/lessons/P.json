@@ -240,6 +240,18 @@
         "q": "En quelle année la Sécurité sociale a-t-elle été créée en France ?",
         "a": "En 1945",
         "x": "Elle est née à la Libération, sur le programme de la Résistance, avec Pierre Laroque et Ambroise Croizat."
+      },
+      {
+        "i": "🤝",
+        "q": "Que signifie le mot “fraternité” dans la devise française ?",
+        "a": "La solidarité et l'entraide entre citoyens",
+        "x": "La fraternité, troisième mot de la devise, désigne le lien de solidarité entre les citoyens : s'entraider, se respecter, ne laisser personne de côté. Elle a valeur constitutionnelle (Conseil constitutionnel, 2018)."
+      },
+      {
+        "i": "📜",
+        "q": "Selon la Constitution, la France est une République...",
+        "a": "Indivisible, laïque, démocratique et sociale (article 1er)",
+        "x": "Article 1er de la Constitution de 1958 : « La France est une République indivisible, laïque, démocratique et sociale. »"
       }
     ],
     "memo": [
@@ -273,7 +285,9 @@
       "OP18",
       "OP19",
       "OP20",
-      "OP21"
+      "OP21",
+      "OP36",
+      "OP37"
     ],
     "goals": [
       "Ce que veulent dire Liberté, Égalité et Fraternité dans ta vie",
@@ -474,6 +488,12 @@
         "q": "Que peut faire un usager à la mairie, quelle que soit sa religion ?",
         "a": "S'inscrire sur les listes électorales",
         "x": "Le service public accueille tous les usagers de la même façon, sans tenir compte de leurs croyances."
+      },
+      {
+        "i": "⚖️",
+        "q": "Selon le principe de laïcité, que signifie la neutralité de l'État ?",
+        "a": "L'État ne favorise aucune religion et traite toutes les croyances de la même façon",
+        "x": "L'État ne reconnaît ni ne finance aucun culte (loi de 1905) et traite également croyants et non-croyants. Les agents publics, qui le représentent, ne doivent pas manifester leur religion pendant leur service."
       }
     ],
     "memo": [
@@ -500,7 +520,8 @@
       "OP32",
       "OP33",
       "OP34",
-      "OP35"
+      "OP35",
+      "OP38"
     ],
     "goals": [
       "Comment l'affaire Dreyfus a poussé la France vers la laïcité",

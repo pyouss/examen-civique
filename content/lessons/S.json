@@ -496,6 +496,12 @@
         "q": "Quelle ministre a porté la loi de 1975 sur l'IVG ?",
         "a": "Simone Veil",
         "x": "Rescapée d'Auschwitz, elle a défendu ce texte devant une Assemblée presque entièrement masculine."
+      },
+      {
+        "i": "🔒",
+        "q": "Qu'est-ce que le principe de confidentialité dans le domaine de la santé ?",
+        "a": "Le secret médical : rien n'est communiqué sans l'accord du patient",
+        "x": "Le secret médical protège tout ce que le patient confie au médecin ou aux soignants. Ils ne peuvent pas le révéler à des tiers (employeur, famille…) sans son accord, sauf exceptions prévues par la loi. Le patient, lui, peut accéder à son dossier."
       }
     ],
     "memo": [
@@ -517,7 +523,8 @@
       "OS17",
       "OS18",
       "OS19",
-      "OS20"
+      "OS20",
+      "OS44"
     ],
     "goals": [
       "Les numéros d'urgence à connaître par cœur",

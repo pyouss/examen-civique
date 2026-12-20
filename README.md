@@ -27,7 +27,7 @@ Les résultats restent dans le navigateur. On peut les exporter et les importer 
 
 | | Nombre | Origine |
 |---|---:|---|
-| Questions de connaissance | 244 | **Liste officielle** du ministère de l'Intérieur (12/12/2025). Choix de réponses et explications rédigés pour l'entraînement. |
+| Questions de connaissance | 259 | **Liste officielle** du ministère de l'Intérieur (12/12/2025). Choix de réponses et explications rédigés pour l'entraînement. |
 | Mises en situation | 73 | Rédigées d'après le référentiel. Le ministère ne publie pas les vraies. |
 | Cours | 16 | Un par notion de l'arrêté du 10 octobre 2025. |
 | Cartes de fiche | 196 | Tirées des cours. |

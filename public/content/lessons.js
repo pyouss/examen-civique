@@ -253,6 +253,18 @@ const LESSONS = [
 "q": "En quelle année la Sécurité sociale a-t-elle été créée en France ?",
 "a": "En 1945",
 "x": "Elle est née à la Libération, sur le programme de la Résistance, avec Pierre Laroque et Ambroise Croizat."
+},
+{
+"i": "🤝",
+"q": "Que signifie le mot “fraternité” dans la devise française ?",
+"a": "La solidarité et l'entraide entre citoyens",
+"x": "La fraternité, troisième mot de la devise, désigne le lien de solidarité entre les citoyens : s'entraider, se respecter, ne laisser personne de côté. Elle a valeur constitutionnelle (Conseil constitutionnel, 2018)."
+},
+{
+"i": "📜",
+"q": "Selon la Constitution, la France est une République...",
+"a": "Indivisible, laïque, démocratique et sociale (article 1er)",
+"x": "Article 1er de la Constitution de 1958 : « La France est une République indivisible, laïque, démocratique et sociale. »"
 }
 ],
 "pieges": [
@@ -281,7 +293,9 @@ const LESSONS = [
 "OP18",
 "OP19",
 "OP20",
-"OP21"
+"OP21",
+"OP36",
+"OP37"
 ]
 },
 {
@@ -487,6 +501,12 @@ const LESSONS = [
 "q": "Que peut faire un usager à la mairie, quelle que soit sa religion ?",
 "a": "S'inscrire sur les listes électorales",
 "x": "Le service public accueille tous les usagers de la même façon, sans tenir compte de leurs croyances."
+},
+{
+"i": "⚖️",
+"q": "Selon le principe de laïcité, que signifie la neutralité de l'État ?",
+"a": "L'État ne favorise aucune religion et traite toutes les croyances de la même façon",
+"x": "L'État ne reconnaît ni ne finance aucun culte (loi de 1905) et traite également croyants et non-croyants. Les agents publics, qui le représentent, ne doivent pas manifester leur religion pendant leur service."
 }
 ],
 "pieges": [
@@ -508,7 +528,8 @@ const LESSONS = [
 "OP32",
 "OP33",
 "OP34",
-"OP35"
+"OP35",
+"OP38"
 ]
 },
 {
@@ -1567,6 +1588,24 @@ const LESSONS = [
 "q": "Où est le siège de la Banque centrale européenne ?",
 "a": "À Francfort",
 "x": "Francfort est en Allemagne ; la BCE gère l'euro et la politique monétaire."
+},
+{
+"i": "🇭🇷",
+"q": "Quel est le dernier État à avoir intégré l'Union Européenne en 2013 ?",
+"a": "La Croatie (1er juillet 2013)",
+"x": "La Croatie est entrée dans l'Union européenne le 1er juillet 2013 : c'est la dernière adhésion. La Roumanie et la Bulgarie sont entrées en 2007, la Pologne en 2004."
+},
+{
+"i": "🗳️",
+"q": "Les citoyens de l'Union européenne peuvent-ils voter aux élections locales dans un autre État de l'Union ?",
+"a": "Oui : municipales et européennes du pays où ils vivent",
+"x": "Depuis le traité de Maastricht (1992), un citoyen européen qui réside dans un autre État de l'Union peut y voter et être candidat aux élections municipales et européennes, mais pas aux élections nationales."
+},
+{
+"i": "🇪🇺",
+"q": "Quelle est la devise de l'Union européenne ?",
+"a": "« Unie dans la diversité »",
+"x": "« Unie dans la diversité » (In varietate concordia) est la devise de l'Union européenne depuis 2000. « Liberté, Égalité, Fraternité » est la devise de la République française."
 }
 ],
 "pieges": [
@@ -1588,7 +1627,10 @@ const LESSONS = [
 "OI51",
 "OI52",
 "OI53",
-"OI54"
+"OI54",
+"OI55",
+"OI56",
+"OI57"
 ]
 },
 {
@@ -2095,6 +2137,12 @@ const LESSONS = [
 "q": "Quel délit peut conduire un juge à priver quelqu'un de ses droits civils et politiques ?",
 "a": "La fraude électorale",
 "x": "Privé de ces droits, on ne peut ni voter ni se présenter à une élection pendant la durée fixée."
+},
+{
+"i": "🎲",
+"q": "Qui peut être appelé à faire partie d'un jury d'assises en France ?",
+"a": "Un citoyen français de 23 ans ou plus, tiré au sort sur les listes électorales",
+"x": "Les jurés sont tirés au sort parmi les électeurs français âgés d'au moins 23 ans, sachant lire et écrire le français. Être juré est un devoir civique : on ne peut pas refuser sans motif grave."
 }
 ],
 "pieges": [
@@ -2122,7 +2170,8 @@ const LESSONS = [
 "OD33",
 "OD34",
 "OD35",
-"OD36"
+"OD36",
+"OD41"
 ]
 },
 {
@@ -2726,6 +2775,30 @@ const LESSONS = [
 "q": "Sous quel président la peine de mort a-t-elle été abolie ?",
 "a": "François Mitterrand, en 1981",
 "x": "Son ministre de la Justice, Robert Badinter, a défendu cette loi à l'Assemblée."
+},
+{
+"i": "🏫",
+"q": "Quel est l'objectif des lois scolaires de la IIIe République ?",
+"a": "Rendre l'école primaire gratuite, laïque et obligatoire",
+"x": "Les lois Jules Ferry (1881-1882) rendent l'école primaire gratuite (1881), puis obligatoire et laïque (1882), pour que tous les enfants, filles et garçons, soient instruits et formés à la citoyenneté."
+},
+{
+"i": "📅",
+"q": "Pourquoi l'année 1958 est importante pour la France ?",
+"a": "Naissance de la Ve République (Constitution du 4 octobre 1958)",
+"x": "La Constitution du 4 octobre 1958, voulue par le général de Gaulle, fonde la Ve République, le régime actuel de la France."
+},
+{
+"i": "👩‍⚖️",
+"q": "Simone Veil est une figure importante de l'histoire française. Elle a notamment :",
+"a": "Porté la loi de 1975 sur l'IVG (et présidé le Parlement européen en 1979)",
+"x": "Rescapée d'Auschwitz, ministre de la Santé, Simone Veil a porté la loi de 1975 sur l'IVG. Elle a aussi été la première présidente du Parlement européen élu au suffrage universel (1979). Elle repose au Panthéon."
+},
+{
+"i": "✏️",
+"q": "Qui a rendu l'école gratuite, laïque et obligatoire ?",
+"a": "Jules Ferry (lois de 1881-1882)",
+"x": "Jules Ferry, ministre de l'Instruction publique, fait voter les lois de 1881 (gratuité) et 1882 (obligation et laïcité) de l'école primaire."
 }
 ],
 "pieges": [
@@ -2763,7 +2836,11 @@ const LESSONS = [
 "OH27",
 "OH28",
 "OH29",
-"OH30"
+"OH30",
+"OH78",
+"OH79",
+"OH80",
+"OH81"
 ]
 },
 {
@@ -2982,6 +3059,18 @@ const LESSONS = [
 "q": "Quelle île de la Méditerranée est française ?",
 "a": "La Corse",
 "x": "Surnommée « l'île de Beauté », elle a vu naître Napoléon. La Sardaigne, elle, est italienne."
+},
+{
+"i": "🌊",
+"q": "Quelle mer se situe entre la France et l'Angleterre ?",
+"a": "La Manche",
+"x": "La Manche sépare la France de l'Angleterre ; le tunnel sous la Manche relie les deux pays depuis 1994."
+},
+{
+"i": "⛰️",
+"q": "Quelle chaîne de montagnes est située entre la France et l'Espagne ?",
+"a": "Les Pyrénées",
+"x": "Les Pyrénées forment la frontière avec l'Espagne. Les Alpes sont entre la France et l'Italie, le Jura entre la France et la Suisse."
 }
 ],
 "pieges": [
@@ -3010,7 +3099,9 @@ const LESSONS = [
 "OH74",
 "OH75",
 "OH76",
-"OH77"
+"OH77",
+"OH83",
+"OH84"
 ]
 },
 {
@@ -3224,6 +3315,12 @@ const LESSONS = [
 "q": "Qui était Rouget de Lisle ?",
 "a": "L'auteur de La Marseillaise",
 "x": "Il compose ce chant de guerre en une nuit, à Strasbourg, en avril 1792."
+},
+{
+"i": "📚",
+"q": "Quelle œuvre a été écrite par Victor Hugo ?",
+"a": "Les Misérables (et Notre-Dame de Paris)",
+"x": "Victor Hugo (1802-1885) a écrit Les Misérables et Notre-Dame de Paris. Le Petit Prince est de Saint-Exupéry, L'Étranger de Camus, Madame Bovary de Flaubert."
 }
 ],
 "pieges": [
@@ -3256,7 +3353,8 @@ const LESSONS = [
 "OH53",
 "OH54",
 "OH55",
-"OH56"
+"OH56",
+"OH82"
 ]
 },
 {
@@ -3767,6 +3865,12 @@ const LESSONS = [
 "q": "Quelle ministre a porté la loi de 1975 sur l'IVG ?",
 "a": "Simone Veil",
 "x": "Rescapée d'Auschwitz, elle a défendu ce texte devant une Assemblée presque entièrement masculine."
+},
+{
+"i": "🔒",
+"q": "Qu'est-ce que le principe de confidentialité dans le domaine de la santé ?",
+"a": "Le secret médical : rien n'est communiqué sans l'accord du patient",
+"x": "Le secret médical protège tout ce que le patient confie au médecin ou aux soignants. Ils ne peuvent pas le révéler à des tiers (employeur, famille…) sans son accord, sauf exceptions prévues par la loi. Le patient, lui, peut accéder à son dossier."
 }
 ],
 "pieges": [
@@ -3783,7 +3887,8 @@ const LESSONS = [
 "OS17",
 "OS18",
 "OS19",
-"OS20"
+"OS20",
+"OS44"
 ]
 },
 {

@@ -450,7 +450,8 @@
       "OD33",
       "OD34",
       "OD35",
-      "OD36"
+      "OD36",
+      "OD41"
     ],
     "cards": [
       {
@@ -524,6 +525,12 @@
         "q": "Quel délit peut conduire un juge à priver quelqu'un de ses droits civils et politiques ?",
         "a": "La fraude électorale",
         "x": "Privé de ces droits, on ne peut ni voter ni se présenter à une élection pendant la durée fixée."
+      },
+      {
+        "i": "🎲",
+        "q": "Qui peut être appelé à faire partie d'un jury d'assises en France ?",
+        "a": "Un citoyen français de 23 ans ou plus, tiré au sort sur les listes électorales",
+        "x": "Les jurés sont tirés au sort parmi les électeurs français âgés d'au moins 23 ans, sachant lire et écrire le français. Être juré est un devoir civique : on ne peut pas refuser sans motif grave."
       }
     ],
     "goals": [

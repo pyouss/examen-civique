@@ -736,6 +736,24 @@
         "q": "Où est le siège de la Banque centrale européenne ?",
         "a": "À Francfort",
         "x": "Francfort est en Allemagne ; la BCE gère l'euro et la politique monétaire."
+      },
+      {
+        "i": "🇭🇷",
+        "q": "Quel est le dernier État à avoir intégré l'Union Européenne en 2013 ?",
+        "a": "La Croatie (1er juillet 2013)",
+        "x": "La Croatie est entrée dans l'Union européenne le 1er juillet 2013 : c'est la dernière adhésion. La Roumanie et la Bulgarie sont entrées en 2007, la Pologne en 2004."
+      },
+      {
+        "i": "🗳️",
+        "q": "Les citoyens de l'Union européenne peuvent-ils voter aux élections locales dans un autre État de l'Union ?",
+        "a": "Oui : municipales et européennes du pays où ils vivent",
+        "x": "Depuis le traité de Maastricht (1992), un citoyen européen qui réside dans un autre État de l'Union peut y voter et être candidat aux élections municipales et européennes, mais pas aux élections nationales."
+      },
+      {
+        "i": "🇪🇺",
+        "q": "Quelle est la devise de l'Union européenne ?",
+        "a": "« Unie dans la diversité »",
+        "x": "« Unie dans la diversité » (In varietate concordia) est la devise de l'Union européenne depuis 2000. « Liberté, Égalité, Fraternité » est la devise de la République française."
       }
     ],
     "memo": [
@@ -762,7 +780,10 @@
       "OI51",
       "OI52",
       "OI53",
-      "OI54"
+      "OI54",
+      "OI55",
+      "OI56",
+      "OI57"
     ],
     "goals": [
       "Pourquoi le 9 mai est la journée de l'Europe",
